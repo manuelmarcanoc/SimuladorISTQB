@@ -15,51 +15,6 @@
     "source": "Práctica Adicional"
   },
   {
-    "id": 1002,
-    "chapter": 1,
-    "topic": "Fundamentals of Testing",
-    "question": "A software company develops applications for the financial sector. The management team asks the test manager\n\nwhy testing is essential in their context, beyond finding defects. Which of the following reasons BEST describes why testing is necessary in this context?",
-    "options": [
-      "To demonstrate that the software has no defects before delivery.",
-      "To provide confidence about the software quality level and comply with the sector's regulatory requirements.",
-      "To replace the requirements review process and reduce documentation.",
-      "To ensure that all developers know the entire system code."
-    ],
-    "correctAnswer": 1,
-    "explanation": "In the financial sector, providing confidence and complying with regulations is vital. Testing cannot demonstrate the absence of defects (absence-of-defects fallacy principle).",
-    "source": "Práctica Adicional"
-  },
-  {
-    "id": 1003,
-    "chapter": 1,
-    "topic": "Fundamentals of Testing",
-    "question": "You are evaluating the quality of the testing performed on a software before its release. You observe that although many tests have been run, significant defects still persist.\n\nWhich of the seven testing principles is reflected in this situation?",
-    "options": [
-      "Exhaustive testing is impossible",
-      "Defects cluster together",
-      "Tests wear out",
-      "Absence-of-defects fallacy"
-    ],
-    "correctAnswer": 1,
-    "explanation": "Defects tend to cluster in specific modules (defect cluster or Pareto).",
-    "source": "Práctica Adicional"
-  },
-  {
-    "id": 1007,
-    "chapter": 1,
-    "topic": "Fundamentals of Testing",
-    "question": "Which of the following skills is essential for a tester\n\nwhen evaluating the quality of a software product?\n\ni. Effective communication\n\nii. Technical knowledge\n\niii. Analytical ability\n\niv. Time management",
-    "options": [
-      "i and ii are essential; iii and iv are not",
-      "iii and iv are essential; i and ii are not",
-      "ii and iii are essential; i and iv are not",
-      "i and iii are essential; ii and iv are not"
-    ],
-    "correctAnswer": 3,
-    "explanation": "Effective communication and analytical ability (i and iii) are paramount according to the syllabus for reporting problems and designing tests, although ii and iv also help.",
-    "source": "Práctica Adicional"
-  },
-  {
     "id": 1008,
     "chapter": 1,
     "topic": "Fundamentals of Testing",
@@ -930,21 +885,6 @@
     "source": "banco-extra"
   },
   {
-    "id": 1009,
-    "chapter": 2,
-    "topic": "Testing Throughout the SDLC",
-    "question": "Which of the following statements best describes the importance of testing in the software development life cycle (SDLC)?  ",
-    "options": [
-      "Testing is performed only at the end of the SDLC to verify the final product.",
-      "Testing should be planned and performed throughout the entire SDLC to detect problems early.",
-      "Testing is optional and only needed if the client requests it.",
-      "Testing focuses only on the software's functionality and not on other aspects."
-    ],
-    "correctAnswer": 1,
-    "explanation": "Testing throughout the entire SDLC (shift-left) is key to detecting and fixing problems as early as possible.",
-    "source": "Práctica Adicional"
-  },
-  {
     "id": 1010,
     "chapter": 2,
     "topic": "Testing Throughout the SDLC",
@@ -957,21 +897,6 @@
     ],
     "correctAnswer": 0,
     "explanation": "TDD consists of writing the (unit) tests before writing the source code that makes them pass.",
-    "source": "Práctica Adicional"
-  },
-  {
-    "id": 1011,
-    "chapter": 2,
-    "topic": "Testing Throughout the SDLC",
-    "question": "Which of the following statements best describes\n\nhow the 'shift-left' approach can improve software quality?",
-    "options": [
-      "It allows defects to be detected and fixed in later stages of the development life cycle.",
-      "It facilitates continuous integration and early delivery of value to the client by finding errors early.",
-      "It increases the complexity of the development process by introducing more tests in the early phases.",
-      "It reduces the need for documentation by applying more user testing at the end of the cycle."
-    ],
-    "correctAnswer": 1,
-    "explanation": "Moving testing to the left allows errors to be found earlier, improving integration and reducing costs.",
     "source": "Práctica Adicional"
   },
   {
@@ -1890,21 +1815,6 @@
     "source": "Errores Reportados - Set 2"
   },
   {
-    "id": 1044,
-    "chapter": 3,
-    "topic": "Static Testing",
-    "question": "The author of a design document leads a review session. A scribe records the defects found. Participants can ask questions freely and the author explains their design. No formal entry or exit criteria are used.\n\nWhat type of review does this scenario describe?",
-    "options": [
-      "Inspection",
-      "Technical review",
-      "Walkthrough",
-      "Informal review"
-    ],
-    "correctAnswer": 2,
-    "explanation": "A walkthrough is led by the author, has a scribe, and does not have formal entry or exit criteria.",
-    "source": "Errores Reportados - Set 2"
-  },
-  {
     "id": 264,
     "chapter": 3,
     "topic": "Static Testing",
@@ -2352,36 +2262,6 @@
     ],
     "correctAnswer": 1,
     "explanation": "When a table is massive (e.g. 2^N rules), the strategy suggested by ISTQB is to minimize using a risk-based approach.",
-    "source": "Práctica Adicional"
-  },
-  {
-    "id": 1023,
-    "chapter": 4,
-    "topic": "Test Analysis and Design Techniques",
-    "question": "Which of the following statements about coverage criteria in state transition testing is CORRECT?  ",
-    "options": [
-      "Coverage of all states is stronger than coverage of valid transitions",
-      "Coverage of valid transitions guarantees complete coverage of all states",
-      "Coverage of all transitions includes only valid transitions",
-      "To achieve valid transition coverage you must test only one transition per test case"
-    ],
-    "correctAnswer": 1,
-    "explanation": "If you cover all valid transitions (arrows), you have necessarily visited all states (nodes). Therefore, valid transition coverage is stronger than state coverage.",
-    "source": "Práctica Adicional"
-  },
-  {
-    "id": 1024,
-    "chapter": 4,
-    "topic": "Test Analysis and Design Techniques",
-    "question": "Which of the following statements is true regarding statement coverage in software testing?  ",
-    "options": [
-      "Statement coverage guarantees that all test cases have found defects.",
-      "Achieving 100% statement coverage means that all statements in the code have been executed at least once.",
-      "Statement coverage is irrelevant if exhaustive functional testing is performed.",
-      "100% statement coverage ensures that there are no loops in the code."
-    ],
-    "correctAnswer": 1,
-    "explanation": "100% statement coverage means that each line/instruction has been executed at least once.",
     "source": "Práctica Adicional"
   },
   {
@@ -3645,21 +3525,6 @@
     "source": "Práctica Adicional"
   },
   {
-    "id": 1006,
-    "chapter": 5,
-    "topic": "Managing the Test Activities",
-    "question": "Which of the following activities is TYPICAL of a test manager role?  ",
-    "options": [
-      "Developing test cases",
-      "Managing the test team",
-      "Executing automated tests",
-      "Performing defect analysis"
-    ],
-    "correctAnswer": 1,
-    "explanation": "The Test Manager supervises, plans, and manages. Developing and executing cases is usually the tester's role.",
-    "source": "Práctica Adicional"
-  },
-  {
     "id": 1030,
     "chapter": 5,
     "topic": "Managing the Test Activities",
@@ -3687,21 +3552,6 @@
     ],
     "correctAnswer": 0,
     "explanation": "Defining the acceptance criteria is an entry criterion that ensures the requirements are clear before starting testing. (Options B and D are exit criteria).",
-    "source": "Errores Reportados - Set 2"
-  },
-  {
-    "id": 1036,
-    "chapter": 5,
-    "topic": "Managing the Test Activities",
-    "question": "Your team is in the third iteration of an agile project. The test efforts of the previous iterations were: Iteration 1: 45 person-days, Iteration 2: 52 person-days. Using extrapolation,\n\nwhat would be the most appropriate estimate for Iteration 3?",
-    "options": [
-      "45 person-days (the historical minimum)",
-      "48.5 person-days (average of the two iterations)",
-      "52 person-days (increasing trend)",
-      "59 person-days (extrapolation of the trend)"
-    ],
-    "correctAnswer": 1,
-    "explanation": "According to the syllabus, in extrapolation the team can extrapolate the test effort in the next iteration as the averaged effort of the last iterations. With two iterations, the average is (45 + 52) / 2 = 48.5 days.",
     "source": "Errores Reportados - Set 2"
   },
   {
@@ -5671,22 +5521,6 @@
   },
   {
     "chapter": 4,
-    "topic": "Tabla de Decisiones",
-    "difficulty": "medium",
-    "question": "In a decision table for a loan approval system, you have the following conditions:\n\n- Age ≥ 18 years\n- Income ≥ $30,000\n- Good credit history\n- Employed for ≥ 2 years\n\nIf you wanted to minimize the table due to the large number of combinations,\n\nwhat would be the best strategy?",
-    "options": [
-      "Eliminate all less important conditions",
-      "Use a risk-based approach to reduce the rules to test",
-      "Combine all conditions into a single rule",
-      "Create multiple separate small tables"
-    ],
-    "correctAnswer": 1,
-    "explanation": "A. Incorrect. Eliminating conditions can leave significant gaps in coverage. B. Correct. According to the syllabus, 'if there are many conditions, exercising all decision rules can be very time-consuming, as the number of rules grows exponentially with the number of conditions. In such a case, to reduce the number of rules that must be exercised, a minimized decision table or a risk-based approach can be used.' C. Incorrect. Combining all conditions does not solve the complexity problem. D. Incorrect. Multiple separate tables do not address the problem of exponential combinations effectively without risk analysis.",
-    "source": "User Provided Batch 8",
-    "id": "q_batch8_22"
-  },
-  {
-    "chapter": 4,
     "topic": "Basadas en Experiencia",
     "difficulty": "medium",
     "question": "Which of the following statements BEST describes\n\nhow error guessing is used in software testing?",
@@ -5764,22 +5598,6 @@
     "explanation": "A. Incorrect. Using only the minimum does not consider the trend or variability. B. Correct. According to the syllabus, in extrapolation 'the team can extrapolate the test effort for the next iteration as the averaged effort of the last three iterations.' With only two iterations available, the average would be (45 + 52) ÷ 2 = 48.5 person-days. C. Incorrect. Using only the last value does not apply the concept of history-based extrapolation. D. Incorrect. Although it could be a trend extrapolation, the syllabus specifically mentions using the average.",
     "source": "User Provided Batch 8",
     "id": "q_batch8_32"
-  },
-  {
-    "chapter": 5,
-    "topic": "Riesgos",
-    "difficulty": "hard",
-    "question": "You have the following test cases for an online banking system:\n\n| Case | Functionality Risk | Risk Likelihood | Risk Impact | Dependency |\n|---|---|---|---|---|\n| TC1 | Login | 2 | 2 | None |\n| TC2 | Check balance | 3 | 3 | TC1 |\n| TC3 | Transfer money | 2 | 2 | TC1, TC2 |\n| TC4 | Change PIN | 4 | 4 | TC1 |\n\nApplying risk-based prioritization,\n\nwhere impact and likelihood are measured on a scale of 1 to 5 (1=Very High, 2=High, 3=Medium, 4=Low, 5=Very Low), what would be the MOST appropriate execution order?",
-    "options": [
-      "TC1, TC3, TC2, TC4",
-      "TC1, TC2, TC3, TC4",
-      "TC3, TC1, TC2, TC4",
-      "TC1, TC4, TC2, TC3"
-    ],
-    "correctAnswer": 1,
-    "explanation": "A. Incorrect. Problem 1: TC3 depends on TC2 (needs checked balance), but TC3 runs before TC2. This breaks the dependency. Problem 2: TC2 has a higher risk rating (3x3=9) than TC4 (4x4=16) since lower number is higher risk. Oh wait! Scale: 1=Very High, 5=Very Low. So lower number means HIGHER risk. Risk level = Likelihood x Impact. TC1: 2x2=4. TC3: 2x2=4. TC2: 3x3=9. TC4: 4x4=16. Priority is TC1 and TC3 (highest risk), then TC2, then TC4. But TC3 depends on TC2, which depends on TC1. Thus, TC1 must go first, then TC2, then TC3, then TC4. Wait, B executes TC2 before TC3. This satisfies dependency, though delays higher risk TC3. B is the only logically viable sequence. B. Correct. TC1 first: Independent and baseline for all others. TC2 before TC3/TC4: Even though TC3 has higher risk, it strictly depends on TC2. C. Incorrect. Critical problem: TC3 depends on TC1 and TC2, but is executed first, before both. It will fail due to lack of dependencies. D. Incorrect. Problem 1: TC2 has higher risk (9) than TC4 (16), but TC4 is executed before TC2. Prioritizes risk incorrectly. Problem 2: TC3 depends on TC2, but TC2 is executed after TC3. Breaks dependency.",
-    "source": "User Provided Batch 8",
-    "id": "q_batch8_33"
   },
   {
     "chapter": 2,
@@ -5972,5 +5790,305 @@
     "correctAnswer": 1,
     "explanation": "B. Correct. Start with TC1 (only one with no dependencies). After TC1, available are TC2 (risk=4), TC4 (risk=6) and TC6 (risk=16). Choose TC2 as it has higher risk (lower value). After TC2, TC5 is unlocked. Available: TC4 (6), TC5 (2), TC6 (16). Choose TC5. After TC5, TC3 is unlocked. Available: TC3 (1), TC4 (6), TC6 (16). Choose TC3. After TC3, remaining are TC4 (6) and TC6 (16). Choose TC4, then finally TC6.\n\nA. Incorrect. Executes TC4 before TC2, but TC2 has higher risk (4 vs 6).\nC. Incorrect. Completely ignores dependencies and only sorts by mathematical risk.\nD. Incorrect. Executes TC4 before TC5, even though after executing TC2, TC5 is unlocked and has a much higher risk (2) than TC4 (6).",
     "source": "Antigravity Custom"
+  },
+  {
+    "chapter": 1,
+    "topic": "Fundamentals of Testing",
+    "question": "In a software project, the team decides to apply exactly the same approach and level of rigour when testing an air traffic control system as when testing a mobile entertainment app. Which testing principle are they ignoring?",
+    "options": [
+      "A) Early testing saves time and money",
+      "B) Testing is context dependent",
+      "C) Testing shows the presence, not the absence of defects",
+      "D) Absence-of-defects fallacy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The principle \"Testing is context dependent\" states that systems are tested differently depending on their purpose, risk and impact.",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1088
+  },
+  {
+    "chapter": 1,
+    "topic": "Fundamentals of Testing",
+    "question": "Which of the following accurately describes the difference between error, defect and failure according to the ISTQB glossary?",
+    "options": [
+      "A) An error is caused by a defect, which in turn causes a failure.",
+      "B) A defect is a human action that produces a failure.",
+      "C) A human error produces a defect, which when executed may cause a failure.",
+      "D) A failure is the internal state of the software that generates a defect."
+    ],
+    "correctAnswer": 2,
+    "explanation": "A person makes an error, which introduces a defect in the code or a document. If the code containing that defect is executed, it may produce a failure.",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1089
+  },
+  {
+    "chapter": 1,
+    "topic": "Fundamentals of Testing",
+    "question": "While reviewing the requirements, the tester notices that the specification of a password field is contradictory. Which contribution of testing does this scenario illustrate?",
+    "options": [
+      "A) Preventing defects from reaching the design and coding phases.",
+      "B) Guaranteeing there will be no failures in production.",
+      "C) Increasing developers' confidence in the code.",
+      "D) Running static tests to reduce execution time."
+    ],
+    "correctAnswer": 0,
+    "explanation": "Detecting defects in the requirements prevents them from spreading to later phases such as design or coding (early detection).",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1090
+  },
+  {
+    "chapter": 2,
+    "topic": "Testing Throughout the SDLC",
+    "question": "A team is working on an agile project, delivering small working increments every two weeks. Which statement best describes testing in this context?",
+    "options": [
+      "A) Acceptance testing is only performed at the end of the whole project.",
+      "B) Test activities are integrated continuously throughout each iteration.",
+      "C) Developers do not take part in testing so as to keep independence.",
+      "D) Regression testing is avoided because the code is new in each iteration."
+    ],
+    "correctAnswer": 1,
+    "explanation": "In agile lifecycles, testing is a continuous activity that takes place throughout the whole iteration, not only in a final phase.",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1091
+  },
+  {
+    "chapter": 2,
+    "topic": "Testing Throughout the SDLC",
+    "question": "What is the main objective of regression testing?",
+    "options": [
+      "A) Confirming that a previously reported defect has been fixed.",
+      "B) Making sure that changes have not introduced failures in areas of the code that used to work.",
+      "C) Validating that the system meets end-user expectations.",
+      "D) Measuring system performance under extreme load."
+    ],
+    "correctAnswer": 1,
+    "explanation": "Regression tests are run to confirm that code changes have not caused adverse effects (new defects) in parts of the system that were not modified.",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1092
+  },
+  {
+    "chapter": 2,
+    "topic": "Testing Throughout the SDLC",
+    "question": "Which test level is most closely related to making sure the system satisfies user needs and business processes?",
+    "options": [
+      "A) Component testing",
+      "B) Component integration testing",
+      "C) System testing",
+      "D) Acceptance testing"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Acceptance testing (specifically UAT) focuses on validating whether the system supports the business processes and is fit for its users.",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1093
+  },
+  {
+    "chapter": 3,
+    "topic": "Static Testing",
+    "question": "Which of the following is a main benefit of static code analysis compared with dynamic testing?",
+    "options": [
+      "A) It allows evaluating system behaviour under memory stress.",
+      "B) It can detect security vulnerabilities and maintainability problems before the code is executed.",
+      "C) It guarantees that the software meets user requirements.",
+      "D) It evaluates the user interface in different browsers."
+    ],
+    "correctAnswer": 1,
+    "explanation": "Static analysis examines source code without running it, which makes it ideal for finding style, maintainability or security issues early.",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1094
+  },
+  {
+    "chapter": 3,
+    "topic": "Static Testing",
+    "question": "In a formal review process (such as an inspection), what is the typical role of the scribe (recorder)?",
+    "options": [
+      "A) Leading the meeting and making sure the process is followed.",
+      "B) Walking the other participants through the document step by step.",
+      "C) Documenting all defects found and decisions taken during the meeting.",
+      "D) Fixing the reported defects immediately."
+    ],
+    "correctAnswer": 2,
+    "explanation": "The scribe's job is to accurately record the issues, defects and open points raised during the review meeting.",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1095
+  },
+  {
+    "chapter": 4,
+    "topic": "Test Analysis and Design Techniques",
+    "question": "In a booking system, the policy is: ages 0 to 2 travel free, ages 3 to 12 pay half price, and 13 or over pay full price. Applying 2-value boundary value analysis (BVA), which boundary values apply to the 3–12 partition?",
+    "options": [
+      "A) 2, 3, 12, 13",
+      "B) 3, 12",
+      "C) 2, 3, 4, 11, 12, 13",
+      "D) 0, 2, 3, 12, 13"
+    ],
+    "correctAnswer": 0,
+    "explanation": "With 2-value BVA, each boundary of the [3, 12] partition is tested on the boundary and just outside it. Lower boundary: 3 and 2. Upper boundary: 12 and 13.",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1096
+  },
+  {
+    "chapter": 4,
+    "topic": "Test Analysis and Design Techniques",
+    "question": "What does statement coverage measure?",
+    "options": [
+      "A) The percentage of executable statements exercised by a test suite.",
+      "B) The percentage of decision combinations that have been tested.",
+      "C) The number of functions or methods that have been called.",
+      "D) The degree to which the requirements specifications have been covered."
+    ],
+    "correctAnswer": 0,
+    "explanation": "Statement coverage measures the proportion of statements (executable lines of code) that have been executed at least once by the test cases.",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1097
+  },
+  {
+    "chapter": 4,
+    "topic": "Test Analysis and Design Techniques",
+    "question": "You are testing without a formal written specification, relying on your previous experience with similar banking systems to find defects. Which technique are you mainly using?",
+    "options": [
+      "A) Equivalence partitioning",
+      "B) Exploratory testing",
+      "C) White-box testing",
+      "D) Decision table testing"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Exploratory testing relies heavily on the tester's knowledge, intuition and experience, designing and executing tests at the same time.",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1098
+  },
+  {
+    "chapter": 4,
+    "topic": "Test Analysis and Design Techniques",
+    "question": "An ATM allows 3 failed PIN attempts before blocking the card. Which black-box technique is most suitable for modelling and testing this particular behaviour?",
+    "options": [
+      "A) State transition testing",
+      "B) Statement coverage",
+      "C) Equivalence partitioning",
+      "D) Static analysis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The system changes state (from normal to blocked) after a sequence of events (3 wrong PINs). State transition testing is ideal for this.",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1099
+  },
+  {
+    "chapter": 5,
+    "topic": "Managing the Test Activities",
+    "question": "According to the syllabus, which of the following is an example of a product risk (quality risk)?",
+    "options": [
+      "A) The test environment will not be ready by the planned start date.",
+      "B) A new piece of hardware does not work with the current operating system, causing calculation failures.",
+      "C) The budget allocated to the QA team is cut in half.",
+      "D) A key tester on the team is off sick for two weeks."
+    ],
+    "correctAnswer": 1,
+    "explanation": "Product risks relate to failures in the quality of the software itself. The other options are project risks.",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1100
+  },
+  {
+    "chapter": 5,
+    "topic": "Managing the Test Activities",
+    "question": "In an effective defect report, why is it critical to include the steps to reproduce the problem?",
+    "options": [
+      "A) To justify the tester's salary and document their working time.",
+      "B) So that developers can observe the failure in their own environment and confirm the fix.",
+      "C) So that the defect management tool can automatically classify the priority.",
+      "D) So that the customer can run the same test."
+    ],
+    "correctAnswer": 1,
+    "explanation": "Steps to reproduce let the developer recreate the failure in their environment to isolate the defect, debug it and check that the fix works.",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1101
+  },
+  {
+    "chapter": 5,
+    "topic": "Managing the Test Activities",
+    "question": "Which factor is typically used in metrics-based estimation techniques?",
+    "options": [
+      "A) The intuition of senior experts (Planning Poker).",
+      "B) Historical data from previous projects of similar size and complexity.",
+      "C) The customer's maximum budget.",
+      "D) The number of days until the release deadline."
+    ],
+    "correctAnswer": 1,
+    "explanation": "Metrics-based estimation uses historical data from previous projects to calculate the effort required.",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1102
+  },
+  {
+    "chapter": 6,
+    "topic": "Test Tools",
+    "question": "What is a typical risk associated with introducing a new test automation tool into a team?",
+    "options": [
+      "A) The tool will run tests much faster than a human.",
+      "B) Underestimating the effort needed to maintain the test scripts when the application changes.",
+      "C) Developers writing higher-quality code.",
+      "D) A reduced workload for repetitive tests."
+    ],
+    "correctAnswer": 1,
+    "explanation": "A common risk is underestimating the time, cost and effort needed to maintain the scripts and test assets produced with the tool.",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1103
+  },
+  {
+    "chapter": 6,
+    "topic": "Test Tools",
+    "question": "What is the main purpose of a test data preparation tool?",
+    "options": [
+      "A) Running test cases automatically and comparing results.",
+      "B) Analysing source code to find violations of coding standards.",
+      "C) Generating, manipulating and masking large volumes of data to be used during testing.",
+      "D) Monitoring server performance in production."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Test data tools help create, extract or anonymise data to populate databases so that test environments are ready.",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1104
+  },
+  {
+    "chapter": 4,
+    "topic": "Test Analysis and Design Techniques",
+    "question": "In test design, which technique ensures that specific combinations of input conditions produce the correct business rules?",
+    "options": [
+      "A) Static analysis",
+      "B) Decision table testing",
+      "C) State transition testing",
+      "D) Error guessing"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Decision tables are the main technique for testing complex business rules that depend on several interacting input conditions.",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1105
+  },
+  {
+    "chapter": 5,
+    "topic": "Managing the Test Activities",
+    "question": "What does the agile testing quadrants concept refer to?",
+    "options": [
+      "A) A model for categorising test types by purpose: supporting the team or critiquing the product.",
+      "B) A formal document that replaces the master test plan in agile environments.",
+      "C) The 4 main roles in a Scrum team.",
+      "D) The four life stages of a defect."
+    ],
+    "correctAnswer": 0,
+    "explanation": "The agile testing quadrants group test types into 4 areas to help plan and communicate the scope of testing, distinguishing whether they are business-facing or technology-facing.",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1106
+  },
+  {
+    "chapter": 1,
+    "topic": "Fundamentals of Testing",
+    "question": "Why is it important for a tester to keep a degree of independence in testing?",
+    "options": [
+      "A) Because testers should never talk to developers so as not to be influenced.",
+      "B) To avoid confirmation bias stopping them from seeing defects in a product they built themselves.",
+      "C) Because independent testing is always cheaper than testing by the authors.",
+      "D) Because independent testing guarantees that 100% of defects will be found."
+    ],
+    "correctAnswer": 1,
+    "explanation": "Independence brings an objective perspective and avoids the cognitive confirmation bias of the software's author.",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1107
   }
 ]

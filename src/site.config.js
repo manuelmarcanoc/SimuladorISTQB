@@ -27,7 +27,7 @@ export const SITE = {
     name: 'Manuel Marcano',
     role: 'QA y automatización de pruebas',
     bio: 'Profesional del sector tecnológico dedicado a pruebas de software y automatización. Creé ISTQBeasy mientras preparaba mi propia certificación, al no encontrar material de práctica gratuito y en español que estuviera a la altura del examen.',
-    linkedIn: 'https://www.linkedin.com/in/manuelmarcano/', // p. ej. 'https://www.linkedin.com/in/tu-perfil/'
+    linkedIn: 'https://www.linkedin.com/in/manuelmarcanoc/', // p. ej. 'https://www.linkedin.com/in/tu-perfil/'
   },
 
   // ── Contacto ─────────────────────────────────────────────
@@ -36,7 +36,7 @@ export const SITE = {
   // y pega aquí la URL que te den: mientras esté vacío, la página
   // de contacto muestra el aviso de "formulario no configurado".
   contact: {
-    formEndpoint: 'https://formspree.io/f/istqbeasy',
+    formEndpoint: 'https://formspree.io/f/meakgadq',
     responseTime: '2-3 días laborables',
   },
 

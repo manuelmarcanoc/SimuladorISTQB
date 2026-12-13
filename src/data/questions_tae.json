@@ -1154,5 +1154,1467 @@
     "source": "ISTQB CT-TAE Sample Exam Q#4",
     "points": 1,
     "difficulty": "medium"
+  },
+  {
+    "id": 9069,
+    "chapter": 1,
+    "topic": "Objetivos y límites de la automatización",
+    "question": "¿Cuál de las siguientes es una VENTAJA real de automatizar pruebas de regresión?",
+    "options": [
+      "A) Elimina la necesidad de diseñar casos de prueba",
+      "B) Garantiza que el producto no tenga defectos tras cada entrega",
+      "C) Reduce a cero el coste de mantenimiento del testware",
+      "D) Permite ejecutar más pruebas con más frecuencia y de forma repetible, sin depender de la disponibilidad de personas"
+    ],
+    "correctAnswer": 3,
+    "explanation": "La opción D) es correcta. La repetibilidad y la frecuencia de ejecución son el beneficio más directo de la automatización. A) Los casos hay que diseñarlos igual; la automatización solo los ejecuta. B) Ninguna prueba garantiza la ausencia de defectos. C) El testware automatizado tiene un coste de mantenimiento continuo.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 1",
+    "points": 1,
+    "difficulty": "easy"
+  },
+  {
+    "id": 9070,
+    "chapter": 1,
+    "topic": "Objetivos y límites de la automatización",
+    "question": "Un equipo plantea automatizar una comprobación que consiste en decidir si el nuevo diseño de la pantalla de inicio \"resulta atractivo\" para los usuarios. ¿Qué limitación de la automatización aplica?",
+    "options": [
+      "A) La automatización solo puede comprobar resultados que se puedan verificar de forma objetiva y programática",
+      "B) La automatización no puede ejecutarse contra interfaces gráficas",
+      "C) La automatización solo sirve para pruebas de rendimiento",
+      "D) La automatización requiere que el SUT esté terminado"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La opción A) es correcta. Juzgar si algo es atractivo requiere criterio humano; no hay un oráculo programático para ello. B) Existen muchas herramientas que automatizan interfaces gráficas. C) Se usa en muchos tipos de prueba, también funcionales. D) Se puede automatizar desde fases tempranas, por ejemplo a nivel de componente.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 1",
+    "points": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9071,
+    "chapter": 1,
+    "topic": "Automatización en el SDLC",
+    "question": "En un proyecto en cascada con una larga fase de pruebas de sistema al final, ¿dónde suele aportar MÁS la automatización?",
+    "options": [
+      "A) En la redacción de los requisitos",
+      "B) Solo en las pruebas de aceptación de usuario, que deben ser automáticas",
+      "C) En la regresión de las sucesivas versiones corregidas que llegan durante la fase de pruebas y en el mantenimiento posterior",
+      "D) En ninguna fase: la automatización solo tiene sentido en proyectos ágiles"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La opción C) es correcta. En cascada las entregas son pocas pero cada corrección exige repetir regresión; ahí y en el mantenimiento la automatización se amortiza. A) La automatización de pruebas no redacta requisitos. B) La aceptación suele requerir una parte importante de evaluación humana. D) La automatización aporta valor en cualquier modelo de ciclo de vida.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 1",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9072,
+    "chapter": 1,
+    "topic": "Retorno de la inversión",
+    "question": "Se plantea automatizar una prueba que se ejecutará una sola vez para validar una migración de datos puntual y cuya preparación manual lleva 20 minutos. Automatizarla costaría tres días. ¿Qué es lo MÁS razonable?",
+    "options": [
+      "A) Automatizarla, porque toda prueba automatizada es más fiable",
+      "B) Ejecutarla manualmente, porque el coste de automatizar no se amortiza con una única ejecución",
+      "C) Automatizarla para reutilizarla en el futuro aunque no se vaya a repetir",
+      "D) No ejecutarla, porque las migraciones no se prueban"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La opción B) es correcta. El retorno de la automatización depende del número de ejecuciones; con una sola no compensa. A) La fiabilidad no compensa tres días de trabajo para una única ejecución. C) Si no se va a repetir no hay reutilización que justifique el coste. D) Las migraciones de datos sí deben verificarse.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 1",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9073,
+    "chapter": 1,
+    "topic": "Automatización en el SDLC",
+    "question": "Un equipo ágil automatiza las pruebas de cada historia de usuario en el mismo sprint en que se desarrolla. ¿Qué beneficio PRINCIPAL obtiene?",
+    "options": [
+      "A) Ya no necesita pruebas exploratorias",
+      "B) Puede prescindir de la definición de hecho",
+      "C) Elimina la necesidad de mantener las pruebas",
+      "D) La regresión automatizada crece al ritmo del producto y protege las funcionalidades ya entregadas en los sprints siguientes"
+    ],
+    "correctAnswer": 3,
+    "explanation": "La opción D) es correcta. Automatizar dentro del sprint evita acumular deuda de pruebas y da red de seguridad desde el principio. A) La exploración sigue aportando valor complementario. B) La definición de hecho sigue siendo necesaria. C) El mantenimiento continúa.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 1",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9074,
+    "chapter": 2,
+    "topic": "Testabilidad: observabilidad y controlabilidad",
+    "question": "Las pruebas no pueden saber si un pedido se ha guardado porque el sistema no expone su estado por ninguna interfaz. ¿Qué característica de testabilidad falta?",
+    "options": [
+      "A) Controlabilidad",
+      "B) Usabilidad",
+      "C) Portabilidad",
+      "D) Observabilidad"
+    ],
+    "correctAnswer": 3,
+    "explanation": "La opción D) es correcta. La observabilidad es la capacidad de ver el estado y las salidas del SUT desde la prueba. A) La controlabilidad es poder llevar el SUT a un estado o darle entradas, no ver su estado. B) La usabilidad es una característica para el usuario final, no de testabilidad. C) La portabilidad se refiere a ejecutar en distintos entornos.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 2",
+    "points": 1,
+    "difficulty": "easy"
+  },
+  {
+    "id": 9075,
+    "chapter": 2,
+    "topic": "Testabilidad: observabilidad y controlabilidad",
+    "question": "Para probar un proceso de facturación que solo se ejecuta el último día del mes, el equipo pide a desarrollo un mecanismo para fijar la fecha del sistema en las pruebas. ¿Qué mejora de testabilidad está pidiendo?",
+    "options": [
+      "A) Trazabilidad con los requisitos",
+      "B) Mantenibilidad del testware",
+      "C) Observabilidad, al poder leer la fecha del sistema",
+      "D) Controlabilidad, al poder llevar el SUT a la condición temporal necesaria"
+    ],
+    "correctAnswer": 3,
+    "explanation": "La opción D) es correcta. Poder manipular la fecha permite controlar las condiciones de ejecución del SUT. A) La trazabilidad no tiene relación con fijar la fecha. B) El cambio es en el SUT, no en el testware. C) Leer la fecha no permite provocar el escenario.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 2",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9076,
+    "chapter": 2,
+    "topic": "Diseño para la testabilidad",
+    "question": "¿Qué práctica de desarrollo favorece MÁS que la aplicación sea fácil de automatizar?",
+    "options": [
+      "A) Unir todos los servicios en un único módulo para simplificar el despliegue",
+      "B) Generar los identificadores de los elementos de forma aleatoria en cada carga",
+      "C) Exponer APIs o puntos de acceso que permitan preparar datos y consultar estados sin pasar por la interfaz",
+      "D) Ocultar los mensajes de error para no confundir al usuario"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La opción C) es correcta. Las APIs de prueba reducen la dependencia de la interfaz, que es la capa más frágil y lenta. A) El acoplamiento dificulta aislar y probar partes del sistema. B) Los identificadores aleatorios impiden localizar elementos de forma estable. D) Ocultar errores reduce la observabilidad.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 2",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9077,
+    "chapter": 2,
+    "topic": "Selección de herramientas",
+    "question": "Al evaluar herramientas, el equipo encuentra una que cubre todas las funciones pedidas pero cuyo lenguaje de scripting no domina nadie en la organización. ¿Qué factor de evaluación se está pasando por alto?",
+    "options": [
+      "A) El rendimiento del servidor de CI",
+      "B) La cobertura funcional de la herramienta",
+      "C) Las competencias del equipo y la curva de aprendizaje necesaria",
+      "D) El precio de la licencia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La opción C) es correcta. Las capacidades del personal que va a usar la herramienta son un criterio clave de selección. A) No tiene relación con el problema planteado. B) El enunciado dice que la cobertura funcional es completa. D) El problema descrito no es de coste.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 2",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9078,
+    "chapter": 2,
+    "topic": "Selección de herramientas",
+    "question": "¿Qué resultado es el más útil al terminar una evaluación de herramientas de automatización?",
+    "options": [
+      "A) Una lista alfabética de herramientas del mercado",
+      "B) La compra inmediata de la herramienta más popular",
+      "C) Un conjunto completo de pruebas ya automatizadas para todo el producto",
+      "D) Una recomendación justificada con los criterios usados, los resultados de la prueba de concepto y los riesgos identificados"
+    ],
+    "correctAnswer": 3,
+    "explanation": "La opción D) es correcta. La evaluación debe dejar una decisión trazable a criterios y evidencias. A) Una lista sin valoración no ayuda a decidir. B) La popularidad no sustituye a la evaluación según el contexto. C) Eso es implementación, no el resultado de evaluar herramientas.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 2",
+    "points": 1,
+    "difficulty": "easy"
+  },
+  {
+    "id": 9079,
+    "chapter": 2,
+    "topic": "Análisis de factores del SUT",
+    "question": "El SUT es una aplicación de escritorio heredada sin APIs y con controles de interfaz no estándar. ¿Qué implica para la automatización?",
+    "options": [
+      "A) Que basta con cualquier herramienta de automatización web",
+      "B) Que la automatización es imposible y hay que descartarla",
+      "C) Hay que comprobar específicamente que la herramienta reconoce esos controles, por ejemplo con una prueba de concepto",
+      "D) Que solo se pueden automatizar pruebas unitarias"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La opción C) es correcta. Los controles no estándar son un riesgo técnico que debe verificarse antes de elegir herramienta. A) Una aplicación de escritorio no se automatiza con herramientas web. B) Es más difícil, pero no necesariamente imposible. D) No se deduce del enunciado.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 2",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9080,
+    "chapter": 2,
+    "topic": "Datos de prueba",
+    "question": "Cada prueba de la suite crea sus propios datos al empezar y los elimina al terminar. ¿Qué beneficio PRINCIPAL aporta?",
+    "options": [
+      "A) Ya no hace falta proteger los datos personales",
+      "B) La suite se ejecuta siempre más rápido",
+      "C) Se elimina la necesidad de entornos de prueba",
+      "D) Las pruebas son independientes entre sí y se pueden ejecutar en cualquier orden o en paralelo"
+    ],
+    "correctAnswer": 3,
+    "explanation": "La opción D) es correcta. Los datos propios por prueba eliminan dependencias de orden y estado compartido. A) La protección de datos sigue aplicando. B) Crear y borrar datos puede incluso aumentar la duración. C) Los datos siguen necesitando un entorno.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 2",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9081,
+    "chapter": 2,
+    "topic": "Datos de prueba",
+    "question": "Una prueba automatizada usa siempre el mismo cliente \"Ana Pérez\" y falla cuando otra prueba modifica su dirección. ¿Cuál es el problema?",
+    "options": [
+      "A) Un defecto en el SUT",
+      "B) Dependencia de datos compartidos entre pruebas",
+      "C) Un error de la herramienta de informes",
+      "D) Falta de esperas explícitas"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La opción B) es correcta. Las pruebas que comparten datos se influyen entre sí y fallan según el orden de ejecución. A) El SUT se comporta correctamente con los datos que recibe. C) El informe refleja un fallo real de la prueba. D) No es un problema de sincronización.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 2",
+    "points": 1,
+    "difficulty": "easy"
+  },
+  {
+    "id": 9082,
+    "chapter": 2,
+    "topic": "Priorización de candidatos a automatizar",
+    "question": "Hay cuatro candidatos para automatizar: (1) regresión del cálculo de nóminas, estable y ejecutada en cada versión; (2) prueba de una pantalla que se rediseña cada sprint; (3) verificación anual de un cierre contable; (4) comprobación de 50 combinaciones de tarifas con los mismos pasos. ¿Qué orden de prioridad es el MÁS adecuado?",
+    "options": [
+      "A) 2 primero, porque es lo que más cambia",
+      "B) Todas a la vez para no retrasar el proyecto",
+      "C) 1 y 4 primero, después 3, y 2 al final o no automatizarla",
+      "D) 3 primero, porque es la que más tiempo manual lleva"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La opción C) es correcta. Lo estable y frecuente (1) y lo repetitivo con datos variables (4) tienen el mejor retorno; lo inestable (2) tiene alto mantenimiento. A) Lo que cambia cada sprint dispara el mantenimiento. B) Sin priorizar se reparte el esfuerzo en candidatos de bajo valor. D) Una ejecución anual da poco retorno.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 2",
+    "points": 3,
+    "difficulty": "hard"
+  },
+  {
+    "id": 9083,
+    "chapter": 2,
+    "topic": "Expectativas y objetivos",
+    "question": "La dirección espera que la automatización reduzca a la mitad el equipo de pruebas en tres meses. ¿Qué debe hacer el responsable de automatización?",
+    "options": [
+      "A) Ajustar expectativas con objetivos realistas y medibles, explicando los costes iniciales y de mantenimiento",
+      "B) Rechazar la automatización porque nunca reduce personal",
+      "C) Aceptar el objetivo y automatizar lo más rápido posible",
+      "D) Ocultar los costes de mantenimiento para no frenar el proyecto"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La opción A) es correcta. Las expectativas poco realistas son uno de los riesgos principales; hay que gestionarlas desde el inicio. B) Puede liberar esfuerzo, pero no de forma inmediata ni garantizada. C) Llevaría a una automatización frágil y a frustración. D) Ocultar información compromete la sostenibilidad.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 2",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9084,
+    "chapter": 2,
+    "topic": "Entornos de prueba",
+    "question": "Varios equipos comparten un único entorno de pruebas y sus suites automatizadas se interfieren. ¿Qué solución es la MÁS adecuada?",
+    "options": [
+      "A) Ejecutar las suites solo los fines de semana",
+      "B) Que cada equipo reintente sus pruebas hasta que pasen",
+      "C) Proporcionar entornos aislados y reproducibles, por ejemplo creados bajo demanda con infraestructura como código",
+      "D) Desactivar las pruebas que fallan por interferencias"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La opción C) es correcta. Los entornos aislados eliminan interferencias y permiten reproducir resultados. A) Reduce el feedback y no elimina el problema de fondo. B) Los reintentos esconden el problema. D) Se pierde cobertura sin resolver la causa.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 2",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9085,
+    "chapter": 2,
+    "topic": "Prueba de concepto",
+    "question": "¿Qué debe incluir una buena prueba de concepto (PoC) de una herramienta de automatización?",
+    "options": [
+      "A) Toda la regresión del producto",
+      "B) Los ejemplos de demostración del fabricante",
+      "C) Casos representativos del SUT real, incluidos los técnicamente más difíciles, y criterios de éxito definidos antes de empezar",
+      "D) Solo los casos más sencillos para avanzar rápido"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La opción C) es correcta. Una PoC solo es útil si se enfrenta a los escenarios reales más complicados y con criterios claros. A) Eso es un proyecto completo, no una prueba de concepto. B) Los ejemplos del fabricante no reflejan el SUT real. D) Los sencillos no revelan los riesgos técnicos.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 2",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9086,
+    "chapter": 3,
+    "topic": "Capas de la gTAA",
+    "question": "En la gTAA, ¿qué capa contiene los casos de prueba y los datos expresados de forma independiente de cómo se ejecutan?",
+    "options": [
+      "A) La capa de definición de pruebas",
+      "B) La capa de adaptación",
+      "C) La capa de generación",
+      "D) La capa de ejecución"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La opción A) es correcta. La definición describe qué se prueba; la ejecución y la adaptación se ocupan de cómo. B) La adaptación conecta con los interfaces del SUT. C) La generación crea pruebas, por ejemplo a partir de modelos. D) La ejecución lanza las pruebas y registra resultados.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 3",
+    "points": 1,
+    "difficulty": "easy"
+  },
+  {
+    "id": 9087,
+    "chapter": 3,
+    "topic": "Capas de la gTAA",
+    "question": "Se cambia el protocolo de comunicación de un servicio del SUT de SOAP a REST. Si la TAS sigue la gTAA, ¿qué capa debería absorber la mayor parte del cambio?",
+    "options": [
+      "A) Todas las capas por igual",
+      "B) La capa de adaptación",
+      "C) La capa de definición de pruebas",
+      "D) La capa de generación de pruebas"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La opción B) es correcta. La capa de adaptación aísla al resto de la TAS de los detalles técnicos de los interfaces del SUT. A) Precisamente la arquitectura en capas evita que el cambio se propague. C) Los casos expresan el comportamiento de negocio, que no cambia. D) La generación no depende del protocolo.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 3",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9088,
+    "chapter": 3,
+    "topic": "Capas de la gTAA",
+    "question": "¿De qué se encarga la capa de ejecución de pruebas en la gTAA?",
+    "options": [
+      "A) De lanzar las pruebas, controlar su ejecución y registrar los resultados y logs",
+      "B) De derivar casos de prueba a partir de modelos",
+      "C) De priorizar los requisitos de negocio",
+      "D) De traducir las acciones a llamadas concretas al SUT"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La opción A) es correcta. Esa es la responsabilidad propia de la capa de ejecución. B) Eso es la capa de generación. C) No es una función de la arquitectura de automatización. D) Eso es la capa de adaptación.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 3",
+    "points": 1,
+    "difficulty": "easy"
+  },
+  {
+    "id": 9089,
+    "chapter": 3,
+    "topic": "Enfoques de scripting",
+    "question": "¿Qué caracteriza al scripting lineal (capturar y reproducir)?",
+    "options": [
+      "A) Es el enfoque más mantenible para suites grandes",
+      "B) Es rápido de crear, pero los scripts tienen datos y pasos incrustados y son muy costosos de mantener",
+      "C) Permite que los usuarios de negocio escriban pruebas con palabras clave",
+      "D) Separa los datos de prueba en ficheros externos"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La opción B) es correcta. El scripting lineal no reutiliza nada; cualquier cambio obliga a tocar muchos scripts. A) Es el menos mantenible. C) Eso es el enfoque por palabras clave. D) Eso es el enfoque dirigido por datos.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 3",
+    "points": 1,
+    "difficulty": "easy"
+  },
+  {
+    "id": 9090,
+    "chapter": 3,
+    "topic": "Enfoques de scripting",
+    "question": "¿Qué diferencia al scripting estructurado del lineal?",
+    "options": [
+      "A) Introduce estructuras de control y librerías de funciones reutilizables",
+      "B) Elimina la necesidad de programar",
+      "C) Se genera automáticamente a partir de modelos",
+      "D) Guarda los datos en una hoja de cálculo controlada por negocio"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La opción A) es correcta. El scripting estructurado añade reutilización y lógica, reduciendo la duplicación. B) Sigue requiriendo programación. C) Eso es la generación basada en modelos. D) Eso caracteriza al enfoque dirigido por datos.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 3",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9091,
+    "chapter": 3,
+    "topic": "Enfoques de scripting",
+    "question": "En una suite dirigida por palabras clave, ¿quién suele mantener la implementación técnica de cada palabra clave?",
+    "options": [
+      "A) Los ingenieros de automatización, mientras que los analistas combinan las palabras clave en casos de prueba",
+      "B) La herramienta, que las genera sola sin intervención",
+      "C) El equipo de operaciones de producción",
+      "D) Los usuarios finales del sistema"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La opción A) es correcta. El enfoque por palabras clave separa el diseño funcional de la implementación técnica. B) Alguien tiene que implementarlas. C) No es su responsabilidad. D) No suelen participar en la implementación técnica.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 3",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9092,
+    "chapter": 3,
+    "topic": "Enfoques de scripting",
+    "question": "Un banco quiere que los analistas de negocio definan pruebas de aceptación legibles, que se ejecuten automáticamente y sirvan también como documentación viva de las reglas. ¿Qué enfoque es el MÁS adecuado?",
+    "options": [
+      "A) Scripting lineal grabado por los analistas",
+      "B) Pruebas unitarias escritas por desarrollo",
+      "C) BDD, con escenarios en lenguaje Given-When-Then vinculados a código de automatización",
+      "D) Scripting estructurado sin separación de datos"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La opción C) es correcta. BDD combina especificación legible, ejecución automática y documentación viva. A) Los scripts grabados no son legibles ni mantenibles como documentación. B) No son legibles para negocio ni prueban aceptación. D) No ofrece legibilidad para perfiles de negocio.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 3",
+    "points": 3,
+    "difficulty": "hard"
+  },
+  {
+    "id": 9093,
+    "chapter": 3,
+    "topic": "Patrones de diseño",
+    "question": "¿Qué patrón agrupa varias operaciones de bajo nivel (por ejemplo, rellenar cinco campos y pulsar dos botones) tras una única operación de alto nivel como \"darAltaCliente\"?",
+    "options": [
+      "A) Capturar y reproducir",
+      "B) Observer",
+      "C) Singleton",
+      "D) Fachada (facade)"
+    ],
+    "correctAnswer": 3,
+    "explanation": "La opción D) es correcta. La fachada ofrece una interfaz simple sobre un conjunto de operaciones complejas. A) No es un patrón de diseño, sino un enfoque de scripting. B) Observer notifica cambios a suscriptores. C) Singleton garantiza una única instancia de una clase.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 3",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9094,
+    "chapter": 3,
+    "topic": "Patrones de diseño",
+    "question": "La suite crea una nueva conexión a base de datos en cada prueba y el servidor acaba rechazando conexiones. ¿Qué patrón ayuda a compartir una única instancia controlada?",
+    "options": [
+      "A) Flow model",
+      "B) Singleton",
+      "C) Data-driven",
+      "D) Page Object"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La opción B) es correcta. Singleton asegura una única instancia compartida de un recurso. A) Modela flujos de negocio, no la gestión de conexiones. C) Es un enfoque de scripting, no resuelve la gestión de recursos. D) Page Object modela pantallas, no recursos compartidos.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 3",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9095,
+    "chapter": 3,
+    "topic": "Patrones de diseño",
+    "question": "¿Qué ventaja PRINCIPAL aporta el patrón Page Object?",
+    "options": [
+      "A) Permitir automatizar sin conocer la aplicación",
+      "B) Centralizar los localizadores y las acciones de cada pantalla, de modo que un cambio de interfaz se corrige en un único sitio",
+      "C) Eliminar la necesidad de esperas",
+      "D) Acelerar la ejecución de las pruebas"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La opción B) es correcta. Esa centralización es lo que reduce el mantenimiento. A) Hay que conocer la aplicación para modelar las páginas. C) La sincronización sigue siendo necesaria. D) No tiene efecto relevante en la velocidad.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 3",
+    "points": 1,
+    "difficulty": "easy"
+  },
+  {
+    "id": 9096,
+    "chapter": 3,
+    "topic": "Principios de diseño",
+    "question": "Una clase de la TAS lee datos de Excel, gestiona el navegador, calcula resultados esperados y envía correos con el informe. ¿Qué principio incumple de forma MÁS clara?",
+    "options": [
+      "A) Segregación de interfaces",
+      "B) Inversión de dependencias",
+      "C) Sustitución de Liskov",
+      "D) Responsabilidad única"
+    ],
+    "correctAnswer": 3,
+    "explanation": "La opción D) es correcta. Una clase debería tener un único motivo para cambiar; aquí tiene cuatro. A) El enunciado no trata de interfaces. B) No es el problema más evidente del enunciado. C) No hay herencia en el enunciado.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 3",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9097,
+    "chapter": 3,
+    "topic": "Sincronización",
+    "question": "¿Por qué se desaconseja usar esperas fijas (por ejemplo, \"esperar 10 segundos\") en la automatización?",
+    "options": [
+      "A) Porque impiden ejecutar en paralelo",
+      "B) Hacen la suite lenta cuando sobra tiempo e inestable cuando el sistema tarda más de lo previsto",
+      "C) Porque las herramientas modernas no las permiten",
+      "D) Porque solo funcionan en pruebas de API"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La opción B) es correcta. Las esperas fijas no se adaptan a la realidad; las esperas por condición sí. A) No impiden el paralelismo. C) Muchas las permiten. D) Pueden usarse en cualquier tipo de prueba.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 3",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9098,
+    "chapter": 3,
+    "topic": "Requisitos de calidad de la TAS",
+    "question": "La TAS debe poder ejecutarse en Windows, Linux y contenedores de CI sin cambios. ¿Qué característica de calidad se está especificando?",
+    "options": [
+      "A) Portabilidad",
+      "B) Usabilidad",
+      "C) Eficiencia",
+      "D) Fiabilidad"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La opción A) es correcta. Ejecutar en distintos entornos sin modificaciones es portabilidad. B) Trata de la facilidad de uso. C) Trata del consumo de tiempo y recursos. D) La fiabilidad trata de funcionar sin fallos, no del entorno.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 3",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9099,
+    "chapter": 3,
+    "topic": "Abstracción y patrones",
+    "question": "Una TAS prueba la misma funcionalidad a través de la web, la app móvil y una API. ¿Qué diseño reduce MÁS la duplicación?",
+    "options": [
+      "A) Automatizar solo la web y suponer que los otros canales se comportan igual",
+      "B) Escribir tres suites independientes, una por canal",
+      "C) Usar capturar y reproducir en los tres canales",
+      "D) Definir los casos una vez en términos de negocio e implementar un adaptador distinto para cada canal"
+    ],
+    "correctAnswer": 3,
+    "explanation": "La opción D) es correcta. Separar la definición del canal permite reutilizar los mismos casos con distintos adaptadores. A) Deja sin cobertura dos canales. B) Triplica el mantenimiento. C) Multiplica la duplicación.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 3",
+    "points": 3,
+    "difficulty": "hard"
+  },
+  {
+    "id": 9100,
+    "chapter": 3,
+    "topic": "Requisitos de calidad de la TAS",
+    "question": "Los ingenieros tardan horas en entender por qué falla una prueba porque los mensajes solo dicen \"assertion failed\". ¿Qué característica de calidad de la TAS hay que mejorar?",
+    "options": [
+      "A) La portabilidad",
+      "B) La velocidad de ejecución",
+      "C) El número de pruebas",
+      "D) La capacidad de diagnóstico: mensajes de fallo y logs que indiquen qué se esperaba, qué se obtuvo y dónde"
+    ],
+    "correctAnswer": 3,
+    "explanation": "La opción D) es correcta. Una TAS bien diseñada facilita el análisis de fallos con información clara. A) No tiene relación con los mensajes de fallo. B) El problema es el análisis, no la duración. C) Más pruebas no aclaran los fallos.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 3",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9101,
+    "chapter": 4,
+    "topic": "Proyecto piloto",
+    "question": "¿Qué criterio es el MÁS adecuado para elegir el ámbito de un proyecto piloto de automatización?",
+    "options": [
+      "A) La parte más crítica y compleja del sistema para demostrar todo el potencial",
+      "B) Una parte que va a desaparecer en breve",
+      "C) Todo el sistema para no tener que repetir el trabajo",
+      "D) Un área representativa, con valor visible y de tamaño acotado, que permita aprender sin poner en riesgo entregas críticas"
+    ],
+    "correctAnswer": 3,
+    "explanation": "La opción D) es correcta. El piloto debe ser significativo pero manejable para obtener aprendizajes útiles. A) Aumenta mucho el riesgo de fracaso. B) Los aprendizajes no serían aplicables. C) Deja de ser un piloto.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 4",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9102,
+    "chapter": 4,
+    "topic": "Proyecto piloto",
+    "question": "¿Qué debe hacerse al terminar el proyecto piloto?",
+    "options": [
+      "A) Archivar el código del piloto",
+      "B) Evaluar los resultados frente a los objetivos definidos y decidir si se continúa, se ajusta o se cambia de enfoque",
+      "C) Cambiar de herramienta para comparar",
+      "D) Desplegar la solución en toda la organización sin más análisis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La opción B) es correcta. El piloto existe para tomar una decisión informada. A) Se pierden los aprendizajes y el trabajo útil. C) No es el paso natural sin evaluar antes. D) Se pierde el sentido del piloto.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 4",
+    "points": 1,
+    "difficulty": "easy"
+  },
+  {
+    "id": 9103,
+    "chapter": 4,
+    "topic": "Riesgos de despliegue",
+    "question": "Al desplegar la automatización en nuevos equipos, varios equipos dejan de usarla porque no saben interpretar los fallos. ¿Qué medida aborda la causa?",
+    "options": [
+      "A) Añadir más pruebas a la suite",
+      "B) Formación y documentación sobre el uso de la TAS y el análisis de resultados",
+      "C) Cambiar de herramienta",
+      "D) Ocultar los fallos en los informes"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La opción B) es correcta. El problema es de conocimiento de uso, no técnico. A) Más pruebas no ayudan a interpretar fallos. C) El problema persistiría con otra herramienta. D) Elimina información necesaria.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 4",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9104,
+    "chapter": 4,
+    "topic": "Riesgos de despliegue",
+    "question": "Tras actualizar el sistema operativo de las máquinas de CI, la mitad de las pruebas falla aunque el SUT no ha cambiado. ¿Qué riesgo se ha materializado?",
+    "options": [
+      "A) Un riesgo de falta de cobertura",
+      "B) Un riesgo de producto del SUT",
+      "C) Un riesgo de expectativas de la dirección",
+      "D) Un riesgo técnico de dependencias del entorno de ejecución de la TAS"
+    ],
+    "correctAnswer": 3,
+    "explanation": "La opción D) es correcta. La TAS depende de su entorno; los cambios en él deben gestionarse. A) La cobertura es la misma. B) El SUT no ha cambiado. C) No tiene relación con el enunciado.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 4",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9105,
+    "chapter": 4,
+    "topic": "Mantenibilidad del código",
+    "question": "¿Qué práctica mejora MÁS la mantenibilidad del código de automatización?",
+    "options": [
+      "A) Aplicar a la automatización los mismos estándares que al código de producción: revisiones, convenciones y control de versiones",
+      "B) Evitar comentarios y nombres descriptivos para ir más rápido",
+      "C) Permitir que cada ingeniero use su propio estilo",
+      "D) Copiar y pegar funciones entre scripts para que sean independientes"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La opción A) es correcta. El testware es software y necesita las mismas prácticas de calidad. B) Reduce la legibilidad. C) Dificulta que otros mantengan el código. D) Multiplica la duplicación.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 4",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9106,
+    "chapter": 4,
+    "topic": "Mantenibilidad del código",
+    "question": "Varias pruebas contienen el mismo bloque de 30 líneas para iniciar sesión. ¿Qué es lo más adecuado?",
+    "options": [
+      "A) Ejecutar el login solo una vez a la semana",
+      "B) Mantenerlo duplicado para que cada prueba sea autocontenida",
+      "C) Extraerlo a una función o componente reutilizable",
+      "D) Borrar las pruebas que lo contienen"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La opción C) es correcta. Eliminar la duplicación reduce el coste de cada cambio. A) No tiene sentido funcional. B) Cada cambio del login obligaría a tocar todas las pruebas. D) Se pierde cobertura.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 4",
+    "points": 1,
+    "difficulty": "easy"
+  },
+  {
+    "id": 9107,
+    "chapter": 4,
+    "topic": "Flakiness",
+    "question": "Una prueba falla un 5% de las veces sin cambios en el código. ¿Qué es lo PRIMERO que debe hacerse?",
+    "options": [
+      "A) Añadir tres reintentos automáticos y olvidarse",
+      "B) Borrarla inmediatamente",
+      "C) Aumentar todas las esperas de la suite",
+      "D) Investigar la causa (sincronización, datos compartidos, entorno…) antes de decidir cómo corregirla"
+    ],
+    "correctAnswer": 3,
+    "explanation": "La opción D) es correcta. Sin conocer la causa no se puede corregir de forma fiable. A) Oculta el problema y puede tapar defectos reales. B) Se pierde cobertura sin analizar. C) Ralentiza todo sin saber si es la causa.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 4",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9108,
+    "chapter": 4,
+    "topic": "Despliegue incremental",
+    "question": "¿Por qué se recomienda desplegar la automatización de forma incremental en la organización?",
+    "options": [
+      "A) Porque el despliegue completo es técnicamente imposible",
+      "B) Porque así nadie nota el cambio",
+      "C) Porque permite aprender de cada paso, ajustar la solución y gestionar mejor el cambio en los equipos",
+      "D) Porque las licencias solo se pueden comprar de una en una"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La opción C) es correcta. El despliegue gradual reduce riesgos técnicos y organizativos. A) No lo es, solo más arriesgado. B) El objetivo no es ocultarlo. D) No es el motivo.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 4",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9109,
+    "chapter": 4,
+    "topic": "Análisis de mantenibilidad",
+    "question": "Un análisis de la suite muestra que el 70% del tiempo de mantenimiento se dedica a actualizar localizadores de la interfaz. ¿Qué acción tiene MAYOR impacto?",
+    "options": [
+      "A) Dejar de ejecutar las pruebas de interfaz",
+      "B) Contratar más ingenieros de automatización",
+      "C) Grabar de nuevo todas las pruebas con capturar y reproducir",
+      "D) Centralizar los localizadores (por ejemplo con Page Objects) y acordar con desarrollo atributos estables para la automatización"
+    ],
+    "correctAnswer": 3,
+    "explanation": "La opción D) es correcta. Ataca la causa principal del mantenimiento: localizadores dispersos y poco estables. A) Se pierde cobertura. B) Aumenta la capacidad, pero no reduce el coste por cambio. C) Agravaría el problema.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 4",
+    "points": 3,
+    "difficulty": "hard"
+  },
+  {
+    "id": 9110,
+    "chapter": 4,
+    "topic": "Gestión de pruebas inestables",
+    "question": "¿Qué es una cuarentena de pruebas inestables?",
+    "options": [
+      "A) Apartar temporalmente las pruebas inestables del flujo que bloquea la build, con seguimiento para corregirlas o eliminarlas",
+      "B) Repetir la prueba hasta que pase",
+      "C) Ejecutar las pruebas inestables solo en producción",
+      "D) Borrar definitivamente las pruebas que fallan"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La opción A) es correcta. La cuarentena protege la pipeline sin olvidar las pruebas apartadas. B) Eso son reintentos, no cuarentena. C) No es una práctica adecuada. D) La cuarentena es temporal y con seguimiento.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 4",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9111,
+    "chapter": 4,
+    "topic": "Documentación de la TAS",
+    "question": "¿Qué documentación es MÁS útil para que un nuevo ingeniero pueda contribuir a la TAS?",
+    "options": [
+      "A) La lista de defectos encontrados el año anterior",
+      "B) Una guía de arquitectura, convenciones y cómo ejecutar y depurar la suite",
+      "C) El contrato de licencia de la herramienta",
+      "D) Ninguna, porque el código se explica solo"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La opción B) es correcta. Es lo que necesita para entender, ejecutar y modificar la solución. A) No explica la solución. C) No ayuda a contribuir. D) El código no transmite decisiones de arquitectura.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 4",
+    "points": 1,
+    "difficulty": "easy"
+  },
+  {
+    "id": 9112,
+    "chapter": 5,
+    "topic": "Integración en CI/CD",
+    "question": "¿Qué tipo de pruebas automatizadas conviene ejecutar en cada commit dentro de la pipeline?",
+    "options": [
+      "A) Ninguna: las pruebas se ejecutan solo antes de cada release",
+      "B) Un conjunto rápido y fiable, como las pruebas unitarias y de integración de componentes",
+      "C) La regresión completa de interfaz, aunque tarde varias horas",
+      "D) Las pruebas de rendimiento con carga máxima"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La opción B) es correcta. Cada commit necesita feedback en minutos; las suites largas se reservan para etapas posteriores. A) Se pierde la integración continua. C) Retrasa el feedback de cada commit. D) Son costosas y se ejecutan en otras etapas.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 5",
+    "points": 1,
+    "difficulty": "easy"
+  },
+  {
+    "id": 9113,
+    "chapter": 5,
+    "topic": "Integración en CI/CD",
+    "question": "Una etapa de pruebas de la pipeline falla. ¿Qué comportamiento es el MÁS adecuado?",
+    "options": [
+      "A) Repetir la etapa hasta que pase",
+      "B) Detener la promoción del artefacto a las siguientes etapas e informar al equipo con los detalles del fallo",
+      "C) Continuar el despliegue y revisar el fallo la semana siguiente",
+      "D) Desactivar la etapa para no bloquear al equipo"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La opción B) es correcta. Las pruebas actúan como puerta de calidad; un fallo no debe pasar inadvertido. A) Puede ocultar defectos reales. C) Anula el valor de la puerta de calidad. D) Elimina la protección.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 5",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9114,
+    "chapter": 5,
+    "topic": "Gestión de la configuración",
+    "question": "Una prueba automatizada pasa en la rama principal pero falla en la rama de una versión antigua que se mantiene. ¿Qué práctica lo evita?",
+    "options": [
+      "A) Borrar las pruebas de las versiones antiguas",
+      "B) Mantener una única versión del testware para todas las ramas",
+      "C) Versionar el testware en el mismo repositorio y ramas que el código del SUT al que prueba",
+      "D) Guardar el testware en una carpeta compartida sin control de versiones"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La opción C) es correcta. Así cada versión del SUT tiene las pruebas que le corresponden. A) Deja sin protección a las versiones mantenidas. B) No refleja las diferencias entre versiones. D) Impide saber qué versión corresponde a cada SUT.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 5",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9115,
+    "chapter": 5,
+    "topic": "Gestión de la configuración",
+    "question": "¿Por qué conviene fijar las versiones exactas de las librerías que usa la TAS?",
+    "options": [
+      "A) Para que la suite se ejecute más rápido",
+      "B) Porque las versiones nuevas siempre tienen errores",
+      "C) Para que las ejecuciones sean reproducibles y un cambio de dependencia no altere los resultados sin control",
+      "D) Para evitar tener que actualizarlas nunca"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La opción C) es correcta. Las dependencias sin fijar pueden cambiar entre ejecuciones y producir fallos no relacionados con el SUT. A) No afecta a la velocidad. B) No es así. D) Deben actualizarse de forma planificada.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 5",
+    "points": 1,
+    "difficulty": "easy"
+  },
+  {
+    "id": 9116,
+    "chapter": 5,
+    "topic": "Dobles de prueba",
+    "question": "La pasarela de pagos de terceros solo tiene un entorno de pruebas con disponibilidad limitada. ¿Cómo se puede probar el flujo de compra en cada commit?",
+    "options": [
+      "A) Ejecutar todas las pruebas contra la pasarela real en cada commit",
+      "B) Simular el pago marcando el pedido como pagado en la base de datos de producción",
+      "C) Sustituir la pasarela por un doble de prueba (stub o servicio virtualizado) y mantener pocas pruebas periódicas contra el entorno real",
+      "D) No probar el flujo de compra hasta producción"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La opción C) es correcta. Los dobles permiten feedback rápido; las pruebas reales esporádicas validan la integración. A) La disponibilidad limitada lo impide. B) Es peligroso e inapropiado. D) Deja una funcionalidad crítica sin probar.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 5",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9117,
+    "chapter": 5,
+    "topic": "Pirámide de pruebas",
+    "question": "Según la pirámide de pruebas, ¿cómo debería distribuirse la automatización?",
+    "options": [
+      "A) Muchas pruebas de interfaz y pocas unitarias",
+      "B) Solo pruebas de extremo a extremo, porque son las más realistas",
+      "C) El mismo número de pruebas en todos los niveles",
+      "D) Muchas pruebas unitarias, menos de integración/API y pocas pruebas de extremo a extremo por interfaz"
+    ],
+    "correctAnswer": 3,
+    "explanation": "La opción D) es correcta. Las pruebas de la base son más rápidas y baratas; las de la cima, más lentas y frágiles. A) Es el antipatrón del cono de helado. B) Serían lentas y costosas de mantener. C) No aprovecha las ventajas de cada nivel.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 5",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9118,
+    "chapter": 5,
+    "topic": "Pruebas de API",
+    "question": "¿Qué ventaja tienen las pruebas automatizadas a nivel de API frente a las de interfaz gráfica para validar reglas de negocio?",
+    "options": [
+      "A) No necesitan datos de prueba",
+      "B) Son más rápidas, más estables y pueden ejecutarse antes de que exista la interfaz",
+      "C) Sustituyen por completo a las pruebas de interfaz",
+      "D) Validan la experiencia visual del usuario"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La opción B) es correcta. La API es un interfaz más estable y directo con la lógica de negocio. A) También necesitan datos. C) La interfaz sigue necesitando algunas pruebas. D) La API no cubre aspectos visuales.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 5",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9119,
+    "chapter": 5,
+    "topic": "Despliegue en entornos",
+    "question": "Tras cada despliegue en el entorno de preproducción se ejecuta un pequeño conjunto de pruebas que verifica que la aplicación arranca y sus funciones principales responden. ¿Cómo se llaman?",
+    "options": [
+      "A) Pruebas de carga",
+      "B) Pruebas de humo (smoke tests)",
+      "C) Pruebas de mutación",
+      "D) Pruebas de aceptación de usuario"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La opción B) es correcta. Las pruebas de humo comprueban rápidamente que el despliegue es utilizable. A) Miden el comportamiento con carga. C) Evalúan la capacidad de detección de una suite. D) Son más amplias y suelen involucrar a usuarios.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 5",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9120,
+    "chapter": 5,
+    "topic": "Pruebas de API",
+    "question": "Una API de pedidos cambia de versión cada mes. Las pruebas de interfaz que la usan indirectamente fallan tras cada cambio y tardan horas. ¿Qué estrategia reduce MÁS el impacto?",
+    "options": [
+      "A) Congelar la versión de la API durante un año",
+      "B) Añadir más pruebas de interfaz para cubrir cada cambio",
+      "C) Probar la lógica de pedidos directamente a nivel de API en la pipeline y dejar pocas pruebas de interfaz de extremo a extremo",
+      "D) Ejecutar las pruebas de interfaz solo antes de cada release"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La opción C) es correcta. Las pruebas a nivel de API dan feedback rápido y localizan los cambios en su origen. A) No es realista ni deseable para el producto. B) Aumenta la lentitud y el mantenimiento. D) Retrasa la detección de problemas.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 5",
+    "points": 3,
+    "difficulty": "hard"
+  },
+  {
+    "id": 9121,
+    "chapter": 5,
+    "topic": "Despliegue en entornos",
+    "question": "¿Qué ventaja aporta crear el entorno de pruebas desde cero en cada ejecución de la pipeline (por ejemplo con contenedores)?",
+    "options": [
+      "A) Cada ejecución parte de un estado conocido y limpio, lo que hace los resultados reproducibles",
+      "B) Elimina la necesidad de datos de prueba",
+      "C) Garantiza que el SUT no tiene defectos",
+      "D) Hace innecesarias las pruebas unitarias"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La opción A) es correcta. Los entornos efímeros eliminan los restos de ejecuciones anteriores. B) Los datos siguen siendo necesarios. C) Ningún entorno lo garantiza. D) No tiene relación.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 5",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9122,
+    "chapter": 6,
+    "topic": "Recogida de datos",
+    "question": "Una prueba de interfaz falla en la ejecución nocturna. ¿Qué evidencia facilita MÁS el análisis a la mañana siguiente?",
+    "options": [
+      "A) El nombre del ingeniero que escribió la prueba",
+      "B) La duración total de la suite",
+      "C) Solo el número total de pruebas ejecutadas",
+      "D) Una captura de pantalla y el log detallado en el momento del fallo"
+    ],
+    "correctAnswer": 3,
+    "explanation": "La opción D) es correcta. La evidencia del momento exacto permite reconstruir qué pasó. A) No ayuda a analizar la causa. B) No explica el fallo. C) No dice nada del fallo.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 6",
+    "points": 1,
+    "difficulty": "easy"
+  },
+  {
+    "id": 9123,
+    "chapter": 6,
+    "topic": "Logging",
+    "question": "¿Qué característica debe tener un buen log de automatización?",
+    "options": [
+      "A) Niveles de detalle configurables, marcas de tiempo y pasos legibles que permitan seguir la ejecución",
+      "B) Incluir las contraseñas usadas para facilitar la depuración",
+      "C) Registrar todo siempre al máximo detalle",
+      "D) No registrar nada cuando la prueba pasa ni cuando falla"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La opción A) es correcta. Un log útil permite reconstruir la ejecución sin ruido innecesario. B) Expone secretos. C) Genera ruido y logs enormes difíciles de usar. D) No deja evidencias.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 6",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9124,
+    "chapter": 6,
+    "topic": "Selección de métricas",
+    "question": "¿Qué métrica muestra MEJOR el valor de la automatización para el negocio?",
+    "options": [
+      "A) Número de scripts creados por persona",
+      "B) Número de capturas de pantalla almacenadas",
+      "C) Número de líneas de código de automatización",
+      "D) Defectos detectados por la automatización antes de producción, relacionados con su severidad"
+    ],
+    "correctAnswer": 3,
+    "explanation": "La opción D) es correcta. Relaciona la automatización con el riesgo evitado. A) Incentiva cantidad sobre calidad. B) No tiene relación con el valor. C) Mide volumen, no valor.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 6",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9125,
+    "chapter": 6,
+    "topic": "Métricas de la suite",
+    "question": "La tasa de pruebas superadas de la suite es del 99%, pero varios defectos graves han llegado a producción en áreas automatizadas. ¿Qué indica?",
+    "options": [
+      "A) Que las pruebas no comprueban lo suficiente (oráculos débiles) o que la cobertura de riesgo es insuficiente",
+      "B) Que la automatización funciona perfectamente",
+      "C) Que la herramienta tiene un error en el informe",
+      "D) Que hay que reducir el número de pruebas"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La opción A) es correcta. Una tasa alta de éxito no implica que las pruebas detecten defectos. B) Los defectos escapados lo contradicen. C) No hay indicios de ello. D) No ataca el problema.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 6",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9126,
+    "chapter": 6,
+    "topic": "Análisis de fallos",
+    "question": "Al analizar los fallos de una ejecución, ¿por qué es útil clasificarlos (defecto del SUT, del testware, del entorno, de datos)?",
+    "options": [
+      "A) Porque la herramienta lo exige",
+      "B) Para poder ignorar los fallos de entorno",
+      "C) Para reducir el número de fallos que aparecen en el informe",
+      "D) Para dirigir cada fallo al responsable adecuado y detectar patrones que afectan a la fiabilidad de la TAS"
+    ],
+    "correctAnswer": 3,
+    "explanation": "La opción D) es correcta. La clasificación acelera la resolución y revela problemas sistemáticos. A) El motivo es la utilidad del análisis. B) Deben resolverse igualmente. C) El objetivo no es ocultar información.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 6",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9127,
+    "chapter": 6,
+    "topic": "Informes a interesados",
+    "question": "El equipo de desarrollo y la dirección reciben el mismo informe de 40 páginas con el detalle de cada prueba. ¿Qué mejora es la MÁS adecuada?",
+    "options": [
+      "A) Ampliar el informe con más detalle para ambos",
+      "B) Enviar solo el informe a la dirección",
+      "C) Dejar de enviar informes y que cada uno consulte los logs",
+      "D) Adaptar el informe a cada audiencia: detalle técnico para el equipo y un resumen de tendencias y riesgos para la dirección"
+    ],
+    "correctAnswer": 3,
+    "explanation": "La opción D) es correcta. Cada interesado necesita información distinta para tomar sus decisiones. A) Empeora el problema. B) El equipo necesita el detalle técnico. C) La dirección no analizará logs.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 6",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9128,
+    "chapter": 6,
+    "topic": "Análisis de tendencias",
+    "question": "Durante seis semanas la tasa de fallos atribuidos al entorno pasa del 2% al 18%, mientras que los fallos atribuidos al SUT se mantienen estables. ¿Qué conclusión y acción son las MÁS adecuadas?",
+    "options": [
+      "A) La calidad del SUT está empeorando y hay que frenar las entregas",
+      "B) La suite tiene demasiadas pruebas y hay que borrar la mitad",
+      "C) La fiabilidad del entorno de pruebas se está degradando; hay que investigar sus cambios recientes antes de que se pierda la confianza en la suite",
+      "D) No hace falta hacer nada porque los fallos de entorno no son defectos"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La opción C) es correcta. La tendencia apunta al entorno, no al producto; si no se corrige, los fallos falsos minarán la confianza. A) Los fallos del SUT están estables. B) No se deduce de los datos. D) Erosionan la confianza y el valor de la suite.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 6",
+    "points": 3,
+    "difficulty": "hard"
+  },
+  {
+    "id": 9129,
+    "chapter": 6,
+    "topic": "Paneles y visualización",
+    "question": "¿Qué aporta un panel (dashboard) con el histórico de ejecuciones de la suite?",
+    "options": [
+      "A) Permite ver tendencias de resultados, duración e inestabilidad a lo largo del tiempo",
+      "B) Garantiza que no habrá defectos en producción",
+      "C) Elimina la necesidad de logs",
+      "D) Sustituye la necesidad de analizar los fallos"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La opción A) es correcta. El valor del histórico está en las tendencias, que una ejecución aislada no muestra. B) Ninguna herramienta lo garantiza. C) Los logs siguen siendo necesarios para el detalle. D) Los fallos siguen requiriendo análisis.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 6",
+    "points": 1,
+    "difficulty": "easy"
+  },
+  {
+    "id": 9130,
+    "chapter": 6,
+    "topic": "Métricas de la suite",
+    "question": "¿Qué mide la métrica \"tiempo medio de análisis de fallos\"?",
+    "options": [
+      "A) Cuánto tarda desarrollo en corregir un defecto",
+      "B) Cuánto se tarda en determinar la causa de un fallo de una prueba automatizada",
+      "C) Cuánto tarda en ejecutarse cada prueba",
+      "D) Cuántos fallos hay por ejecución"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La opción B) es correcta. Un tiempo alto indica que la TAS no da suficiente información de diagnóstico. A) Eso es tiempo de corrección. C) Eso es duración de ejecución. D) Eso es tasa de fallos.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 6",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9131,
+    "chapter": 6,
+    "topic": "Trazabilidad",
+    "question": "¿Para qué sirve vincular cada prueba automatizada con los requisitos o riesgos que cubre?",
+    "options": [
+      "A) Para no tener que escribir logs",
+      "B) Para informar de la cobertura en términos de negocio y saber qué se ve afectado cuando una prueba falla",
+      "C) Para que el código de automatización ocupe menos",
+      "D) Para que las pruebas se ejecuten más rápido"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La opción B) es correcta. La trazabilidad traduce resultados técnicos a impacto en requisitos y riesgos. A) Son cosas distintas. C) No tiene relación. D) No afecta al tiempo.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 6",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9132,
+    "chapter": 6,
+    "topic": "Recogida de datos",
+    "question": "La suite se ejecuta en varios entornos y navegadores. ¿Qué dato es imprescindible guardar junto a cada resultado?",
+    "options": [
+      "A) La configuración de ejecución: entorno, navegador, versión del SUT y versión del testware",
+      "B) Únicamente si pasó o falló",
+      "C) El color del tema del navegador",
+      "D) El número de pestañas abiertas del ingeniero"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La opción A) es correcta. Sin la configuración, no se puede reproducir ni comparar un resultado. B) No basta para reproducir. C) No es relevante. D) No es relevante.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 6",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9133,
+    "chapter": 6,
+    "topic": "Métricas de la suite",
+    "question": "La duración de la suite ha pasado de 40 a 95 minutos en tres meses sin que haya aumentado mucho el número de pruebas. ¿Qué análisis es el MÁS útil?",
+    "options": [
+      "A) Ignorarlo mientras la suite pase",
+      "B) Comprar servidores más potentes sin analizar nada",
+      "C) Identificar las pruebas cuya duración más ha crecido y analizar sus causas (esperas, datos, entorno)",
+      "D) Eliminar las pruebas más antiguas"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La opción C) es correcta. El crecimiento se concentra normalmente en pocas pruebas; localizarlas permite actuar. A) El feedback se degrada y el problema crece. B) Puede no resolver la causa. D) La antigüedad no explica la duración.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 6",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9134,
+    "chapter": 7,
+    "topic": "Verificación del entorno",
+    "question": "¿Qué conviene verificar antes de lanzar una ejecución larga de la suite?",
+    "options": [
+      "A) Que el equipo de desarrollo está de acuerdo con los resultados esperados de cada prueba",
+      "B) Que el entorno, las dependencias y los datos necesarios están disponibles y correctamente configurados",
+      "C) Nada: si algo falla ya se verá en los resultados",
+      "D) Que la suite no tiene ninguna prueba fallida de la ejecución anterior"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La opción B) es correcta. Una comprobación previa evita horas de ejecución inútil. A) No es una verificación técnica previa. C) Desperdicia tiempo y recursos. D) No es un requisito para ejecutar.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 7",
+    "points": 1,
+    "difficulty": "easy"
+  },
+  {
+    "id": 9135,
+    "chapter": 7,
+    "topic": "Falsos positivos y negativos",
+    "question": "Una prueba automatizada falla aunque el SUT funciona correctamente. ¿Cómo se denomina este resultado?",
+    "options": [
+      "A) Verdadero positivo",
+      "B) Falso positivo",
+      "C) Falso negativo",
+      "D) Verdadero negativo"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La opción B) es correcta. Se informa de un fallo que no corresponde a un defecto real del SUT. A) Implicaría que hay un defecto real. C) El falso negativo es no detectar un defecto que sí existe. D) Implicaría que la prueba pasa correctamente.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 7",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9136,
+    "chapter": 7,
+    "topic": "Verificación de la capacidad de detección",
+    "question": "Una prueba de alta de clientes navega por todas las pantallas y termina sin ninguna comprobación del resultado. Siempre pasa. ¿Qué problema tiene?",
+    "options": [
+      "A) No verifica nada: sin aserciones sobre el resultado no puede detectar defectos, aunque ejecute el código",
+      "B) Que es demasiado lenta",
+      "C) Que debería ejecutarse en paralelo",
+      "D) Ninguno, porque si no falla el SUT es correcto"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La opción A) es correcta. Ejecutar no es comprobar; una prueba sin oráculo da una falsa sensación de cobertura. B) La duración no es el problema principal. C) El paralelismo no corrige la falta de comprobaciones. D) Que no falle no significa que el resultado sea correcto.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 7",
+    "points": 3,
+    "difficulty": "hard"
+  },
+  {
+    "id": 9137,
+    "chapter": 7,
+    "topic": "Análisis estático del testware",
+    "question": "¿Qué puede detectar el análisis estático aplicado al código de automatización?",
+    "options": [
+      "A) Duplicación, complejidad excesiva, código muerto e incumplimiento de convenciones",
+      "B) Defectos funcionales del SUT",
+      "C) Si los requisitos de negocio son correctos",
+      "D) El rendimiento del SUT con carga"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La opción A) es correcta. Son problemas de calidad del testware visibles sin ejecutarlo. B) Requieren ejecutar pruebas contra el SUT. C) El análisis del testware no valida requisitos. D) Requiere pruebas de rendimiento.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 7",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9138,
+    "chapter": 7,
+    "topic": "Revisión del testware",
+    "question": "¿Por qué deben revisarse los scripts de automatización antes de incorporarlos a la suite?",
+    "options": [
+      "A) Porque así lo exige la licencia de la herramienta",
+      "B) No hace falta: si la prueba pasa, es correcta",
+      "C) Porque son software: pueden tener defectos, malas prácticas o comprobaciones incorrectas",
+      "D) Porque las revisiones hacen que se ejecuten más rápido"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La opción C) es correcta. El testware necesita control de calidad como cualquier código. A) No es el motivo. B) Una prueba que pasa puede no comprobar nada. D) No es el objetivo principal.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 7",
+    "points": 1,
+    "difficulty": "easy"
+  },
+  {
+    "id": 9139,
+    "chapter": 7,
+    "topic": "Verificación de resultados esperados",
+    "question": "Una prueba compara el total de una factura con un valor calculado por la propia función del SUT que se está probando. ¿Qué problema tiene?",
+    "options": [
+      "A) Que no se puede ejecutar en paralelo",
+      "B) Que la prueba será demasiado lenta",
+      "C) El oráculo no es independiente: si la función tiene un defecto, el resultado esperado también será erróneo y la prueba pasará",
+      "D) Ninguno, es una práctica recomendada"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La opción C) es correcta. El resultado esperado debe obtenerse de forma independiente al código probado. A) No tiene relación. B) La velocidad no es el problema. D) Es un error de diseño del oráculo.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 7",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9140,
+    "chapter": 7,
+    "topic": "Verificación del entorno",
+    "question": "Antes de usar un nuevo entorno de CI para la suite, ¿qué verificación es la MÁS adecuada?",
+    "options": [
+      "A) Ejecutar un subconjunto conocido de pruebas y comparar sus resultados con los del entorno de referencia",
+      "B) Ninguna: si la configuración se copió, funcionará igual",
+      "C) Ejecutar la suite completa directamente en producción",
+      "D) Comprobar solo que el servidor está encendido"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La opción A) es correcta. Comparar contra resultados conocidos confirma que el entorno se comporta igual. B) Las diferencias ocultas son habituales. C) No es una práctica adecuada. D) No verifica el comportamiento.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 7",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9141,
+    "chapter": 7,
+    "topic": "Análisis de causa raíz",
+    "question": "Una misma prueba falla tres noches seguidas por un tiempo de espera agotado al conectar con el servicio de autenticación. ¿Cuál es el siguiente paso MÁS adecuado?",
+    "options": [
+      "A) Eliminar la prueba de la suite",
+      "B) Abrir directamente un defecto crítico al equipo de desarrollo",
+      "C) Comprobar la disponibilidad y configuración del servicio en el entorno antes de abrir un defecto del SUT",
+      "D) Aumentar el tiempo de espera a diez minutos"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La opción C) es correcta. El síntoma apunta al entorno; hay que confirmarlo antes de culpar al SUT. A) Se pierde cobertura. B) Puede ser un problema de entorno. D) Oculta el problema.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 7",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9142,
+    "chapter": 7,
+    "topic": "Revisión del testware",
+    "question": "En la revisión de un script se observa que la comprobación final está dentro de un bloque que captura cualquier excepción y la ignora. ¿Qué riesgo supone?",
+    "options": [
+      "A) La prueba puede pasar aunque la comprobación falle, generando falsos negativos",
+      "B) Que la prueba falle más a menudo",
+      "C) Ninguno, es una buena práctica de robustez",
+      "D) Que la prueba sea más lenta"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La opción A) es correcta. Capturar y silenciar excepciones oculta los fallos que la prueba debería detectar. B) Ocurre lo contrario. C) Es un antipatrón que oculta defectos. D) El efecto principal no es la duración.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 7",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9143,
+    "chapter": 7,
+    "topic": "Falsos positivos y negativos",
+    "question": "¿Por qué un falso negativo suele ser MÁS peligroso que un falso positivo?",
+    "options": [
+      "A) Porque consume más tiempo de ejecución",
+      "B) Porque siempre indica un problema de entorno",
+      "C) Porque deja pasar un defecto real sin que nadie lo note, dando una falsa sensación de seguridad",
+      "D) Porque bloquea la pipeline"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La opción C) es correcta. El falso positivo cuesta tiempo de análisis; el falso negativo deja escapar defectos. A) No es la diferencia relevante. B) No es así. D) Es el falso positivo el que bloquea.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 7",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9144,
+    "chapter": 8,
+    "topic": "Base de la mejora continua",
+    "question": "El equipo quiere mejorar su automatización pero cada persona propone algo distinto según su opinión. ¿Qué es lo MÁS adecuado?",
+    "options": [
+      "A) Aplicar todas las propuestas a la vez",
+      "B) Cambiar de herramienta como primera medida",
+      "C) Recoger datos de la suite (duración, inestabilidad, mantenimiento, defectos detectados) y priorizar según el impacto medido",
+      "D) Elegir la propuesta de la persona más veterana"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La opción C) es correcta. La mejora continua se basa en evidencias, no en preferencias. A) Dispersa el esfuerzo y no permite medir el efecto. B) Es una medida drástica sin análisis. D) No se basa en datos.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 8",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9145,
+    "chapter": 8,
+    "topic": "Mejora de los casos de prueba",
+    "question": "¿Qué mejora reduce el tiempo de una prueba de interfaz que dedica la mayor parte de su duración a preparar datos navegando por pantallas?",
+    "options": [
+      "A) Grabar de nuevo la prueba con capturar y reproducir",
+      "B) Preparar los datos mediante API o directamente en base de datos antes de la prueba",
+      "C) Ejecutar la prueba solo una vez al mes",
+      "D) Añadir más esperas antes de cada paso"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La opción B) es correcta. La preparación por API es mucho más rápida y estable que por interfaz. A) No cambia la forma de preparar datos. C) Reduce el feedback. D) Aumenta la duración.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 8",
+    "points": 1,
+    "difficulty": "easy"
+  },
+  {
+    "id": 9146,
+    "chapter": 8,
+    "topic": "Eliminación de pruebas",
+    "question": "Varias pruebas comprueban exactamente lo mismo que otras de un nivel inferior y más rápido. ¿Qué es lo MÁS adecuado?",
+    "options": [
+      "A) Mantenerlas todas por seguridad",
+      "B) Eliminar o consolidar las redundantes, manteniendo la cobertura en el nivel más eficiente",
+      "C) Eliminar las del nivel inferior",
+      "D) Duplicarlas en otro entorno"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La opción B) es correcta. Las pruebas redundantes aumentan duración y mantenimiento sin aportar cobertura. A) El coste supera el beneficio. C) Se perdería la opción más rápida y estable. D) Aumenta el problema.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 8",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9147,
+    "chapter": 8,
+    "topic": "Refactorización del testware",
+    "question": "¿Qué condición es necesaria para refactorizar con seguridad el código de automatización?",
+    "options": [
+      "A) Cambiar de lenguaje de programación",
+      "B) Que la suite tenga menos de un año",
+      "C) Detener todas las ejecuciones durante un mes",
+      "D) Poder comprobar, tras cada cambio, que las pruebas siguen detectando lo mismo que antes"
+    ],
+    "correctAnswer": 3,
+    "explanation": "La opción D) es correcta. Refactorizar es cambiar la estructura sin cambiar el comportamiento, y eso hay que verificarlo. A) No tiene relación. B) La antigüedad no es la condición. C) No es necesario.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 8",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9148,
+    "chapter": 8,
+    "topic": "Actualización de herramientas",
+    "question": "Sale una nueva versión mayor del framework de automatización. ¿Cómo debe abordarse la actualización?",
+    "options": [
+      "A) Evaluarla en una rama o entorno aislado, revisar los cambios incompatibles y migrar de forma planificada",
+      "B) Actualizar directamente en la rama principal el viernes por la tarde",
+      "C) No actualizar nunca para no romper nada",
+      "D) Esperar a que todas las pruebas fallen para actualizar"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La opción A) es correcta. Las actualizaciones mayores pueden romper el testware y deben gestionarse. B) Es arriesgado y sin control. C) Acumula deuda técnica y riesgos de seguridad. D) Actúa demasiado tarde.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 8",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9149,
+    "chapter": 8,
+    "topic": "Ampliación del alcance",
+    "question": "Además de ejecutar pruebas, ¿qué otra actividad puede automatizarse para mejorar la eficiencia del proceso de pruebas?",
+    "options": [
+      "A) La preparación de entornos y datos, y la generación de informes",
+      "B) La negociación de presupuesto con el cliente",
+      "C) La entrevista a los usuarios finales",
+      "D) La decisión de negocio sobre qué funcionalidades desarrollar"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La opción A) es correcta. La automatización puede ir más allá de la ejecución de casos. B) No tiene relación. C) Requiere interacción humana. D) No es una actividad de pruebas automatizable.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 8",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9150,
+    "chapter": 8,
+    "topic": "Mejora de los casos de prueba",
+    "question": "Una suite de 600 pruebas tiene 120 que fallan con frecuencia por cambios en la interfaz, 80 que nunca han detectado un defecto y 30 con datos caducados. Hay capacidad para una sola acción este sprint. ¿Cuál aporta MÁS?",
+    "options": [
+      "A) Actualizar los datos de las 30 primero",
+      "B) Estabilizar las 120 pruebas que fallan por cambios de interfaz, porque son las que más ruido y coste generan ahora",
+      "C) Añadir 100 pruebas nuevas",
+      "D) Borrar las 80 que nunca han detectado defectos"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La opción B) es correcta. Atacar primero la mayor fuente de coste y desconfianza da el mayor retorno inmediato. A) Tienen menor impacto que las 120 inestables. C) Aumenta el problema sin resolverlo. D) No detectar defectos no implica que no tengan valor de regresión.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 8",
+    "points": 3,
+    "difficulty": "hard"
+  },
+  {
+    "id": 9151,
+    "chapter": 8,
+    "topic": "Ampliación del alcance",
+    "question": "El equipo detecta que pierde mucho tiempo creando a mano informes de resultados para cada release. ¿Qué mejora de la automatización es la MÁS adecuada?",
+    "options": [
+      "A) Reducir el número de pruebas para que el informe sea más corto",
+      "B) Generar automáticamente el informe a partir de los resultados de ejecución, con el formato que necesitan los interesados",
+      "C) Contratar a alguien solo para hacer informes",
+      "D) Dejar de elaborar informes"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La opción B) es correcta. Automatizar tareas repetitivas del proceso de pruebas también es mejora continua. A) Pierde cobertura. C) No aprovecha la automatización. D) Los interesados los necesitan.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 8",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9152,
+    "chapter": 8,
+    "topic": "Mejora continua como proceso",
+    "question": "¿Cada cuánto debe revisarse la eficacia de la solución de automatización?",
+    "options": [
+      "A) De forma periódica y planificada, por ejemplo en las retrospectivas o en cada release",
+      "B) Solo cuando la suite deja de funcionar",
+      "C) Una única vez al terminar el piloto",
+      "D) Nunca, si la suite está en verde"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La opción A) es correcta. La mejora continua es un proceso recurrente, no un evento. B) Es reactivo y llega tarde. C) La solución evoluciona con el producto. D) Una suite en verde puede tener problemas ocultos.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 8",
+    "points": 1,
+    "difficulty": "easy"
+  },
+  {
+    "id": 9153,
+    "chapter": 8,
+    "topic": "Reestructuración del testware",
+    "question": "Con los años, la suite ha crecido sin estructura y nadie sabe qué cubre cada carpeta. ¿Qué mejora es la MÁS útil?",
+    "options": [
+      "A) Reorganizar el testware por áreas funcionales o de riesgo, con una convención clara de nombres y ubicación",
+      "B) Dejarla como está porque funciona",
+      "C) Juntar todas las pruebas en un único fichero",
+      "D) Renombrar las pruebas con números consecutivos"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La opción A) es correcta. Una estructura clara facilita encontrar, mantener y analizar las pruebas. B) El coste de mantenimiento seguirá creciendo. C) Empeora la navegación. D) Pierde la información sobre qué cubren.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 8",
+    "points": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9154,
+    "chapter": 8,
+    "topic": "Lecciones aprendidas",
+    "question": "Tras un incidente en el que la suite tardó una semana en volver a funcionar, ¿qué práctica ayuda a que no se repita?",
+    "options": [
+      "A) Documentarlo sin definir acciones",
+      "B) Olvidarlo una vez resuelto",
+      "C) Buscar al culpable y apartarlo del proyecto",
+      "D) Analizar las causas, registrar las lecciones aprendidas y convertirlas en acciones concretas con responsable"
+    ],
+    "correctAnswer": 3,
+    "explanation": "La opción D) es correcta. Las lecciones solo sirven si se traducen en cambios. A) No cambia nada. B) El problema puede repetirse. C) No resuelve las causas del sistema.",
+    "source": "ISTQBeasy — basada en el syllabus CTAL-TAE v2.0, cap. 8",
+    "points": 2,
+    "difficulty": "medium"
   }
 ]

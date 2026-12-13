@@ -18,12 +18,14 @@ export const CERTS = {
     level: 'Foundation Level',
     chapters: [1, 2, 3, 4, 5, 6],
     exam: { questions: 40, minutes: 65, points: 40, passPoints: 26, passPct: 65, timePerQuestion: 97 },
+    // Reparto de preguntas por capítulo en el examen real (syllabus CTFL v4.0)
+    examBlueprint: { 1: 8, 2: 6, 3: 4, 4: 11, 5: 9, 6: 2 },
     prerequisites: 'Ninguno. Es el punto de entrada al esquema de certificaciones ISTQB.',
     syllabusUrl: SITE.official.ctflSyllabus,
     dataSuffix: '',
     // Contadores del banco (validados en src/data/banks.test.js)
-    questionCount: 414,
-    chapterCounts: { 1: 77, 2: 71, 3: 47, 4: 109, 5: 92, 6: 18 },
+    questionCount: 402,
+    chapterCounts: { 1: 74, 2: 69, 3: 46, 4: 106, 5: 89, 6: 18 },
     hasTranslations: true,
     hasDiagrams: true,
     chapterNames: null, // usa las traducciones de i18n
@@ -43,12 +45,14 @@ export const CERTS = {
     chapters: [1, 2, 3, 4, 5, 6, 7, 8],
     // 40 preguntas / 90 minutos = 135 s por pregunta
     exam: { questions: 40, minutes: 90, points: 66, passPoints: 43, passPct: 65, timePerQuestion: 135 },
+    // Reparto aproximado, proporcional al tiempo de estudio de cada capítulo del syllabus
+    examBlueprint: { 1: 2, 2: 6, 3: 7, 4: 5, 5: 3, 6: 5, 7: 5, 8: 7 },
     prerequisites:
       'Tener el CTFL v4.0 (o una versión anterior del Foundation Level) y experiencia práctica real en automatización de pruebas.',
     syllabusUrl: SITE.official.taeSyllabus,
     dataSuffix: '_tae',
-    questionCount: 64,
-    chapterCounts: { 1: 5, 2: 9, 3: 11, 4: 8, 5: 7, 6: 8, 7: 7, 8: 9 },
+    questionCount: 154,
+    chapterCounts: { 1: 13, 2: 22, 3: 26, 4: 19, 5: 17, 6: 20, 7: 17, 8: 20 },
     hasTranslations: false, // de momento solo ES
     hasDiagrams: false,
     chapterNames: {

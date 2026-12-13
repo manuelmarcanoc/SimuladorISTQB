@@ -5,44 +5,26 @@ import { ARTICLES } from '../data/articles';
 import { SITE } from '../site.config';
 import { chaptersOf } from '../notes';
 import { FAQ } from '../data/faq_data';
+import HeroQuestion from '../components/HeroQuestion';
 
 const TOTAL_CHAPTERS = CERT_LIST.reduce((acc, c) => acc + chaptersOf(c.key).length, 0);
 
 const HomePage = () => (
   <div className="page home">
     <section className="hero">
-      <p className="hero-eyebrow">Preparación gratuita de certificaciones ISTQB</p>
-      <h1 className="hero-title">
-        Practica para tu examen ISTQB hasta que aprobarlo sea lo previsible
-      </h1>
-      <p className="hero-lede">
-        {TOTAL_QUESTIONS} preguntas con explicación razonada, apuntes de los {TOTAL_CHAPTERS} capítulos
-        de los syllabus, simulacros con el temporizador oficial y estadísticas que te dicen qué
-        capítulo tienes flojo. Sin registro y sin coste.
-      </p>
-      <div className="hero-actions">
-        <Link className="btn btn-primary" to="/simulador">Empezar un simulacro</Link>
-        <Link className="btn btn-secondary" to="/apuntes">Ver los apuntes</Link>
+      <div className="hero-copy">
+        <h1 className="hero-title">Practica el examen ISTQB hasta que aprobar sea lo normal</h1>
+        <p className="hero-lede">
+          {TOTAL_QUESTIONS} preguntas con la explicación de cada opción, apuntes de los{' '}
+          {TOTAL_CHAPTERS} capítulos del syllabus y simulacros con el tiempo real del examen. Para el
+          CTFL v4.0 y el CTAL-TAE v2.0, gratis y sin registrarte.
+        </p>
+        <div className="hero-actions">
+          <Link className="btn btn-primary" to="/simulador">Empezar un simulacro</Link>
+          <Link className="btn btn-secondary" to="/apuntes">Ver los apuntes</Link>
+        </div>
       </div>
-
-      <dl className="stat-row">
-        <div className="stat">
-          <dt>Preguntas con explicación</dt>
-          <dd className="tabular">{TOTAL_QUESTIONS}</dd>
-        </div>
-        <div className="stat">
-          <dt>Certificaciones</dt>
-          <dd className="tabular">{CERT_LIST.length}</dd>
-        </div>
-        <div className="stat">
-          <dt>Capítulos de apuntes</dt>
-          <dd className="tabular">{TOTAL_CHAPTERS}</dd>
-        </div>
-        <div className="stat">
-          <dt>Idiomas</dt>
-          <dd className="tabular">4</dd>
-        </div>
-      </dl>
+      <HeroQuestion />
     </section>
 
     <section className="section">
@@ -50,15 +32,15 @@ const HomePage = () => (
       <div className="cert-cards">
         {CERT_LIST.map((cert) => (
           <article className="cert-card" key={cert.key}>
-            <p className="cert-card-level">{cert.level}</p>
-            <h3>
+                        <h3>
               <Link to={`/certificaciones/${cert.slug}`}>{cert.label}</Link>
+              <span className="cert-card-level">{cert.level}</span>
             </h3>
             <p className="cert-card-summary">{cert.summary}</p>
             <ul className="cert-card-facts">
               <li>
                 <span>Examen</span>
-                <strong className="tabular">{cert.exam.questions} preguntas · {cert.exam.minutes} min</strong>
+                <strong className="tabular">{cert.exam.questions} preguntas en {cert.exam.minutes} min</strong>
               </li>
               <li>
                 <span>Para aprobar</span>
@@ -98,15 +80,15 @@ const HomePage = () => (
         <li>
           <h3>Repite lo que fallaste</h3>
           <p>
-            El modo <em>repasar errores</em> reúne las preguntas que has fallado. Es la parte del
-            estudio con mejor retorno: casi siempre son cuatro conceptos, no cuarenta.
+            <em>Repasar mis fallos</em> reúne las preguntas que has fallado en todas tus partidas y
+            las va quitando a medida que las aciertas. Casi siempre son cuatro conceptos, no cuarenta.
           </p>
         </li>
         <li>
           <h3>Simula el examen completo</h3>
           <p>
-            40 preguntas con el temporizador real de tu certificación. Acostumbrarte al reloj y a
-            la fatiga de lectura es la mitad de la preparación.
+            Los cuatro simulacros fijos tienen siempre las mismas 40 preguntas y el reparto por
+            capítulos del examen real, así puedes repetirlos y ver si tu nota sube.
           </p>
         </li>
       </ol>
@@ -123,7 +105,7 @@ const HomePage = () => (
           </article>
         ))}
       </div>
-      <p className="section-more"><Link to="/guias">Todas las guías →</Link></p>
+      <p className="section-more"><Link to="/guias">Ver todas las guías</Link></p>
     </section>
 
     <section className="section">

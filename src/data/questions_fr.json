@@ -15,51 +15,6 @@
     "source": "Práctica Adicional"
   },
   {
-    "id": 1002,
-    "chapter": 1,
-    "topic": "Fondamentaux des tests",
-    "question": "Une entreprise de logiciels développe des applications pour le secteur financier. L'équipe de direction demande au responsable des tests pourquoi les tests sont essentiels dans leur contexte, au-delà de la détection des défauts.\n\nLaquelle des raisons suivantes décrit le MIEUX pourquoi les tests sont nécessaires dans ce contexte ?",
-    "options": [
-      "Pour démontrer que le logiciel n'a aucun défaut avant sa livraison.",
-      "Pour fournir de la confiance sur le niveau de qualité du logiciel et respecter les exigences réglementaires du secteur.",
-      "Pour remplacer le processus de revue des exigences et réduire la documentation.",
-      "Pour s'assurer que tous les développeurs connaissent le code de l'ensemble du système."
-    ],
-    "correctAnswer": 1,
-    "explanation": "Dans le secteur financier, fournir de la confiance et respecter les réglementations est vital. Les tests ne peuvent pas démontrer l'absence de défauts (principe de l'erreur de l'absence de défauts).",
-    "source": "Práctica Adicional"
-  },
-  {
-    "id": 1003,
-    "chapter": 1,
-    "topic": "Fondamentaux des tests",
-    "question": "Vous évaluez la qualité des tests réalisés sur un logiciel avant sa mise en production. Vous observez que, bien que de nombreux tests aient été exécutés, des défauts importants persistent.\n\nLequel des sept principes des tests se reflète dans cette situation ?",
-    "options": [
-      "Les tests exhaustifs sont impossibles",
-      "Les défauts se regroupent",
-      "Les tests s'usent",
-      "L'erreur de l'absence de défauts"
-    ],
-    "correctAnswer": 1,
-    "explanation": "Les défauts ont tendance à se regrouper dans des modules spécifiques (regroupement de défauts ou Pareto).",
-    "source": "Práctica Adicional"
-  },
-  {
-    "id": 1007,
-    "chapter": 1,
-    "topic": "Fondamentaux des tests",
-    "question": "Laquelle des compétences suivantes est essentielle pour un testeur lorsqu'il évalue la qualité d'un produit logiciel ?\n\ni. Communication efficace\n\nii. Connaissances techniques\n\niii. Capacité d'analyse\n\niv. Gestion du temps  ",
-    "options": [
-      "i et ii sont essentielles ; iii et iv ne le sont pas",
-      "iii et iv sont essentielles ; i et ii ne le sont pas",
-      "ii et iii sont essentielles ; i et iv ne le sont pas",
-      "i et iii sont essentielles ; ii et iv ne le sont pas"
-    ],
-    "correctAnswer": 3,
-    "explanation": "La communication efficace et la capacité d'analyse (i et iii) sont primordiales selon le syllabus pour signaler les problèmes et concevoir les tests, bien que ii et iv aident également.",
-    "source": "Práctica Adicional"
-  },
-  {
     "id": 1008,
     "chapter": 1,
     "topic": "Fondamentaux des tests",
@@ -930,21 +885,6 @@
     "source": "banco-extra"
   },
   {
-    "id": 1009,
-    "chapter": 2,
-    "topic": "Tests tout au long du SDLC",
-    "question": "Laquelle des affirmations suivantes décrit le mieux l'importance des tests dans le cycle de vie de développement logiciel (SDLC) ?  ",
-    "options": [
-      "Les tests sont réalisés uniquement à la fin du SDLC pour vérifier le produit final.",
-      "Les tests doivent être planifiés et réalisés tout au long du SDLC pour détecter les problèmes tôt.",
-      "Les tests sont optionnels et ne sont nécessaires que si le client le demande.",
-      "Les tests se concentrent uniquement sur la fonctionnalité du logiciel et pas sur d'autres aspects."
-    ],
-    "correctAnswer": 1,
-    "explanation": "Réaliser les tests tout au long du SDLC (shift-left) est essentiel pour détecter et corriger les problèmes le plus tôt possible.",
-    "source": "Práctica Adicional"
-  },
-  {
     "id": 1010,
     "chapter": 2,
     "topic": "Tests tout au long du SDLC",
@@ -957,21 +897,6 @@
     ],
     "correctAnswer": 0,
     "explanation": "Le TDD consiste à écrire les tests (unitaires) avant d'écrire le code source qui les fait passer.",
-    "source": "Práctica Adicional"
-  },
-  {
-    "id": 1011,
-    "chapter": 2,
-    "topic": "Tests tout au long du SDLC",
-    "question": "Laquelle des affirmations suivantes décrit le mieux\n\ncomment l'approche « décalage vers la gauche » (shift-left) peut améliorer la qualité du logiciel ?",
-    "options": [
-      "Elle permet de détecter et corriger les défauts dans les étapes ultérieures du cycle de vie du développement.",
-      "Elle facilite l'intégration continue et la livraison précoce de valeur au client en trouvant les erreurs tôt.",
-      "Elle augmente la complexité du processus de développement en introduisant plus de tests dans les phases initiales.",
-      "Elle réduit le besoin de documentation en appliquant plus de tests utilisateur à la fin du cycle."
-    ],
-    "correctAnswer": 1,
-    "explanation": "Déplacer les tests vers la gauche permet de trouver les erreurs plus tôt, améliorant l'intégration et réduisant les coûts.",
     "source": "Práctica Adicional"
   },
   {
@@ -1890,21 +1815,6 @@
     "source": "Errores Reportados - Set 2"
   },
   {
-    "id": 1044,
-    "chapter": 3,
-    "topic": "Tests statiques",
-    "question": "L'auteur d'un document de conception dirige une session de revue. Un scribe consigne les défauts trouvés. Les participants peuvent poser des questions librement et l'auteur explique sa conception. Aucun critère d'entrée ou de sortie formel n'est utilisé.\n\nQuel type de revue ce scénario décrit-il ?",
-    "options": [
-      "Inspection",
-      "Revue technique",
-      "Walkthrough",
-      "Revue informelle"
-    ],
-    "correctAnswer": 2,
-    "explanation": "Le walkthrough est dirigé par l'auteur, dispose d'un scribe et n'a pas de critères d'entrée ou de sortie formels.",
-    "source": "Errores Reportados - Set 2"
-  },
-  {
     "id": 264,
     "chapter": 3,
     "topic": "Tests statiques",
@@ -2352,36 +2262,6 @@
     ],
     "correctAnswer": 1,
     "explanation": "Lorsqu'une table est massive (ex. 2^N règles), la stratégie suggérée par l'ISTQB est de minimiser en utilisant une approche basée sur les risques.",
-    "source": "Práctica Adicional"
-  },
-  {
-    "id": 1023,
-    "chapter": 4,
-    "topic": "Techniques d'analyse et de conception des tests",
-    "question": "Laquelle des affirmations suivantes sur les critères de couverture dans les tests de transition d'états est CORRECTE ?  ",
-    "options": [
-      "La couverture de tous les états est plus forte que la couverture des transitions valides",
-      "La couverture des transitions valides garantit une couverture complète de tous les états",
-      "La couverture de toutes les transitions inclut uniquement les transitions valides",
-      "Pour atteindre la couverture des transitions valides, vous ne devez tester qu'une seule transition par cas de test"
-    ],
-    "correctAnswer": 1,
-    "explanation": "Si vous couvrez toutes les transitions valides (flèches), vous avez nécessairement visité tous les états (nœuds). Par conséquent, la couverture des transitions valides est plus forte que la couverture des états.",
-    "source": "Práctica Adicional"
-  },
-  {
-    "id": 1024,
-    "chapter": 4,
-    "topic": "Techniques d'analyse et de conception des tests",
-    "question": "Laquelle des affirmations suivantes est vraie concernant la couverture des instructions dans les tests logiciels ?  ",
-    "options": [
-      "La couverture des instructions garantit que tous les cas de test ont trouvé des défauts.",
-      "Atteindre 100 % de couverture des instructions signifie que toutes les instructions du code ont été exécutées au moins une fois.",
-      "La couverture des instructions est sans importance si des tests fonctionnels exhaustifs sont réalisés.",
-      "Une couverture des instructions de 100 % garantit qu'il n'y a pas de boucles dans le code."
-    ],
-    "correctAnswer": 1,
-    "explanation": "100 % de couverture des instructions signifie que chaque ligne/instruction a été exécutée au moins une fois.",
     "source": "Práctica Adicional"
   },
   {
@@ -3645,21 +3525,6 @@
     "source": "Práctica Adicional"
   },
   {
-    "id": 1006,
-    "chapter": 5,
-    "topic": "Gestion des activités de test",
-    "question": "Laquelle des activités suivantes est TYPIQUE d'un rôle de responsable des tests ?  ",
-    "options": [
-      "Développer des cas de test",
-      "Gérer l'équipe de test",
-      "Exécuter des tests automatisés",
-      "Réaliser l'analyse des défauts"
-    ],
-    "correctAnswer": 1,
-    "explanation": "Le responsable des tests supervise, planifie et gère. Développer et exécuter des cas est généralement le rôle du testeur.",
-    "source": "Práctica Adicional"
-  },
-  {
     "id": 1030,
     "chapter": 5,
     "topic": "Gestion des activités de test",
@@ -3687,21 +3552,6 @@
     ],
     "correctAnswer": 0,
     "explanation": "La définition des critères d'acceptation est un critère d'entrée qui garantit que les exigences sont claires avant de commencer les tests. (Les options B et D sont des critères de sortie).",
-    "source": "Errores Reportados - Set 2"
-  },
-  {
-    "id": 1036,
-    "chapter": 5,
-    "topic": "Gestion des activités de test",
-    "question": "Votre équipe en est à la troisième itération d'un projet agile. Les efforts de test des itérations précédentes étaient : Itération 1 : 45 personnes-jours, Itération 2 : 52 personnes-jours. En utilisant l'extrapolation,\n\nquelle serait l'estimation la plus appropriée pour l'Itération 3 ?",
-    "options": [
-      "45 personnes-jours (le minimum historique)",
-      "48,5 personnes-jours (moyenne des deux itérations)",
-      "52 personnes-jours (tendance croissante)",
-      "59 personnes-jours (extrapolation de la tendance)"
-    ],
-    "correctAnswer": 1,
-    "explanation": "Selon le syllabus, en extrapolation l'équipe peut extrapoler l'effort de test de la prochaine itération comme l'effort moyen des dernières itérations. Avec deux itérations, la moyenne est (45 + 52) / 2 = 48,5 jours.",
     "source": "Errores Reportados - Set 2"
   },
   {
@@ -5671,22 +5521,6 @@
   },
   {
     "chapter": 4,
-    "topic": "Tabla de Decisiones",
-    "difficulty": "medium",
-    "question": "Dans une table de décision pour un système d'approbation de prêt, vous avez les conditions suivantes :\n\n- Âge ≥ 18 ans\n- Revenu ≥ 30 000 $\n- Bon historique de crédit\n- Employé depuis ≥ 2 ans\n\nSi vous vouliez minimiser la table en raison du grand nombre de combinaisons,\n\nquelle serait la meilleure stratégie ?",
-    "options": [
-      "Éliminer toutes les conditions moins importantes",
-      "Utiliser une approche basée sur les risques pour réduire les règles à tester",
-      "Combiner toutes les conditions en une seule règle",
-      "Créer plusieurs petites tables séparées"
-    ],
-    "correctAnswer": 1,
-    "explanation": "A. Incorrect. L'élimination de conditions peut laisser d'importantes lacunes dans la couverture. B. Correct. Selon le syllabus, « s'il y a de nombreuses conditions, exercer toutes les règles de décision peut prendre beaucoup de temps, car le nombre de règles croît de manière exponentielle avec le nombre de conditions. Dans un tel cas, pour réduire le nombre de règles qui doivent être exercées, on peut utiliser une table de décision minimisée ou une approche basée sur les risques. » C. Incorrect. Combiner toutes les conditions ne résout pas le problème de la complexité. D. Incorrect. Plusieurs tables séparées ne traitent pas le problème des combinaisons exponentielles efficacement sans analyse des risques.",
-    "source": "User Provided Batch 8",
-    "id": "q_batch8_22"
-  },
-  {
-    "chapter": 4,
     "topic": "Basadas en Experiencia",
     "difficulty": "medium",
     "question": "Laquelle des affirmations suivantes décrit LE MIEUX la façon dont l'estimation d'erreur (error guessing) est utilisée dans les tests de logiciels ?",
@@ -5764,22 +5598,6 @@
     "explanation": "A. Incorrect. N'utiliser que le minimum ne prend pas en compte la tendance ou la variabilité. B. Correct. Selon le syllabus, lors de l'extrapolation, « l'équipe peut extrapoler l'effort de test dans la prochaine itération comme la moyenne de l'effort des trois dernières itérations. » Avec seulement deux itérations disponibles, la moyenne serait de (45 + 52) ÷ 2 = 48,5 jours-personne. C. Incorrect. Utiliser uniquement la dernière valeur n'applique pas le concept d'extrapolation basée sur l'historique. D. Incorrect. Bien que cela puisse être une extrapolation de tendance, le syllabus mentionne spécifiquement d'utiliser la moyenne.",
     "source": "User Provided Batch 8",
     "id": "q_batch8_32"
-  },
-  {
-    "chapter": 5,
-    "topic": "Riesgos",
-    "difficulty": "hard",
-    "question": "Vous disposez des cas de test suivants pour un système bancaire en ligne :\n\n| Cas | Risque de fonctionnalité | Probabilité du risque | Impact du risque | Dépendance |\n|---|---|---|---|---|\n| TC1 | Connexion | 2 | 2 | Aucune |\n| TC2 | Consulter le solde | 3 | 3 | TC1 |\n| TC3 | Transférer de l'argent | 2 | 2 | TC1, TC2 |\n| TC4 | Changer le code PIN | 4 | 4 | TC1 |\n\nEn appliquant la hiérarchisation basée sur les risques, où l'impact et la probabilité sont mesurés sur une échelle de 1 à 5 (1=Très Élevé, 2=Élevé, 3=Moyen, 4=Faible, 5=Très Faible),\n\nquel serait l'ordre d'exécution LE PLUS approprié ?",
-    "options": [
-      "TC1, TC3, TC2, TC4",
-      "TC1, TC2, TC3, TC4",
-      "TC3, TC1, TC2, TC4",
-      "TC1, TC4, TC2, TC3"
-    ],
-    "correctAnswer": 1,
-    "explanation": "A. Incorrect. Problème 1 : TC3 dépend de TC2 (nécessite le solde consulté), mais TC3 est exécuté avant TC2. Cela brise la dépendance. Problème 2 : TC2 a un niveau de risque plus élevé (9) que TC4 (16), mais TC4 est exécuté avant TC2. Mauvaise hiérarchisation des risques. B. Correct. TC1 en premier : Il est indépendant et sert de base à tous les autres. TC2 avant TC3/TC4 : TC2 a un niveau de risque plus élevé (9) que TC4 (16), et TC3 dépend de TC2. C. Incorrect. Problème critique : TC3 dépend de TC1 et TC2, mais est exécuté en premier, avant les deux. Il échouera par manque de dépendances. D. Incorrect. Problème 1 : TC2 a un niveau de risque plus élevé (9) que TC4 (16), mais TC4 est exécuté avant TC2. Mauvaise hiérarchisation des risques. Problème 2 : TC3 dépend de TC2, mais TC2 est exécuté après TC3. Brise la dépendance.",
-    "source": "User Provided Batch 8",
-    "id": "q_batch8_33"
   },
   {
     "chapter": 2,
@@ -5972,5 +5790,305 @@
     "correctAnswer": 1,
     "explanation": "B. Correct. Commencez par TC1 (le seul sans dépendances). Après TC1, sont disponibles TC2 (risque=4), TC4 (risque=6) et TC6 (risque=16). Choisissez TC2 car son risque est plus élevé (valeur plus faible). Après TC2, TC5 est débloqué. Disponibles: TC4 (6), TC5 (2), TC6 (16). Choisissez TC5. Après TC5, TC3 est débloqué. Disponibles: TC3 (1), TC4 (6), TC6 (16). Choisissez TC3. Après TC3, il reste TC4 (6) et TC6 (16). Choisissez TC4, puis finalement TC6.\n\nA. Incorrect. Exécute TC4 avant TC2, mais TC2 a un risque plus élevé (4 vs 6).\nC. Incorrect. Ignore complètement les dépendances et ne trie que par risque mathématique.\nD. Incorrect. Exécute TC4 avant TC5, même si après l'exécution de TC2, TC5 est débloqué et a un risque beaucoup plus élevé (2) que TC4 (6).",
     "source": "Antigravity Custom"
+  },
+  {
+    "chapter": 1,
+    "topic": "Fondamentaux des tests",
+    "question": "Dans un projet logiciel, l'équipe décide d'appliquer exactement la même approche et le même niveau de rigueur pour tester un système de contrôle du trafic aérien que pour une application de divertissement mobile. Quel principe du test ignore-t-elle ?",
+    "options": [
+      "A) Tester tôt économise du temps et de l'argent",
+      "B) Les tests dépendent du contexte",
+      "C) Les tests montrent la présence de défauts, pas leur absence",
+      "D) L'illusion de l'absence de défauts"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Le principe « Les tests dépendent du contexte » indique que les systèmes se testent différemment selon leur finalité, leur risque et leur impact.",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1088
+  },
+  {
+    "chapter": 1,
+    "topic": "Fondamentaux des tests",
+    "question": "Laquelle des propositions suivantes décrit précisément la différence entre erreur, défaut et défaillance selon le glossaire ISTQB ?",
+    "options": [
+      "A) Une erreur est causée par un défaut, qui provoque à son tour une défaillance.",
+      "B) Un défaut est une action humaine qui produit une défaillance.",
+      "C) Une erreur humaine produit un défaut qui, une fois exécuté, peut provoquer une défaillance.",
+      "D) Une défaillance est l'état interne du logiciel qui génère un défaut."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Une personne commet une erreur, qui introduit un défaut dans le code ou un document. Si le code contenant ce défaut est exécuté, il peut produire une défaillance.",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1089
+  },
+  {
+    "chapter": 1,
+    "topic": "Fondamentaux des tests",
+    "question": "Lors de la revue des exigences, le testeur remarque que la spécification d'un champ mot de passe est contradictoire. À quelle contribution du test correspond ce scénario ?",
+    "options": [
+      "A) Empêcher les défauts de passer aux phases de conception et de codage.",
+      "B) Garantir qu'il n'y aura aucune défaillance en production.",
+      "C) Augmenter la confiance des développeurs dans le code.",
+      "D) Exécuter des tests statiques pour réduire le temps d'exécution."
+    ],
+    "correctAnswer": 0,
+    "explanation": "Détecter des défauts dans les exigences évite qu'ils se propagent aux phases suivantes comme la conception ou le codage (détection précoce).",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1090
+  },
+  {
+    "chapter": 2,
+    "topic": "Tests tout au long du SDLC",
+    "question": "Une équipe travaille sur un projet agile et livre de petits incréments fonctionnels toutes les deux semaines. Quelle affirmation décrit le mieux le test dans ce contexte ?",
+    "options": [
+      "A) Les tests d'acceptation ne sont réalisés qu'à la fin du projet.",
+      "B) Les activités de test sont intégrées en continu tout au long de chaque itération.",
+      "C) Les développeurs ne participent pas aux tests afin de préserver l'indépendance.",
+      "D) Les tests de régression sont évités car le code est nouveau à chaque itération."
+    ],
+    "correctAnswer": 1,
+    "explanation": "Dans les cycles de vie agiles, le test est une activité continue qui se déroule pendant toute l'itération, et pas seulement dans une phase finale.",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1091
+  },
+  {
+    "chapter": 2,
+    "topic": "Tests tout au long du SDLC",
+    "question": "Quel est l'objectif principal des tests de régression ?",
+    "options": [
+      "A) Confirmer qu'un défaut signalé auparavant a été corrigé.",
+      "B) S'assurer que les modifications n'ont pas introduit de défaillances dans des zones du code qui fonctionnaient.",
+      "C) Valider que le système répond aux attentes de l'utilisateur final.",
+      "D) Mesurer les performances du système sous charge extrême."
+    ],
+    "correctAnswer": 1,
+    "explanation": "Les tests de régression s'exécutent pour confirmer que les modifications du code n'ont pas eu d'effets indésirables (nouveaux défauts) dans les parties du système non modifiées.",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1092
+  },
+  {
+    "chapter": 2,
+    "topic": "Tests tout au long du SDLC",
+    "question": "Quel niveau de test est le plus étroitement lié au fait de s'assurer que le système répond aux besoins des utilisateurs et aux processus métier ?",
+    "options": [
+      "A) Tests de composants",
+      "B) Tests d'intégration de composants",
+      "C) Tests système",
+      "D) Tests d'acceptation"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Les tests d'acceptation (notamment l'UAT) visent à valider que le système prend en charge les processus métier et convient à ses utilisateurs.",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1093
+  },
+  {
+    "chapter": 3,
+    "topic": "Tests statiques",
+    "question": "Lequel des éléments suivants est un bénéfice principal de l'analyse statique du code par rapport au test dynamique ?",
+    "options": [
+      "A) Elle permet d'évaluer le comportement du système en cas de saturation mémoire.",
+      "B) Elle peut détecter des vulnérabilités de sécurité et des problèmes de maintenabilité avant l'exécution du code.",
+      "C) Elle garantit que le logiciel satisfait les exigences utilisateur.",
+      "D) Elle évalue l'interface utilisateur dans différents navigateurs."
+    ],
+    "correctAnswer": 1,
+    "explanation": "L'analyse statique examine le code source sans l'exécuter, ce qui la rend idéale pour trouver tôt des problèmes de style, de maintenabilité ou de sécurité.",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1094
+  },
+  {
+    "chapter": 3,
+    "topic": "Tests statiques",
+    "question": "Dans un processus de revue formelle (comme une inspection), quel est le rôle typique du scribe (secrétaire) ?",
+    "options": [
+      "A) Animer la réunion et veiller au respect du processus.",
+      "B) Présenter le document pas à pas aux autres participants.",
+      "C) Consigner tous les défauts trouvés et les décisions prises pendant la réunion.",
+      "D) Corriger immédiatement les défauts signalés."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Le scribe a pour rôle de consigner avec précision les problèmes, défauts et points ouverts soulevés pendant la réunion de revue.",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1095
+  },
+  {
+    "chapter": 4,
+    "topic": "Techniques d'analyse et de conception des tests",
+    "question": "Dans un système de réservation, la règle est : de 0 à 2 ans le billet est gratuit, de 3 à 12 ans il est à moitié prix, et à partir de 13 ans il est plein tarif. En appliquant l'analyse des valeurs limites (BVA) à 2 valeurs, quelles sont les valeurs limites pour la partition 3–12 ans ?",
+    "options": [
+      "A) 2, 3, 12, 13",
+      "B) 3, 12",
+      "C) 2, 3, 4, 11, 12, 13",
+      "D) 0, 2, 3, 12, 13"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Avec la BVA à 2 valeurs, chaque limite de la partition [3, 12] est testée sur la limite et juste à l'extérieur. Limite inférieure : 3 et 2. Limite supérieure : 12 et 13.",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1096
+  },
+  {
+    "chapter": 4,
+    "topic": "Techniques d'analyse et de conception des tests",
+    "question": "Que mesure la couverture des instructions (statement coverage) ?",
+    "options": [
+      "A) Le pourcentage d'instructions exécutables exercées par une suite de tests.",
+      "B) Le pourcentage de combinaisons de décisions testées.",
+      "C) Le nombre de fonctions ou méthodes appelées.",
+      "D) Le degré de couverture des spécifications d'exigences."
+    ],
+    "correctAnswer": 0,
+    "explanation": "La couverture des instructions mesure la proportion d'instructions (lignes de code exécutables) exécutées au moins une fois par les cas de test.",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1097
+  },
+  {
+    "chapter": 4,
+    "topic": "Techniques d'analyse et de conception des tests",
+    "question": "Vous testez sans spécification écrite formelle, en vous appuyant sur votre expérience de systèmes bancaires similaires pour trouver des défauts. Quelle technique utilisez-vous principalement ?",
+    "options": [
+      "A) Partitions d'équivalence",
+      "B) Tests exploratoires",
+      "C) Tests boîte blanche",
+      "D) Table de décision"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Les tests exploratoires reposent fortement sur les connaissances, l'intuition et l'expérience du testeur, qui conçoit et exécute les tests en même temps.",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1098
+  },
+  {
+    "chapter": 4,
+    "topic": "Techniques d'analyse et de conception des tests",
+    "question": "Un distributeur automatique autorise 3 tentatives de code PIN erronées avant de bloquer la carte. Quelle technique boîte noire est la plus adaptée pour modéliser et tester ce comportement ?",
+    "options": [
+      "A) Test de transition d'états",
+      "B) Couverture des instructions",
+      "C) Partitions d'équivalence",
+      "D) Analyse statique"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Le système change d'état (de normal à bloqué) après une séquence d'événements (3 PIN erronés). Le test de transition d'états est idéal pour cela.",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1099
+  },
+  {
+    "chapter": 5,
+    "topic": "Gestion des activités de test",
+    "question": "Selon le syllabus, lequel des éléments suivants est un exemple de risque produit (risque qualité) ?",
+    "options": [
+      "A) L'environnement de test ne sera pas prêt à la date de démarrage prévue.",
+      "B) Un nouveau matériel ne fonctionne pas avec le système d'exploitation actuel, ce qui provoque des erreurs de calcul.",
+      "C) Le budget de l'équipe QA est réduit de moitié.",
+      "D) Un testeur clé est en arrêt maladie pendant deux semaines."
+    ],
+    "correctAnswer": 1,
+    "explanation": "Les risques produit sont liés à des défaillances de la qualité du logiciel lui-même. Les autres options sont des risques projet.",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1100
+  },
+  {
+    "chapter": 5,
+    "topic": "Gestion des activités de test",
+    "question": "Dans un rapport de défaut efficace, pourquoi est-il essentiel d'inclure les étapes pour reproduire le problème ?",
+    "options": [
+      "A) Pour justifier le salaire du testeur et documenter son temps de travail.",
+      "B) Pour que les développeurs puissent observer la défaillance dans leur propre environnement et confirmer la correction.",
+      "C) Pour que l'outil de gestion des défauts puisse classer automatiquement la priorité.",
+      "D) Pour que le client puisse exécuter le même test."
+    ],
+    "correctAnswer": 1,
+    "explanation": "Les étapes de reproduction permettent au développeur de recréer la défaillance dans son environnement pour isoler le défaut, le déboguer et vérifier que la correction fonctionne.",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1101
+  },
+  {
+    "chapter": 5,
+    "topic": "Gestion des activités de test",
+    "question": "Quel facteur est généralement utilisé dans les techniques d'estimation basées sur les métriques ?",
+    "options": [
+      "A) L'intuition des experts seniors (Planning Poker).",
+      "B) Les données historiques de projets antérieurs de taille et de complexité similaires.",
+      "C) Le budget maximal du client.",
+      "D) Le nombre de jours restant avant la date de livraison."
+    ],
+    "correctAnswer": 1,
+    "explanation": "L'estimation basée sur les métriques utilise les données historiques de projets antérieurs pour calculer l'effort nécessaire.",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1102
+  },
+  {
+    "chapter": 6,
+    "topic": "Outils de test",
+    "question": "Quel est un risque typique associé à l'introduction d'un nouvel outil d'automatisation dans une équipe ?",
+    "options": [
+      "A) L'outil exécutera les tests beaucoup plus vite qu'un humain.",
+      "B) Sous-estimer l'effort nécessaire pour maintenir les scripts de test lorsque l'application évolue.",
+      "C) Les développeurs écrivent du code de meilleure qualité.",
+      "D) Une réduction de la charge de travail des tests répétitifs."
+    ],
+    "correctAnswer": 1,
+    "explanation": "Un risque fréquent est de sous-estimer le temps, le coût et l'effort nécessaires pour maintenir les scripts et les artefacts de test produits avec l'outil.",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1103
+  },
+  {
+    "chapter": 6,
+    "topic": "Outils de test",
+    "question": "Quel est l'objectif principal d'un outil de préparation des données de test ?",
+    "options": [
+      "A) Exécuter automatiquement les cas de test et comparer les résultats.",
+      "B) Analyser le code source pour trouver des violations des normes de codage.",
+      "C) Générer, manipuler et masquer de grands volumes de données à utiliser pendant les tests.",
+      "D) Surveiller les performances du serveur en production."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Les outils de données de test aident à créer, extraire ou anonymiser des données pour alimenter les bases et disposer d'environnements de test prêts.",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1104
+  },
+  {
+    "chapter": 4,
+    "topic": "Techniques d'analyse et de conception des tests",
+    "question": "En conception de tests, quelle technique garantit que des combinaisons précises de conditions d'entrée produisent les bonnes règles métier ?",
+    "options": [
+      "A) Analyse statique",
+      "B) Table de décision",
+      "C) Test de transition d'états",
+      "D) Estimation d'erreurs"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Les tables de décision sont la principale technique pour tester des règles métier complexes qui dépendent de plusieurs conditions d'entrée en interaction.",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1105
+  },
+  {
+    "chapter": 5,
+    "topic": "Gestion des activités de test",
+    "question": "À quoi fait référence le concept de quadrants des tests agiles ?",
+    "options": [
+      "A) Un modèle pour classer les types de tests selon leur finalité : soutenir l'équipe ou critiquer le produit.",
+      "B) Un document formel qui remplace le plan de test maître dans les environnements agiles.",
+      "C) Les 4 rôles principaux d'une équipe Scrum.",
+      "D) Les quatre étapes de vie d'un défaut."
+    ],
+    "correctAnswer": 0,
+    "explanation": "Les quadrants des tests agiles regroupent les types de tests en 4 zones pour aider à planifier et communiquer le périmètre du test, en distinguant s'ils sont orientés métier ou technologie.",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1106
+  },
+  {
+    "chapter": 1,
+    "topic": "Fondamentaux des tests",
+    "question": "Pourquoi est-il important qu'un testeur conserve un certain degré d'indépendance ?",
+    "options": [
+      "A) Parce que les testeurs ne doivent jamais parler aux développeurs pour ne pas être influencés.",
+      "B) Pour éviter que le biais de confirmation ne l'empêche de voir les défauts d'un produit qu'il a lui-même construit.",
+      "C) Parce que le test indépendant est toujours moins cher que le test réalisé par les auteurs.",
+      "D) Parce que le test indépendant garantit de trouver 100 % des défauts."
+    ],
+    "correctAnswer": 1,
+    "explanation": "L'indépendance apporte un regard objectif et évite le biais de confirmation propre à l'auteur du logiciel.",
+    "source": "Nuevas Preguntas - ISTQBeasy",
+    "id": 1107
   }
 ]

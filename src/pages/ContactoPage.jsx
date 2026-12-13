@@ -85,6 +85,9 @@ const ContactoPage = () => {
               placeholder="Si es un error en una pregunta, indica el capítulo y el enunciado para poder localizarla." />
           </div>
 
+          {/* Campo trampa anti-spam de Formspree: los humanos no lo ven */}
+          <input type="text" name="_gotcha" tabIndex={-1} autoComplete="off" style={{ display: 'none' }} aria-hidden="true" />
+
           <div className="form-row form-check">
             <input id="acepto" name="acepto" type="checkbox" required />
             <label htmlFor="acepto">

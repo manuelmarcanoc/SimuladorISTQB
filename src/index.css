@@ -168,7 +168,7 @@
 }
 
 body {
-  font-family: 'Inter', -apple-system, sans-serif;
+  font-family: var(--font-sans);
   /* Warm paper with a faint grid — subtle, technical, not flashy */
   background-color: var(--bg-gradient-start);
   background-image:
@@ -184,7 +184,7 @@ body {
 }
 
 h1, h2, h3, h4, h5, h6, .app-title {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-display);
   letter-spacing: -0.02em;
 }
 
@@ -257,7 +257,7 @@ h1, h2, h3, h4, h5, h6, .app-title {
 }
 
 .brand-text {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-display);
   font-weight: 700;
   letter-spacing: -0.03em;
 }
@@ -319,7 +319,7 @@ h1, h2, h3, h4, h5, h6, .app-title {
   cursor: pointer;
   position: relative;
   z-index: 1;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-sans); font-variant-numeric: tabular-nums;
   font-weight: 700;
   text-transform: uppercase;
   font-size: 0.75rem;
@@ -354,7 +354,7 @@ h1, h2, h3, h4, h5, h6, .app-title {
   background: transparent;
   border: none;
   color: var(--text-muted);
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-display);
   font-size: 0.95rem;
   font-weight: 600;
   cursor: pointer;
@@ -486,7 +486,7 @@ h1, h2, h3, h4, h5, h6, .app-title {
   font-size: 2rem;
   font-weight: 700;
   color: var(--text-main);
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-display);
   letter-spacing: -0.02em;
 }
 
@@ -495,7 +495,7 @@ h1, h2, h3, h4, h5, h6, .app-title {
   appearance: none;
   background: var(--primary);
   color: var(--surface);
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-display);
   font-weight: 600;
   font-size: 1.05rem;
   padding: 0.8rem 1.9rem;
@@ -569,7 +569,7 @@ h1, h2, h3, h4, h5, h6, .app-title {
   color: var(--text-main);
   text-align: left;
   padding: 1.15rem 1.4rem;
-  font-family: 'Inter', sans-serif;
+  font-family: var(--font-sans);
   font-size: 1.1rem;
   border: 1.5px solid var(--border-color);
   border-radius: var(--radius-sm);
@@ -661,7 +661,7 @@ h1, h2, h3, h4, h5, h6, .app-title {
   padding: 1rem;
   background: var(--surface-solid);
   color: var(--text-main);
-  font-family: 'Inter', sans-serif;
+  font-family: var(--font-sans);
   font-size: 1rem;
   border: 2px solid var(--border-color);
   border-radius: var(--radius-md);
@@ -712,7 +712,7 @@ h1, h2, h3, h4, h5, h6, .app-title {
   color: var(--accent-hover);
   padding: 0.3rem 0.7rem;
   border-radius: var(--radius-sm);
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-sans); font-variant-numeric: tabular-nums;
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.01em;
@@ -810,7 +810,7 @@ h1, h2, h3, h4, h5, h6, .app-title {
 
 .score-display {
   font-size: 5rem;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-display);
   font-weight: 700;
   margin: 2rem 0;
   color: var(--accent);
@@ -839,7 +839,7 @@ h1, h2, h3, h4, h5, h6, .app-title {
 }
 
 .stat-value {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-display);
   font-size: 2.5rem;
   font-weight: 700;
   color: var(--text-main);
@@ -847,7 +847,7 @@ h1, h2, h3, h4, h5, h6, .app-title {
 }
 
 .stat-label {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-sans); font-variant-numeric: tabular-nums;
   font-size: 0.8rem;
   font-weight: 500;
   color: var(--text-muted);
@@ -870,7 +870,7 @@ h1, h2, h3, h4, h5, h6, .app-title {
   align-items: center;
   justify-content: center;
   border-radius: var(--radius-sm);
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-sans); font-variant-numeric: tabular-nums;
   font-weight: 700;
   font-size: 0.9rem;
   padding: 0;
@@ -1056,7 +1056,7 @@ h1, h2, h3, h4, h5, h6, .app-title {
 }
 
 .app-footer p {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-sans); font-variant-numeric: tabular-nums;
   font-size: 0.8rem;
   letter-spacing: 0.01em;
 }
@@ -1071,7 +1071,7 @@ h1, h2, h3, h4, h5, h6, .app-title {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-display);
   font-weight: 600;
   font-size: 0.95rem;
   text-decoration: none;
@@ -1148,7 +1148,7 @@ h1, h2, h3, h4, h5, h6, .app-title {
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-display);
   font-weight: 600;
   font-size: 0.9rem;
   color: var(--text-main);
@@ -1211,7 +1211,7 @@ h1, h2, h3, h4, h5, h6, .app-title {
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-display);
   font-weight: 700;
   font-size: 0.9rem;
   text-decoration: none;
@@ -1620,7 +1620,7 @@ h1, h2, h3, h4, h5, h6, .app-title {
 }
 
 .ga-card-title {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-display);
   font-size: 1.15rem;
   font-weight: 700;
   color: var(--text-main);
@@ -1684,7 +1684,7 @@ h1, h2, h3, h4, h5, h6, .app-title {
 }
 
 .ga-article-title {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-display);
   font-size: 1.9rem;
   font-weight: 700;
   color: var(--text-main);
@@ -1711,7 +1711,7 @@ h1, h2, h3, h4, h5, h6, .app-title {
 }
 
 .ga-section-heading {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-display);
   font-size: 1.3rem;
   font-weight: 700;
   color: var(--text-main);
@@ -1780,7 +1780,7 @@ h1, h2, h3, h4, h5, h6, .app-title {
   padding: 0.65rem 1rem;
   text-align: left;
   border-bottom: 1.5px solid var(--border-color);
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-display);
 }
 
 .ga-table td {

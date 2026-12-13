@@ -42,15 +42,15 @@ const QuestionCard = ({
       <div className="options-list">
         {questionData.options.map((option, index) => {
           let className = 'option-btn';
-          let icon = null;
+          let mark = null;
 
           if (isAnswered) {
             if (index === questionData.correctAnswer) {
-              className += ' correct';
-              icon = <span style={{ color: 'green', fontWeight: 'bold', marginLeft: '8px' }}>[OK]</span>;
+              className += ' correct is-correct';
+              mark = <span className="option-mark">{t('correctLabel').replace(/:$/, '')}</span>;
             } else if (index === selectedOption) {
-              className += ' incorrect';
-              icon = <span style={{ color: 'red', fontWeight: 'bold', marginLeft: '8px' }}>[X]</span>;
+              className += ' incorrect is-wrong';
+              mark = <span className="option-mark">{t('yourAnswer').replace(/:$/, '')}</span>;
             }
           } else if (selectedOption === index) {
             className += ' selected';
@@ -64,11 +64,9 @@ const QuestionCard = ({
               disabled={isAnswered}
               aria-label={`${OPTION_LETTERS[index]}: ${stripPrefix(option)}`}
             >
-              <span style={{ fontWeight: 'bold', marginRight: '8px', minWidth: '18px', flexShrink: 0 }}>
-                {OPTION_LETTERS[index]})
-              </span>
-              <span className="flex-1">{stripPrefix(option)}</span>
-              {icon}
+              <span className="option-letter" aria-hidden="true">{OPTION_LETTERS[index]}</span>
+              <span className="option-text">{stripPrefix(option)}</span>
+              {mark}
             </button>
           );
         })}
@@ -88,7 +86,7 @@ const QuestionCard = ({
         )}
         {isAnswered && (
           <button className="btn" onClick={handleNextQuestion}>
-            {currentQuestionIndex === totalQuestions - 1 ? t('viewResults') : t('next') + ' →'}
+            {currentQuestionIndex === totalQuestions - 1 ? t('viewResults') : t('next')}
           </button>
         )}
       </div>

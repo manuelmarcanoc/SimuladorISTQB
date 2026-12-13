@@ -1,12 +1,15 @@
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { t, tl, getLanguage } from '../i18n';
-import AdComponent from './AdComponent';
+import { getCert } from '../certs';
 
-const Results = ({ score, totalQuestions, userAnswers, questions, onRestart }) => {
+const Results = ({ score, totalQuestions, userAnswers, questions, onRestart, cert = 'ctfl', mockNumber = null }) => {
+  const certInfo = getCert(cert);
   const [showReview, setShowReview] = useState(false);
   const percentage = totalQuestions > 0 ? Math.round((score / totalQuestions) * 100) : 0;
-  const isPassing = percentage >= 65;
-  const chapterShort = tl(getLanguage(), 'chapterShort');
+  const isPassing = percentage >= certInfo.exam.passPct;
+  const chapterShort = certInfo.chapterShort || tl(getLanguage(), 'chapterShort');
+  const chapterNames = certInfo.chapterNames || tl(getLanguage(), 'chapterNames');
 
   // Stats by chapter
   const chapterStats = {};
@@ -16,6 +19,13 @@ const Results = ({ score, totalQuestions, userAnswers, questions, onRestart }) =
     chapterStats[ch].total++;
     if (userAnswers[i]?.isCorrect) chapterStats[ch].correct++;
   });
+
+  // Capítulo más flojo (con al menos 2 preguntas) para orientar el repaso
+  const weakest = Object.entries(chapterStats)
+    .filter(([, st]) => st.total >= 2)
+    .map(([ch, st]) => ({ ch, pct: Math.round((st.correct / st.total) * 100) }))
+    .sort((a, b) => a.pct - b.pct)[0];
+  const showWeakest = weakest && weakest.pct < 80;
 
   const wrongQuestions = questions
     .map((q, i) => ({ q, i, answer: userAnswers[i] }))
@@ -49,7 +59,7 @@ const Results = ({ score, totalQuestions, userAnswers, questions, onRestart }) =
           ))}
           {wrongQuestions.length === 0 && (
             <p style={{ textAlign: 'center', fontSize: '1.2rem', color: 'var(--success)', fontWeight: '600' }}>
-              🎉 {t('noErrors')}
+              {t('noErrors')}
             </p>
           )}
         </div>
@@ -59,11 +69,6 @@ const Results = ({ score, totalQuestions, userAnswers, questions, onRestart }) =
 
   return (
     <div className="results-card animate-in">
-      {isPassing && (
-        <div style={{ fontSize: '72px', margin: '0 auto', color: 'var(--success)' }}>
-          🎓
-        </div>
-      )}
 
       <h2 className="card-title" style={{ marginTop: '1.5rem', marginBottom: '0.5rem' }}>
         {isPassing ? t('congratsPassed') : t('notPassed')}
@@ -72,7 +77,7 @@ const Results = ({ score, totalQuestions, userAnswers, questions, onRestart }) =
       <div className={`score-display ${isPassing ? '' : 'low'}`}>{percentage}%</div>
 
       <p style={{ color: 'var(--text-muted)', marginBottom: '2.5rem', fontSize: '1rem', fontWeight: '500' }}>
-        {t('minRequired')}
+        {t('minRequired', { pct: certInfo.exam.passPct })}
       </p>
 
       <div className="results-stats">
@@ -90,10 +95,19 @@ const Results = ({ score, totalQuestions, userAnswers, questions, onRestart }) =
         </div>
       </div>
 
-      {/* Anuncio entre resultados y desglose por capítulo */}
-      <div style={{ margin: '1.5rem auto', maxWidth: '728px', width: '100%' }}>
-        <AdComponent adSlot="6641167211" />
-      </div>
+      {mockNumber && (
+        <p className="results-mock-note">{t('mockSaved', { n: mockNumber })}</p>
+      )}
+
+      {showWeakest && (
+        <div className="weakest-box">
+          <p className="weakest-title">{t('weakestTitle')}</p>
+          <p>{t('weakestText', { ch: weakest.ch, name: chapterNames?.[weakest.ch] || chapterShort?.[weakest.ch] || '', pct: weakest.pct })}</p>
+          <Link className="weakest-link" to={`/apuntes/${certInfo.slug}/capitulo-${weakest.ch}`}>
+            {t('weakestCta', { ch: weakest.ch })}
+          </Link>
+        </div>
+      )}
 
       {/* Chapter breakdown */}
       <div style={{ margin: '2rem auto', textAlign: 'left', maxWidth: '600px', background: 'var(--surface-solid)', padding: '1.5rem', borderRadius: 'var(--radius-lg)', border: '1px solid var(--border-color)', boxShadow: 'var(--shadow-sm)' }}>

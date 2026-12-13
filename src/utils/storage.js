@@ -20,3 +20,23 @@ export function loadWrongQuestions(cert) {
     return [];
   }
 }
+
+/**
+ * Bolsa de fallos acumulada entre partidas: se añaden las preguntas falladas
+ * y se quitan las que se aciertan en una partida posterior. Así "Repasar mis
+ * fallos" no depende solo del último examen.
+ */
+export function updateWrongPool(questions, answers, cert) {
+  const pool = loadWrongQuestions(cert);
+  const byId = new Map(pool.map((q) => [String(q.id), q]));
+  questions.forEach((q, i) => {
+    const a = answers[i];
+    if (!a) return;
+    const key = String(q.id);
+    if (a.isCorrect) byId.delete(key);
+    else byId.set(key, q.original || q);
+  });
+  const next = [...byId.values()].slice(-200); // límite razonable de almacenamiento
+  saveWrongQuestions(next, cert);
+  return next;
+}

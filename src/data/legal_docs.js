@@ -74,6 +74,10 @@ export const LEGAL_DOCS = {
           },
           {
             type: 'p',
+            text: 'Sobre la publicidad: proveedores externos, incluido Google, utilizan cookies para mostrar anuncios basados en las visitas anteriores del usuario a este sitio web o a otros. Las cookies de publicidad de Google permiten que Google y sus socios muestren anuncios basados en esas visitas. Puedes desactivar la publicidad personalizada en la Configuración de anuncios de Google (adssettings.google.com) y, para los proveedores externos que lo admiten, en www.aboutads.info/choices o www.youronlinechoices.eu.',
+          },
+          {
+            type: 'p',
             text: 'Algunos de estos proveedores están ubicados fuera del Espacio Económico Europeo. En esos casos, las transferencias internacionales se amparan en las decisiones de adecuación de la Comisión Europea o en cláusulas contractuales tipo, según lo que declare cada proveedor en su propia política.',
           },
         ],
@@ -176,6 +180,10 @@ export const LEGAL_DOCS = {
           {
             type: 'p',
             text: 'Este sitio utiliza Google AdSense y transmite tu elección a Google mediante el mecanismo de consentimiento de Google (Consent Mode). Puedes consultar cómo utiliza Google la información de los sitios que usan sus servicios en policies.google.com/technologies/partner-sites.',
+          },
+          {
+            type: 'p',
+            text: 'Proveedores externos, incluido Google, usan cookies para mostrar anuncios según tus visitas anteriores a este y a otros sitios. Puedes desactivar los anuncios personalizados en la Configuración de anuncios de Google (adssettings.google.com) o en www.youronlinechoices.eu.',
           },
         ],
       },

@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { getCert } from '../certs';
 import { loadWrongQuestions } from '../utils/storage';
+import { MOCK_COUNT, loadMockResults } from '../utils/mockExams';
 import { t, tl } from '../i18n';
 
 const QuizSetup = ({ onStartQuiz, language = 'es', cert = 'ctfl' }) => {
@@ -8,6 +9,7 @@ const QuizSetup = ({ onStartQuiz, language = 'es', cert = 'ctfl' }) => {
   const [questionCount, setQuestionCount] = useState(40);
   const [availableQuestions, setAvailableQuestions] = useState(0);
   const [wrongCount, setWrongCount] = useState(0);
+  const [mockResults, setMockResults] = useState({});
 
   const certInfo = getCert(cert);
   const chapterNames = certInfo.chapterNames || tl(language, 'chapterNames');
@@ -18,6 +20,7 @@ const QuizSetup = ({ onStartQuiz, language = 'es', cert = 'ctfl' }) => {
 
   useEffect(() => {
     setWrongCount(loadWrongQuestions(cert).length);
+    setMockResults(loadMockResults(cert));
     setChapter('all');
   }, [cert]);
 
@@ -29,7 +32,11 @@ const QuizSetup = ({ onStartQuiz, language = 'es', cert = 'ctfl' }) => {
     );
   }, [chapter, certInfo]);
 
-  const handleStart = (mode) => {
+  const handleStart = (mode, mockNumber) => {
+    if (mode === 'mock') {
+      onStartQuiz({ mockNumber, count: certInfo.exam.questions, timePerQuestion: certInfo.exam.timePerQuestion });
+      return;
+    }
     if (mode === 'official') {
       onStartQuiz({ chapter: 'all', count: certInfo.exam.questions, timePerQuestion: certInfo.exam.timePerQuestion });
       return;
@@ -102,8 +109,25 @@ const QuizSetup = ({ onStartQuiz, language = 'es', cert = 'ctfl' }) => {
           onClick={() => handleStart('official')}
           style={{ marginTop: '0.25rem' }}
         >
-          {t('officialExamMode')}
+          {t('officialExamMode', { q: certInfo.exam.questions, min: certInfo.exam.minutes })}
         </button>
+
+        <div className="mock-exams">
+          <p className="mock-exams-title">{t('mockExamsTitle')}</p>
+          <p className="mock-exams-hint">{t('mockExamsHint', { q: certInfo.exam.questions, min: certInfo.exam.minutes })}</p>
+          <div className="mock-exams-grid">
+            {Array.from({ length: MOCK_COUNT }, (_, i) => i + 1).map((n) => {
+              const r = mockResults[n];
+              const passed = r && r.best >= certInfo.exam.passPct;
+              return (
+                <button key={n} type="button" className={`mock-exam ${r ? (passed ? 'is-passed' : 'is-failed') : ''}`} onClick={() => handleStart('mock', n)}>
+                  <span className="mock-exam-name">{t('mockExam', { n })}</span>
+                  <span className="mock-exam-score">{r ? t('mockBest', { pct: r.best }) : t('mockNotDone')}</span>
+                </button>
+              );
+            })}
+          </div>
+        </div>
 
         {wrongCount > 0 && (
           <button
@@ -111,7 +135,7 @@ const QuizSetup = ({ onStartQuiz, language = 'es', cert = 'ctfl' }) => {
             onClick={() => handleStart('review')}
             style={{ marginTop: '0.25rem' }}
           >
-            ⚠ {t('reviewErrors', { n: wrongCount })}
+            {t('reviewErrors', { n: wrongCount })}
           </button>
         )}
 

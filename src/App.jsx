@@ -23,6 +23,17 @@ const readStored = (key, fallback) => {
 
 const APP_PATHS = ['/simulador', '/apuntes', '/minijuego', '/estadisticas'];
 
+// Solo mostramos anuncios en páginas de contenido editorial (portada, apuntes,
+// guías y fichas de certificación). Nada en pantallas de la aplicación
+// (simulador, minijuego, estadísticas), contacto, legales ni 404: AdSense no
+// admite anuncios en pantallas sin contenido propio del editor.
+const AD_PATHS = ['/apuntes', '/guias', '/certificaciones'];
+export const showsAds = (pathname = '/') => {
+  const path = pathname.replace(/\/+$/, '') || '/';
+  if (path === '/') return true;
+  return AD_PATHS.some((p) => path === p || path.startsWith(`${p}/`));
+};
+
 /* ── Enlaces de navegación ───────────────────────────────── */
 
 const NAV = [
@@ -86,9 +97,8 @@ function App() {
         <header className="app-header">
           <Link to="/" className="app-title" title={SITE.name}>
             <span className="brand-mark" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
-                <polyline points="22 4 12 14.01 9 11.01" />
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
+                <polyline points="5 12.5 10 17.5 19 7" />
               </svg>
             </span>
             <span className="brand-text">ISTQB<span className="brand-accent">easy</span></span>
@@ -171,9 +181,11 @@ function App() {
           <Outlet />
         </main>
 
-        <div className="ad-footer-slot">
-          <AdComponent adSlot={SITE.adSlot} />
-        </div>
+        {showsAds(location.pathname) && (
+          <div className="ad-footer-slot">
+            <AdComponent adSlot={SITE.adSlot} />
+          </div>
+        )}
 
         <footer className="site-footer">
           <div className="footer-grid">
@@ -225,7 +237,7 @@ function App() {
             educativos. Última revisión: {SITE.legal.lastUpdatedLabel}.
           </p>
           <p className="footer-copy">
-            © {SITE.founded}–{new Date().getFullYear()} {SITE.name} · Creado por vibbelabs
+            © {SITE.founded}{new Date().getFullYear() > Number(SITE.founded) ? `–${new Date().getFullYear()}` : ''} {SITE.name} · Creado por vibbelabs
           </p>
         </footer>
 

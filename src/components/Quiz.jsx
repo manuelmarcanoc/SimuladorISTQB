@@ -10,7 +10,9 @@ import {
   loadStats, saveStats, loadAchievements, saveAchievements,
   checkAndUnlockAchievements,
 } from './Achievements';
-import { saveWrongQuestions } from '../utils/storage';
+import { updateWrongPool } from '../utils/storage';
+import { saveMockResult, buildMockExam } from '../utils/mockExams';
+import { prepareQuestion, applyOrder } from '../utils/shuffleOptions';
 
 // Fisher-Yates shuffle
 function shuffle(arr) {
@@ -33,6 +35,7 @@ const Quiz = ({ language, cert = 'ctfl', onClose, onNewAchievements }) => {
   const [timeLeft, setTimeLeft] = useState(0);
   const [totalTime, setTotalTime] = useState(0);
   const [currentStreak, setCurrentStreak] = useState(0);
+  const [mockNumber, setMockNumber] = useState(null);
 
   useEffect(() => {
     if (isSetupPhase || showResults || timeLeft <= 0) return;
@@ -56,9 +59,9 @@ const Quiz = ({ language, cert = 'ctfl', onClose, onNewAchievements }) => {
     const correctCount = Object.values(userAnswers).filter(a => a.isCorrect).length;
     const pct = Math.round((correctCount / questions.length) * 100);
 
-    // Save wrong questions for "Repasar Errores"
-    const wrongQs = questions.filter((_, i) => userAnswers[i] && !userAnswers[i].isCorrect);
-    saveWrongQuestions(wrongQs, cert);
+    // Bolsa de fallos para "Repasar mis fallos": añade los fallos y quita los aciertos
+    updateWrongPool(questions, userAnswers, cert);
+    if (mockNumber) saveMockResult(cert, mockNumber, pct);
 
     // Build chapter stats
     const chapterStats = {};
@@ -115,35 +118,21 @@ const Quiz = ({ language, cert = 'ctfl', onClose, onNewAchievements }) => {
         const questionsData = module.default || module;
         let filtered = config.questions
           ? config.questions
-          : [...questionsData];
+          : config.mockNumber
+            ? shuffle(buildMockExam(questionsData, getCert(cert), config.mockNumber))
+            : [...questionsData];
 
-    if (!config.questions) {
+    if (!config.questions && !config.mockNumber) {
       if (config.chapter !== 'all') {
         filtered = filtered.filter(q => q.chapter === config.chapter);
       }
       filtered = shuffle(filtered).slice(0, config.count);
     }
 
-    // Shuffle options within each question
-    const randomizedQuestions = filtered.map(q => {
-      const withMeta = q.options.map((opt, idx) => ({
-        text: opt.replace(/^[A-Ea-e][).]\s*/, ''),
-        isCorrect: idx === q.correctAnswer,
-        originalIndex: idx
-      }));
-      
-      // We DO NOT shuffle options anymore because the explanations 
-      // in the JSON explicitly reference the original A, B, C, D letters.
-      const shuffled = withMeta;
+    // Barajar las opciones de cada pregunta (y adaptar las letras de la explicación)
+    const randomizedQuestions = filtered.map((q) => prepareQuestion(q));
 
-      return {
-        ...q,
-        options: shuffled.map(o => o.text),
-        optionMapping: shuffled.map(o => o.originalIndex),
-        correctAnswer: shuffled.findIndex(o => o.isCorrect),
-      };
-    });
-
+        setMockNumber(config.mockNumber || null);
         setQuestions(randomizedQuestions);
         setIsSetupPhase(false);
         setCurrentQuestionIndex(0);
@@ -171,13 +160,11 @@ const Quiz = ({ language, cert = 'ctfl', onClose, onNewAchievements }) => {
         setQuestions(prevQs => prevQs.map(prevQ => {
           const newQData = questionsData.find(q => q.id === prevQ.id);
           if (!newQData) return prevQ;
+          const order = prevQ.optionMapping || newQData.options.map((_, i) => i);
           return {
             ...prevQ,
-            question: newQData.question,
-            explanation: newQData.explanation,
-            options: prevQ.optionMapping 
-              ? prevQ.optionMapping.map(origIdx => newQData.options[origIdx].replace(/^[A-Ea-e][).]\s*/, ''))
-              : prevQ.options
+            ...applyOrder(newQData, order),
+            original: newQData,
           };
         }));
       })
@@ -242,19 +229,21 @@ const Quiz = ({ language, cert = 'ctfl', onClose, onNewAchievements }) => {
           </div>
         )}
 
+        {!isSetupPhase && !showResults && (
         <div className="card-header">
           <div className="card-title">
             {t('simulator')}
             {!isSetupPhase && !showResults && (
               <span style={{ color: timerWarning ? 'var(--warning)' : 'var(--text-muted)', fontSize: '1rem', marginLeft: '1rem' }}>
-                [ {t('time')}: {formatTime(timeLeft)} ]
+                {t('time')}: {formatTime(timeLeft)}
               </span>
             )}
             {!isSetupPhase && !showResults && currentStreak >= 3 && (
-              <span style={{ color: 'var(--warning)', fontSize: '1rem' }}> 🔥{currentStreak}</span>
+              <span style={{ color: 'var(--pass)', fontSize: '0.95rem', marginLeft: '1rem' }}>{t('streakLabel', { n: currentStreak })}</span>
             )}
           </div>
         </div>
+        )}
 
         <div className="card-body">
           {isSetupPhase ? (
@@ -265,6 +254,8 @@ const Quiz = ({ language, cert = 'ctfl', onClose, onNewAchievements }) => {
               totalQuestions={questions.length}
               userAnswers={userAnswers}
               questions={questions}
+              cert={cert}
+              mockNumber={mockNumber}
               onRestart={handleRestart}
             />
           ) : (

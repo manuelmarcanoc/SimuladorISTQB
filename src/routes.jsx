@@ -11,6 +11,11 @@ import { ARTICLES } from './data/articles';
 import { chaptersOf } from './notes';
 import { FAQ } from './data/faq_data';
 
+// Totales calculados a partir de los datos, para que las descripciones
+// no se queden desfasadas al añadir preguntas o capítulos.
+const TOTAL_QUESTIONS = CERT_LIST.reduce((n, c) => n + c.questionCount, 0);
+const TOTAL_CHAPTERS = CERT_LIST.reduce((n, c) => n + chaptersOf(c.key).length, 0);
+
 import HomePage from './pages/HomePage';
 import SimuladorPage from './pages/SimuladorPage';
 import ApuntesIndexPage from './pages/ApuntesIndexPage';
@@ -55,7 +60,7 @@ const staticRoutes = [
     meta: {
       title: 'ISTQBeasy — Simuladores gratuitos de certificación ISTQB (CTFL y CTAL-TAE)',
       description:
-        'Practica gratis para el ISTQB CTFL v4.0 y el CTAL-TAE v2.0: 478 preguntas con explicación, apuntes de los 14 capítulos, guías y estadísticas de progreso. Sin registro.',
+        `Practica gratis para el ISTQB CTFL v4.0 y el CTAL-TAE v2.0: ${TOTAL_QUESTIONS} preguntas con explicación, apuntes de los ${TOTAL_CHAPTERS} capítulos, guías y estadísticas de progreso. Sin registro.`,
       jsonld: [
         {
           '@context': 'https://schema.org',
@@ -85,7 +90,7 @@ const staticRoutes = [
     meta: {
       title: 'Simulador de examen ISTQB — CTFL v4.0 y CTAL-TAE v2.0 | ISTQBeasy',
       description:
-        'Simulador de examen ISTQB con temporizador real, 478 preguntas con explicación, filtro por capítulo, repaso de errores y modo examen oficial. Gratis y sin registro.',
+        `Simulador de examen ISTQB con temporizador real, ${TOTAL_QUESTIONS} preguntas con explicación, filtro por capítulo, repaso de errores y modo examen oficial. Gratis y sin registro.`,
       jsonld: [breadcrumb([{ name: 'Inicio', path: '/' }, { name: 'Simulador', path: '/simulador' }])],
     },
   },
@@ -96,7 +101,7 @@ const staticRoutes = [
     meta: {
       title: 'Apuntes ISTQB por capítulo — CTFL v4.0 y CTAL-TAE v2.0 | ISTQBeasy',
       description:
-        'Apuntes de estudio de los 14 capítulos del syllabus ISTQB: conceptos clave, tablas comparativas y un bloque "En el examen" con lo que más se evalúa en cada sección.',
+        `Apuntes de estudio de los ${TOTAL_CHAPTERS} capítulos del syllabus ISTQB: conceptos clave, tablas comparativas y un bloque "En el examen" con lo que más se evalúa en cada sección.`,
       jsonld: [breadcrumb([{ name: 'Inicio', path: '/' }, { name: 'Apuntes', path: '/apuntes' }])],
     },
   },

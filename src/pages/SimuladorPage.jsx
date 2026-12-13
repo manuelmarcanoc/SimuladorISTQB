@@ -39,12 +39,13 @@ const SimuladorPage = () => {
             distinguir dos opciones parecidas, y ahí es donde está el matiz.
           </li>
           <li>
-            Usa <em>repasar errores</em> antes de cada sesión nueva. Son pocas preguntas y es donde
-            está tu margen real de mejora.
+            Usa <em>repasar mis fallos</em> antes de cada sesión nueva. Reúne lo que has fallado en
+            todas tus partidas y lo va quitando cuando lo aciertas.
           </li>
           <li>
-            Deja los simulacros completos con temporizador para la última semana, y hazlos de una
-            sentada, sin pausas: el cansancio de lectura es parte de lo que se entrena.
+            Deja los cuatro simulacros fijos para las últimas semanas y hazlos de una sentada, sin
+            pausas: el cansancio de lectura es parte de lo que se entrena, y al repetirlos ves si tu
+            nota sube.
           </li>
         </ul>
         <p>
