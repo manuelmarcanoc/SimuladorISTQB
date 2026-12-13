@@ -5,6 +5,7 @@ import { Blocks } from '../components/ArticleBlocks';
 import { ARTICLES } from '../data/articles';
 import { SITE } from '../site.config';
 import { TOTAL_QUESTIONS } from '../certs';
+import AdSlot from '../components/AdSlot';
 
 const formatDate = (iso) => {
   if (!iso) return null;
@@ -32,6 +33,8 @@ const ArticuloPage = ({ slug }) => {
         items={[{ name: 'Inicio', path: '/' }, { name: 'Guías', path: '/guias' }, { name: article.title }]}
       />
 
+      <div className="article-layout">
+      <div className="article-main">
       <article>
         <header className="page-header">
           <h1>{article.title}</h1>
@@ -43,12 +46,19 @@ const ArticuloPage = ({ slug }) => {
         </header>
 
         {article.sections.map((section, i) => (
-          <section className="ga-section" key={i}>
-            {section.heading && <h2 className="ga-section-heading">{section.heading}</h2>}
-            <Blocks blocks={section.content} />
-          </section>
+          <React.Fragment key={i}>
+            <section className="ga-section">
+              {section.heading && <h2 className="ga-section-heading">{section.heading}</h2>}
+              <Blocks blocks={section.content} />
+            </section>
+            {i === 1 && article.sections.length > 3 && <AdSlot variant="inline" />}
+          </React.Fragment>
         ))}
       </article>
+
+      </div>
+      <div className="article-side-ad"><AdSlot variant="side" /></div>
+      </div>
 
       <section className="section section-quiet">
         <h2>Pon a prueba lo que acabas de leer</h2>

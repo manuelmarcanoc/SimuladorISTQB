@@ -3,82 +3,72 @@ import { Link } from 'react-router-dom';
 import Breadcrumbs from '../components/Breadcrumbs';
 import { CERT_LIST } from '../certs';
 import { chaptersOf, notesFor } from '../notes';
+import { useSite } from '../App';
+import { ct } from '../i18n_chrome';
 
-const cleanTitle = (title) => title.replace(/^Cap\.\s*\d+\s*—\s*/, '');
+const cleanTitle = (title) => title.replace(/^(Cap\.|Ch\.|Chap\.)\s*\d+\s*[—-]\s*/i, '');
+const HOT = /\s*[—-]\s*(LO MÁS PREGUNTADO|MOST TESTED|LES PLUS TESTÉS|O MAIS COBRADO)\s*$/i;
+const ACCENTS = ['mustard', 'pink', 'blue', 'green', 'tomato', 'stone'];
 
-const ApuntesIndexPage = () => (
-  <div className="page">
-    <Breadcrumbs items={[{ name: 'Inicio', path: '/' }, { name: 'Apuntes' }]} />
+const ApuntesIndexPage = () => {
+  const { lang } = useSite();
+  return (
+    <div className="page notes-index">
+      <Breadcrumbs items={[{ name: 'Inicio', path: '/' }, { name: ct(lang, 'notesNav') }]} />
 
-    <header className="page-header">
-      <h1>Apuntes ISTQB por capítulo</h1>
-      <p className="page-lede">
-        Resumen de estudio de cada capítulo de los syllabus, escrito para repasar: conceptos
-        esenciales en frases cortas, las distinciones que se prestan a confusión y un bloque
-        <em> En el examen</em> con lo que suele preguntarse de cada sección. Puedes leerlos aquí y
-        practicar el mismo capítulo en el simulador.
-      </p>
-    </header>
+      <header className="page-header">
+        <h1>{ct(lang, 'notesTitle')}</h1>
+        <p className="page-lede">{ct(lang, 'notesLede')}</p>
+      </header>
 
-    {CERT_LIST.map((cert) => {
-      const notes = notesFor(cert.key);
-      const chapters = chaptersOf(cert.key);
-      return (
-        <section className="section" key={cert.key}>
-          <h2>
-            <Link to={`/certificaciones/${cert.slug}`}>{cert.label}</Link>{' '}
-            <span className="section-note">· {cert.level}</span>
-          </h2>
-          <p className="section-lede">{cert.summary}</p>
-
-          <div className="chapter-grid">
-            {chapters.map((chapter) => (
-              <article className="chapter-card" key={chapter.id}>
-                <p className="chapter-card-num">Capítulo {chapter.id}</p>
-                <h3>
-                  <Link to={`/apuntes/${cert.slug}/capitulo-${chapter.id}`}>
-                    {cleanTitle(chapter.title)}
-                  </Link>
-                </h3>
-                {chapter.subtitle && <p className="chapter-card-meta">{chapter.subtitle}</p>}
-                <ul className="chapter-card-sections">
-                  {chapter.sections.slice(0, 4).map((section) => (
-                    <li key={section.heading}>{section.heading}</li>
-                  ))}
-                  {chapter.sections.length > 4 && (
-                    <li className="muted">y {chapter.sections.length - 4} secciones más</li>
-                  )}
-                </ul>
-              </article>
-            ))}
-          </div>
-
-          <div className="notes-exam-summary">
-            <h3>El examen de {cert.code} en una línea</h3>
-            <p>
-              {cert.exam.questions} preguntas · {cert.exam.minutes} minutos ·{' '}
-              {cert.exam.passPoints} de {cert.exam.points} puntos para aprobar ({cert.exam.passPct}%).
-              Requisitos previos: {cert.prerequisites}
-            </p>
-            <p>
-              <Link to="/simulador">Practicar {cert.code} en el simulador →</Link>
-            </p>
-          </div>
-
-          {notes.examOverview && (
-            <div className="notes-intro-panel">
-              <h3>Claves para el día del examen</h3>
-              <ul>
-                {notes.examOverview.map((tip, i) => (
-                  <li key={i}>{tip}</li>
-                ))}
-              </ul>
+      {CERT_LIST.map((cert) => {
+        const notes = notesFor(cert.key, lang);
+        const chapters = chaptersOf(cert.key, lang);
+        return (
+          <section className="notes-cert" key={cert.key}>
+            <div className="notes-cert-head">
+              <h2><Link to={`/certificaciones/${cert.slug}`}>{cert.label}</Link></h2>
+              <span className="mini-label">{cert.level}</span>
             </div>
-          )}
-        </section>
-      );
-    })}
-  </div>
-);
+
+            <div className="chapter-tiles">
+              {chapters.map((chapter, i) => (
+                <Link className={`chapter-tile bg-${ACCENTS[i % ACCENTS.length]}`} key={chapter.id} to={`/apuntes/${cert.slug}/capitulo-${chapter.id}`}>
+                  <span className="chapter-tile-num">{String(chapter.id).padStart(2, '0')}</span>
+                  <h3>{cleanTitle(chapter.title)}</h3>
+                  <ul>
+                    {chapter.sections.slice(0, 3).map((section) => (
+                      <li key={section.heading}>{section.heading.replace(HOT, '')}</li>
+                    ))}
+                    {chapter.sections.length > 3 && <li>{ct(lang, 'moreSections', { n: chapter.sections.length - 3 })}</li>}
+                  </ul>
+                  <span className="mini-label chapter-tile-go">
+                    <span>{ct(lang, 'openChapter')}</span><span className="arrow" aria-hidden="true">→</span>
+                  </span>
+                </Link>
+              ))}
+            </div>
+
+            <div className="notes-cert-foot">
+              <div className="notes-exam-line">
+                <h3>{ct(lang, 'examInOneLine', { cert: cert.code })}</h3>
+                <p>{ct(lang, 'examLine', { q: cert.exam.questions, min: cert.exam.minutes, pass: cert.exam.passPoints, points: cert.exam.points, pct: cert.exam.passPct })}</p>
+                <Link className="btn btn-secondary" to="/simulador">{ct(lang, 'practiceIn', { cert: cert.code })} <span className="arrow" aria-hidden="true">→</span></Link>
+              </div>
+              {notes.examOverview && (
+                <div className="notes-keys">
+                  <h3>{ct(lang, 'keysExamDay')}</h3>
+                  <ul>
+                    {notes.examOverview.map((tip, i) => <li key={i}>{tip}</li>)}
+                  </ul>
+                </div>
+              )}
+            </div>
+          </section>
+        );
+      })}
+    </div>
+  );
+};
 
 export default ApuntesIndexPage;

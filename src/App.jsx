@@ -47,7 +47,7 @@ const NAV = [
 ];
 
 // Páginas que funcionan en los cuatro idiomas; el resto del contenido está en español
-const MULTILINGUAL_PATHS = ['/simulador', '/minijuego', '/estadisticas'];
+const MULTILINGUAL_PATHS = ['/simulador', '/minijuego', '/estadisticas', '/apuntes'];
 
 function App() {
   const location = useLocation();
@@ -142,11 +142,6 @@ function App() {
             ))}
           </nav>
 
-          <div className="header-status">
-            <span><span className="status-dot" aria-hidden="true" />{ct(lang, 'statusBank')}</span>
-            <span>{ct(lang, 'statusUpdated')}</span>
-          </div>
-
           <div className="header-actions">
             <div className="lang-selector" role="group" aria-label={ct(lang, 'langLabel')}>
               {LANGS.map((l) => (
@@ -205,7 +200,7 @@ function App() {
           </div>
         )}
 
-        <main className={`main-content${location.pathname === '/' ? ' main-wide' : ''}`} id="contenido">
+        <main className={`main-content${location.pathname === '/' ? ' main-wide' : ''}${/^\/(apuntes\/[^/]+\/capitulo-|guias\/.)/.test(location.pathname) ? ' main-reading' : ''}`} id="contenido">
           <Outlet />
         </main>
 

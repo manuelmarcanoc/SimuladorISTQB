@@ -7,6 +7,9 @@
 
 const CHROME = {
   es: {
+    adLabel: 'Publicidad',
+    examInOneLine: 'El examen de {cert} en una línea', examLine: '{q} preguntas · {min} minutos · {pass} de {points} puntos para aprobar ({pct}%).', keysExamDay: 'Claves para el día del examen', practiceIn: 'Practicar {cert} en el simulador', moreSections: 'y {n} más',
+    notesTitle: 'Apuntes ISTQB por capítulo', notesLede: 'Resumen de estudio de cada capítulo del syllabus: conceptos esenciales en frases cortas, las distinciones que más se confunden y un bloque «En el examen» con lo que suele preguntarse de cada sección.', chapterWord: 'Capítulo', ofWord: 'de', blocksWord: 'bloques', readMin: 'min de lectura', bankQs: 'preguntas en el banco', inThisChapter: 'En este capítulo', practiceChapter: 'Practicar este capítulo', hotTag: 'Lo más preguntado', examTag: 'En el examen', nextStepTitle: 'Siguiente paso', nextStepText: 'Comprueba si se ha quedado: entra en el simulador, filtra por el capítulo {ch} y haz una tanda de diez preguntas. Cada respuesta trae su explicación.', nextStepNoQs: 'Este capítulo es material de repaso y no tiene preguntas propias en el banco. Para practicar, elige cualquier capítulo del syllabus en el simulador.', officialLine: 'El syllabus oficial del {cert} se descarga gratis desde istqb.org y los términos están en el glosario oficial.', chapterNotFound: 'Capítulo no encontrado', backToNotes: 'Volver a los apuntes', prevChapter: 'Capítulo anterior', nextChapter: 'Capítulo siguiente', openChapter: 'Abrir capítulo', notesNav: 'Apuntes',
     statusBank: 'Banco v3.0', statusUpdated: 'Actualizado 13 dic 2026', fRememberLabel: 'Recordatorio', fRemember: 'Un fallo explicado vale más que <em>diez</em> aciertos.', fBlock: 'Cuaderno público para preparar el ISTQB. Proyecto independiente, en beta permanente y mantenido por un tester.', fReport: 'Avisar de un error',
     navSimulator: 'Simulador', navNotes: 'Apuntes', navGuides: 'Guías', navMinigame: 'Minijuego', navStats: 'Estadísticas',
     home: 'Inicio', langLabel: 'Idioma', menu: 'Menú', skip: 'Saltar al contenido',
@@ -32,6 +35,9 @@ const CHROME = {
     onlySpanishBank: '',
   },
   en: {
+    adLabel: 'Advertisement',
+    examInOneLine: 'The {cert} exam in one line', examLine: '{q} questions · {min} minutes · {pass} of {points} points to pass ({pct}%).', keysExamDay: 'Keys for exam day', practiceIn: 'Practise {cert} in the simulator', moreSections: 'and {n} more',
+    notesTitle: 'ISTQB notes by chapter', notesLede: 'A study summary of each syllabus chapter: the essential ideas in short sentences, the distinctions people confuse most and an «In the exam» block with what usually gets asked.', chapterWord: 'Chapter', ofWord: 'of', blocksWord: 'blocks', readMin: 'min read', bankQs: 'questions in the bank', inThisChapter: 'In this chapter', practiceChapter: 'Practise this chapter', hotTag: 'Most tested', examTag: 'In the exam', nextStepTitle: 'Next step', nextStepText: 'Check that it stuck: open the simulator, filter by chapter {ch} and do a round of ten questions. Every answer comes with its explanation.', nextStepNoQs: 'This chapter is review material and has no questions of its own in the bank. To practise, pick any syllabus chapter in the simulator.', officialLine: 'The official {cert} syllabus is a free download from istqb.org and the terms are defined in the official glossary.', chapterNotFound: 'Chapter not found', backToNotes: 'Back to the notes', prevChapter: 'Previous chapter', nextChapter: 'Next chapter', openChapter: 'Open chapter', notesNav: 'Notes',
     statusBank: 'Bank v3.0', statusUpdated: 'Updated 13 Dec 2026', fRememberLabel: 'Reminder', fRemember: 'One explained mistake is worth more than <em>ten</em> right answers.', fBlock: 'A public notebook to prepare the ISTQB. An independent project, always in beta and maintained by a tester.', fReport: 'Report a mistake',
     navSimulator: 'Simulator', navNotes: 'Notes', navGuides: 'Guides', navMinigame: 'Minigame', navStats: 'Stats',
     home: 'Home', langLabel: 'Language', menu: 'Menu', skip: 'Skip to content',
@@ -42,7 +48,7 @@ const CHROME = {
     fAbout: 'About ISTQBeasy', fContact: 'Contact', fCoffee: 'Buy me a coffee',
     fNotice: 'Legal notice', fPrivacy: 'Privacy policy', fCookies: 'Cookie policy', fCookieChange: 'Change cookie preferences',
     fDisclaimer: 'ISTQBeasy is an independent project, not affiliated with or endorsed by the ISTQB® (International Software Testing Qualifications Board). ISTQB® is a registered trademark of its owner. Content is based on the public syllabi for educational purposes. Last reviewed: {date}.',
-    spanishOnly: 'The notes, guides and legal pages are written in Spanish. The simulator, the minigame and your stats are available in English.',
+    spanishOnly: 'The guides and legal pages are written in Spanish. The notes, the simulator, the minigame and your stats are available in English.',
     spanishOnlyLink: 'Go to the simulator',
     cookieTitle: 'Cookies and privacy',
     cookieText: 'We use our own cookies to remember your progress, language and theme, and third-party cookies (Google AdSense) to show the ads that keep the site free. You can accept all of them or keep only the necessary ones. More details in the',
@@ -57,6 +63,9 @@ const CHROME = {
     onlySpanishBank: 'The {cert} question bank is only available in Spanish for now.',
   },
   fr: {
+    adLabel: 'Publicité',
+    examInOneLine: 'L’examen {cert} en une ligne', examLine: '{q} questions · {min} minutes · {pass} points sur {points} pour réussir ({pct} %).', keysExamDay: 'Les clés pour le jour de l’examen', practiceIn: 'S’entraîner au {cert} dans le simulateur', moreSections: 'et {n} de plus',
+    notesTitle: 'Notes ISTQB par chapitre', notesLede: 'Un résumé d’étude de chaque chapitre du syllabus : l’essentiel en phrases courtes, les distinctions qu’on confond le plus et un bloc « À l’examen » avec ce qui est le plus souvent demandé.', chapterWord: 'Chapitre', ofWord: 'sur', blocksWord: 'blocs', readMin: 'min de lecture', bankQs: 'questions dans la banque', inThisChapter: 'Dans ce chapitre', practiceChapter: 'S’entraîner sur ce chapitre', hotTag: 'Le plus testé', examTag: 'À l’examen', nextStepTitle: 'Étape suivante', nextStepText: 'Vérifiez que c’est acquis : ouvrez le simulateur, filtrez par le chapitre {ch} et faites une série de dix questions. Chaque réponse est expliquée.', nextStepNoQs: 'Ce chapitre est un support de révision et n’a pas de questions propres dans la banque. Pour vous entraîner, choisissez n’importe quel chapitre du syllabus dans le simulateur.', officialLine: 'Le syllabus officiel {cert} se télécharge gratuitement sur istqb.org et les termes sont définis dans le glossaire officiel.', chapterNotFound: 'Chapitre introuvable', backToNotes: 'Retour aux notes', prevChapter: 'Chapitre précédent', nextChapter: 'Chapitre suivant', openChapter: 'Ouvrir le chapitre', notesNav: 'Notes',
     statusBank: 'Banque v3.0', statusUpdated: 'Mis à jour le 13 déc. 2026', fRememberLabel: 'Pense-bête', fRemember: 'Une erreur expliquée vaut plus que <em>dix</em> bonnes réponses.', fBlock: 'Un cahier public pour préparer l’ISTQB. Projet indépendant, toujours en bêta et tenu par un testeur.', fReport: 'Signaler une erreur',
     navSimulator: 'Simulateur', navNotes: 'Notes', navGuides: 'Guides', navMinigame: 'Mini-jeu', navStats: 'Statistiques',
     home: 'Accueil', langLabel: 'Langue', menu: 'Menu', skip: 'Aller au contenu',
@@ -67,7 +76,7 @@ const CHROME = {
     fAbout: 'À propos', fContact: 'Contact', fCoffee: 'Offrez-moi un café',
     fNotice: 'Mentions légales', fPrivacy: 'Politique de confidentialité', fCookies: 'Politique de cookies', fCookieChange: 'Modifier les préférences de cookies',
     fDisclaimer: "ISTQBeasy est un projet indépendant, non affilié à l'ISTQB® (International Software Testing Qualifications Board) ni approuvé par celui-ci. ISTQB® est une marque déposée de son titulaire. Le contenu s'appuie sur les syllabus publics à des fins pédagogiques. Dernière révision : {date}.",
-    spanishOnly: "Les notes, les guides et les pages légales sont rédigés en espagnol. Le simulateur, le mini-jeu et vos statistiques sont disponibles en français.",
+    spanishOnly: "Les guides et les pages légales sont rédigés en espagnol. Les notes, le simulateur, le mini-jeu et vos statistiques sont disponibles en français.",
     spanishOnlyLink: 'Aller au simulateur',
     cookieTitle: 'Cookies et confidentialité',
     cookieText: "Nous utilisons nos propres cookies pour mémoriser votre progression, votre langue et votre thème, et des cookies tiers (Google AdSense) pour afficher la publicité qui finance le site. Vous pouvez tous les accepter ou garder seulement les nécessaires. Plus de détails dans la",
@@ -82,6 +91,9 @@ const CHROME = {
     onlySpanishBank: "Les questions {cert} ne sont disponibles qu'en espagnol pour le moment.",
   },
   pt: {
+    adLabel: 'Publicidade',
+    examInOneLine: 'A prova {cert} em uma linha', examLine: '{q} questões · {min} minutos · {pass} de {points} pontos para passar ({pct}%).', keysExamDay: 'Dicas para o dia da prova', practiceIn: 'Praticar {cert} no simulador', moreSections: 'e mais {n}',
+    notesTitle: 'Anotações ISTQB por capítulo', notesLede: 'Resumo de estudo de cada capítulo do syllabus: o essencial em frases curtas, as distinções que mais confundem e um bloco «Na prova» com o que costuma ser cobrado.', chapterWord: 'Capítulo', ofWord: 'de', blocksWord: 'blocos', readMin: 'min de leitura', bankQs: 'questões no banco', inThisChapter: 'Neste capítulo', practiceChapter: 'Praticar este capítulo', hotTag: 'O mais cobrado', examTag: 'Na prova', nextStepTitle: 'Próximo passo', nextStepText: 'Confira se você fixou: abra o simulador, filtre pelo capítulo {ch} e faça uma rodada de dez questões. Cada resposta traz a explicação.', nextStepNoQs: 'Este capítulo é material de revisão e não tem questões próprias no banco. Para praticar, escolha qualquer capítulo do syllabus no simulador.', officialLine: 'O syllabus oficial do {cert} pode ser baixado grátis em istqb.org e os termos estão no glossário oficial.', chapterNotFound: 'Capítulo não encontrado', backToNotes: 'Voltar às anotações', prevChapter: 'Capítulo anterior', nextChapter: 'Próximo capítulo', openChapter: 'Abrir capítulo', notesNav: 'Anotações',
     statusBank: 'Banco v3.0', statusUpdated: 'Atualizado em 13 dez 2026', fRememberLabel: 'Lembrete', fRemember: 'Um erro explicado vale mais do que <em>dez</em> acertos.', fBlock: 'Caderno público para se preparar para o ISTQB. Projeto independente, sempre em beta e mantido por um testador.', fReport: 'Avisar de um erro',
     navSimulator: 'Simulador', navNotes: 'Anotações', navGuides: 'Guias', navMinigame: 'Minijogo', navStats: 'Estatísticas',
     home: 'Início', langLabel: 'Idioma', menu: 'Menu', skip: 'Pular para o conteúdo',
@@ -92,7 +104,7 @@ const CHROME = {
     fAbout: 'Sobre o ISTQBeasy', fContact: 'Contato', fCoffee: 'Me pague um café',
     fNotice: 'Aviso legal', fPrivacy: 'Política de privacidade', fCookies: 'Política de cookies', fCookieChange: 'Alterar preferências de cookies',
     fDisclaimer: 'O ISTQBeasy é um projeto independente, sem afiliação nem aprovação do ISTQB® (International Software Testing Qualifications Board). ISTQB® é uma marca registrada de seu titular. O conteúdo se baseia nos syllabus públicos com fins educativos. Última revisão: {date}.',
-    spanishOnly: 'As anotações, os guias e as páginas legais estão escritos em espanhol. O simulador, o minijogo e suas estatísticas estão disponíveis em português.',
+    spanishOnly: 'Os guias e as páginas legais estão escritos em espanhol. As anotações, o simulador, o minijogo e suas estatísticas estão disponíveis em português.',
     spanishOnlyLink: 'Ir para o simulador',
     cookieTitle: 'Cookies e privacidade',
     cookieText: 'Usamos cookies próprios para lembrar seu progresso, idioma e tema, e cookies de terceiros (Google AdSense) para exibir a publicidade que mantém o site gratuito. Você pode aceitar todos ou ficar só com os necessários. Mais detalhes na',

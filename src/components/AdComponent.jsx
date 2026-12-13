@@ -65,7 +65,7 @@ const AdComponent = ({ adSlot, format = 'auto', style = {} }) => {
         data-ad-client="ca-pub-8724519668955265"
         data-ad-slot={adSlot}
         data-ad-format={format}
-        data-full-width-responsive="true"
+        data-full-width-responsive={format === "auto" ? "true" : "false"}
       />
     </div>
   );
