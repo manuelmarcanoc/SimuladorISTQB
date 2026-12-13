@@ -4,6 +4,7 @@ import StatsPanel from '../components/StatsPanel';
 import Breadcrumbs from '../components/Breadcrumbs';
 import { useSite } from '../App';
 import { getCert } from '../certs';
+import { ct } from '../i18n_chrome';
 
 const EstadisticasPage = () => {
   const { lang, cert } = useSite();
@@ -11,17 +12,14 @@ const EstadisticasPage = () => {
 
   return (
     <div className="page">
-      <Breadcrumbs items={[{ name: 'Inicio', path: '/' }, { name: 'Estadísticas' }]} />
+      <Breadcrumbs items={[{ name: 'Inicio', path: '/' }, { name: ct(lang, 'navStats') }]} />
       <header className="page-header">
-        <h1>Tu progreso en {info.code}</h1>
-        <p className="page-lede">
-          Aciertos por capítulo, histórico de simulacros y racha de estudio. Cada certificación
-          lleva sus propias estadísticas y todo se guarda únicamente en este navegador: no hay
-          cuenta ni servidor donde consultarlo.
-        </p>
+        <h1>{ct(lang, 'statsTitle', { cert: info.code })}</h1>
+        <p className="page-lede">{ct(lang, 'statsLede')}</p>
       </header>
       <StatsPanel language={lang} cert={cert} />
 
+      {lang === 'es' && (
       <section className="section section-quiet">
         <h2>Cómo interpretar estos números</h2>
         <ul className="prose-list">
@@ -55,6 +53,7 @@ const EstadisticasPage = () => {
           detalle está en la <Link to="/privacidad">política de privacidad</Link>.
         </p>
       </section>
+      )}
     </div>
   );
 };

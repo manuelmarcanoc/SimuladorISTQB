@@ -4,6 +4,7 @@ import Quiz from '../components/Quiz';
 import Breadcrumbs from '../components/Breadcrumbs';
 import { useSite } from '../App';
 import { getCert } from '../certs';
+import { ct } from '../i18n_chrome';
 
 
 const SimuladorPage = () => {
@@ -12,20 +13,20 @@ const SimuladorPage = () => {
 
   return (
     <div className="page">
-      <Breadcrumbs items={[{ name: 'Inicio', path: '/' }, { name: 'Simulador' }]} />
+      <Breadcrumbs items={[{ name: 'Inicio', path: '/' }, { name: ct(lang, 'navSimulator') }]} />
 
       <header className="page-header">
-        <h1>Simulador de examen {info.label}</h1>
-        <p className="page-lede">
-          {info.questionCount} preguntas con explicación razonada, filtro por capítulo y modo examen
-          oficial con el temporizador real: {info.exam.questions} preguntas en{' '}
-          {info.exam.minutes} minutos, con un {info.exam.passPct}% para aprobar. Las respuestas se
-          corrigen al instante y las que falles quedan guardadas para repasarlas después.
-        </p>
+        <h1>{ct(lang, 'simTitle', { cert: info.label })}</h1>
+        <p className="page-lede">{ct(lang, 'simLede', { n: info.questionCount, q: info.exam.questions, min: info.exam.minutes, pct: info.exam.passPct })}</p>
       </header>
+
+      {lang !== 'es' && !info.hasTranslations && (
+        <p className="lang-notice-inline" role="note">{ct(lang, 'onlySpanishBank', { cert: info.code })}</p>
+      )}
 
       <Quiz language={lang} cert={cert} />
 
+      {lang === 'es' && (
       <section className="section section-quiet">
         <h2>Cómo sacarle partido</h2>
         <ul className="prose-list">
@@ -54,6 +55,7 @@ const SimuladorPage = () => {
           estructura del examen, el temario capítulo por capítulo y un plan de estudio.
         </p>
       </section>
+      )}
     </div>
   );
 };

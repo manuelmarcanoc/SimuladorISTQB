@@ -1,0 +1,115 @@
+// ============================================================
+//  Textos de la "carcasa" del sitio (menú, pie, aviso de cookies,
+//  cabeceras de las páginas interactivas) en los cuatro idiomas.
+//  Los apuntes y las guías solo existen en español: en otros
+//  idiomas se muestra un aviso en lugar de mezclar idiomas sin decirlo.
+// ============================================================
+
+const CHROME = {
+  es: {
+    navSimulator: 'Simulador', navNotes: 'Apuntes', navGuides: 'Guías', navMinigame: 'Minijuego', navStats: 'Estadísticas',
+    home: 'Inicio', langLabel: 'Idioma', menu: 'Menú', skip: 'Saltar al contenido',
+    fStudy: 'Estudiar', fCerts: 'Certificaciones', fProject: 'Proyecto', fLegal: 'Legal',
+    fSimulator: 'Simulador de examen', fNotes: 'Apuntes por capítulo', fGuides: 'Guías y artículos',
+    fMinigame: 'Minijuego de terminología', fStats: 'Mis estadísticas',
+    fOfficial: 'Sitio oficial del ISTQB', fGlossary: 'Glosario oficial ISTQB',
+    fAbout: 'Sobre ISTQBeasy', fContact: 'Contacto', fCoffee: 'Invítame a un café',
+    fNotice: 'Aviso legal', fPrivacy: 'Política de privacidad', fCookies: 'Política de cookies', fCookieChange: 'Cambiar preferencias de cookies',
+    fDisclaimer: 'ISTQBeasy es un proyecto independiente y no está afiliado ni respaldado por el ISTQB® (International Software Testing Qualifications Board). ISTQB® es una marca registrada de su titular. El contenido se elabora a partir de los syllabus públicos con fines educativos. Última revisión: {date}.',
+    spanishOnly: '',
+    spanishOnlyLink: '',
+    cookieTitle: 'Cookies y privacidad',
+    cookieText: 'Usamos cookies propias para recordar tu progreso, tu idioma y tu tema, y cookies de terceros (Google AdSense) para mostrar publicidad que mantiene el sitio gratuito. Puedes aceptarlas todas o quedarte solo con las necesarias. Más detalle en la',
+    cookiePolicy: 'política de cookies', cookieAnd: 'y en la', privacyPolicy: 'política de privacidad',
+    cookieEssential: 'Solo necesarias', cookieAll: 'Aceptar todas',
+    simTitle: 'Simulador de examen {cert}',
+    simLede: '{n} preguntas con explicación razonada, filtro por capítulo y modo examen oficial con el temporizador real: {q} preguntas en {min} minutos, con un {pct}% para aprobar. Las respuestas se corrigen al instante y las que falles quedan guardadas para repasarlas después.',
+    gameTitle: 'Minijuego de terminología {cert}',
+    gameLede: 'El examen ISTQB se juega en el vocabulario: buena parte de las preguntas se resuelven sabiendo exactamente qué significa cada término. Empareja cada concepto con su definición en rondas de cinco y verás cuáles se te resisten.',
+    statsTitle: 'Tu progreso en {cert}',
+    statsLede: 'Aciertos por capítulo, histórico de simulacros y racha de estudio. Cada certificación lleva sus propias estadísticas y todo se guarda únicamente en este navegador: no hay cuenta ni servidor donde consultarlo.',
+    onlySpanishBank: '',
+  },
+  en: {
+    navSimulator: 'Simulator', navNotes: 'Notes', navGuides: 'Guides', navMinigame: 'Minigame', navStats: 'Stats',
+    home: 'Home', langLabel: 'Language', menu: 'Menu', skip: 'Skip to content',
+    fStudy: 'Study', fCerts: 'Certifications', fProject: 'Project', fLegal: 'Legal',
+    fSimulator: 'Exam simulator', fNotes: 'Notes by chapter', fGuides: 'Guides and articles',
+    fMinigame: 'Terminology minigame', fStats: 'My stats',
+    fOfficial: 'Official ISTQB website', fGlossary: 'Official ISTQB glossary',
+    fAbout: 'About ISTQBeasy', fContact: 'Contact', fCoffee: 'Buy me a coffee',
+    fNotice: 'Legal notice', fPrivacy: 'Privacy policy', fCookies: 'Cookie policy', fCookieChange: 'Change cookie preferences',
+    fDisclaimer: 'ISTQBeasy is an independent project, not affiliated with or endorsed by the ISTQB® (International Software Testing Qualifications Board). ISTQB® is a registered trademark of its owner. Content is based on the public syllabi for educational purposes. Last reviewed: {date}.',
+    spanishOnly: 'The notes, guides and legal pages are written in Spanish. The simulator, the minigame and your stats are available in English.',
+    spanishOnlyLink: 'Go to the simulator',
+    cookieTitle: 'Cookies and privacy',
+    cookieText: 'We use our own cookies to remember your progress, language and theme, and third-party cookies (Google AdSense) to show the ads that keep the site free. You can accept all of them or keep only the necessary ones. More details in the',
+    cookiePolicy: 'cookie policy', cookieAnd: 'and the', privacyPolicy: 'privacy policy',
+    cookieEssential: 'Necessary only', cookieAll: 'Accept all',
+    simTitle: '{cert} exam simulator',
+    simLede: '{n} questions with a reasoned explanation, chapter filter and an official exam mode with the real timer: {q} questions in {min} minutes, {pct}% to pass. Answers are marked instantly and the ones you miss are saved so you can review them later.',
+    gameTitle: '{cert} terminology minigame',
+    gameLede: 'The ISTQB exam is won on vocabulary: many questions are solved by knowing exactly what each term means. Match each concept with its definition in rounds of five and see which ones you keep missing.',
+    statsTitle: 'Your {cert} progress',
+    statsLede: 'Score by chapter, mock exam history and study streak. Each certification keeps its own stats and everything is stored only in this browser: there is no account or server.',
+    onlySpanishBank: 'The {cert} question bank is only available in Spanish for now.',
+  },
+  fr: {
+    navSimulator: 'Simulateur', navNotes: 'Notes', navGuides: 'Guides', navMinigame: 'Mini-jeu', navStats: 'Statistiques',
+    home: 'Accueil', langLabel: 'Langue', menu: 'Menu', skip: 'Aller au contenu',
+    fStudy: 'Étudier', fCerts: 'Certifications', fProject: 'Projet', fLegal: 'Mentions',
+    fSimulator: "Simulateur d'examen", fNotes: 'Notes par chapitre', fGuides: 'Guides et articles',
+    fMinigame: 'Mini-jeu de terminologie', fStats: 'Mes statistiques',
+    fOfficial: "Site officiel de l'ISTQB", fGlossary: 'Glossaire officiel ISTQB',
+    fAbout: 'À propos', fContact: 'Contact', fCoffee: 'Offrez-moi un café',
+    fNotice: 'Mentions légales', fPrivacy: 'Politique de confidentialité', fCookies: 'Politique de cookies', fCookieChange: 'Modifier les préférences de cookies',
+    fDisclaimer: "ISTQBeasy est un projet indépendant, non affilié à l'ISTQB® (International Software Testing Qualifications Board) ni approuvé par celui-ci. ISTQB® est une marque déposée de son titulaire. Le contenu s'appuie sur les syllabus publics à des fins pédagogiques. Dernière révision : {date}.",
+    spanishOnly: "Les notes, les guides et les pages légales sont rédigés en espagnol. Le simulateur, le mini-jeu et vos statistiques sont disponibles en français.",
+    spanishOnlyLink: 'Aller au simulateur',
+    cookieTitle: 'Cookies et confidentialité',
+    cookieText: "Nous utilisons nos propres cookies pour mémoriser votre progression, votre langue et votre thème, et des cookies tiers (Google AdSense) pour afficher la publicité qui finance le site. Vous pouvez tous les accepter ou garder seulement les nécessaires. Plus de détails dans la",
+    cookiePolicy: 'politique de cookies', cookieAnd: 'et la', privacyPolicy: 'politique de confidentialité',
+    cookieEssential: 'Nécessaires uniquement', cookieAll: 'Tout accepter',
+    simTitle: "Simulateur d'examen {cert}",
+    simLede: "{n} questions avec une explication raisonnée, un filtre par chapitre et un mode examen officiel avec le vrai chronomètre : {q} questions en {min} minutes, {pct} % pour réussir. Les réponses sont corrigées immédiatement et celles que vous ratez sont gardées pour les revoir.",
+    gameTitle: 'Mini-jeu de terminologie {cert}',
+    gameLede: "L'examen ISTQB se joue sur le vocabulaire : beaucoup de questions se résolvent en sachant exactement ce que signifie chaque terme. Associez chaque concept à sa définition par séries de cinq et repérez ceux qui vous résistent.",
+    statsTitle: 'Votre progression en {cert}',
+    statsLede: "Résultats par chapitre, historique des examens blancs et série d'étude. Chaque certification a ses propres statistiques et tout reste dans ce navigateur : pas de compte ni de serveur.",
+    onlySpanishBank: "Les questions {cert} ne sont disponibles qu'en espagnol pour le moment.",
+  },
+  pt: {
+    navSimulator: 'Simulador', navNotes: 'Anotações', navGuides: 'Guias', navMinigame: 'Minijogo', navStats: 'Estatísticas',
+    home: 'Início', langLabel: 'Idioma', menu: 'Menu', skip: 'Pular para o conteúdo',
+    fStudy: 'Estudar', fCerts: 'Certificações', fProject: 'Projeto', fLegal: 'Legal',
+    fSimulator: 'Simulador de exame', fNotes: 'Anotações por capítulo', fGuides: 'Guias e artigos',
+    fMinigame: 'Minijogo de terminologia', fStats: 'Minhas estatísticas',
+    fOfficial: 'Site oficial do ISTQB', fGlossary: 'Glossário oficial ISTQB',
+    fAbout: 'Sobre o ISTQBeasy', fContact: 'Contato', fCoffee: 'Me pague um café',
+    fNotice: 'Aviso legal', fPrivacy: 'Política de privacidade', fCookies: 'Política de cookies', fCookieChange: 'Alterar preferências de cookies',
+    fDisclaimer: 'O ISTQBeasy é um projeto independente, sem afiliação nem aprovação do ISTQB® (International Software Testing Qualifications Board). ISTQB® é uma marca registrada de seu titular. O conteúdo se baseia nos syllabus públicos com fins educativos. Última revisão: {date}.',
+    spanishOnly: 'As anotações, os guias e as páginas legais estão escritos em espanhol. O simulador, o minijogo e suas estatísticas estão disponíveis em português.',
+    spanishOnlyLink: 'Ir para o simulador',
+    cookieTitle: 'Cookies e privacidade',
+    cookieText: 'Usamos cookies próprios para lembrar seu progresso, idioma e tema, e cookies de terceiros (Google AdSense) para exibir a publicidade que mantém o site gratuito. Você pode aceitar todos ou ficar só com os necessários. Mais detalhes na',
+    cookiePolicy: 'política de cookies', cookieAnd: 'e na', privacyPolicy: 'política de privacidade',
+    cookieEssential: 'Só os necessários', cookieAll: 'Aceitar todos',
+    simTitle: 'Simulador de exame {cert}',
+    simLede: '{n} questões com explicação fundamentada, filtro por capítulo e modo exame oficial com o cronômetro real: {q} questões em {min} minutos, {pct}% para passar. As respostas são corrigidas na hora e as que você errar ficam salvas para revisar depois.',
+    gameTitle: 'Minijogo de terminologia {cert}',
+    gameLede: 'O exame ISTQB se decide no vocabulário: muitas questões se resolvem sabendo exatamente o que significa cada termo. Associe cada conceito à sua definição em rodadas de cinco e veja quais você mais erra.',
+    statsTitle: 'Seu progresso em {cert}',
+    statsLede: 'Acertos por capítulo, histórico de simulados e sequência de estudo. Cada certificação tem suas próprias estatísticas e tudo fica salvo apenas neste navegador: não há conta nem servidor.',
+    onlySpanishBank: 'As questões de {cert} estão disponíveis apenas em espanhol por enquanto.',
+  },
+};
+
+export const LANGS = ['es', 'en', 'fr', 'pt'];
+
+export function ct(lang, key, vars) {
+  let val = (CHROME[lang] && CHROME[lang][key]) ?? CHROME.es[key] ?? key;
+  if (vars) Object.keys(vars).forEach((k) => { val = val.replace(new RegExp(`\\{${k}\\}`, 'g'), vars[k]); });
+  return val;
+}
+
+export default CHROME;

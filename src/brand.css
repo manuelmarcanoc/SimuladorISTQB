@@ -567,3 +567,24 @@ a:hover { color: var(--pen-strong); }
 .footer-title { font-size: 0.95rem; font-weight: 700; color: var(--ink); }
 .results-stats { background: transparent; border: 1px solid var(--rule); box-shadow: none; }
 .question-text { font-weight: 500; }
+
+/* Aviso de idioma: el contenido de esta página solo está en español */
+.lang-notice {
+  background: var(--pen-tint);
+  border-bottom: 1px solid var(--rule);
+}
+.lang-notice p {
+  max-width: var(--page-max, 1080px);
+  margin: 0 auto;
+  padding: 0.6rem 1rem;
+  font-size: 0.92rem;
+  color: var(--ink);
+}
+.lang-notice a { font-weight: 600; white-space: nowrap; }
+.lang-notice-inline {
+  margin: -0.5rem 0 1.25rem;
+  padding: 0.6rem 0.9rem;
+  border-left: 3px solid var(--pen);
+  background: var(--pen-tint);
+  font-size: 0.92rem;
+}

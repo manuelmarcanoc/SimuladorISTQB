@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import { Link } from 'react-router-dom';
+import { ct } from '../i18n_chrome';
 
 const CONSENT_KEY = 'istqb_consent_v2';
 
@@ -35,7 +36,7 @@ const applyConsent = (value) => {
  * Una vez aprobada la cuenta de AdSense, actívalo en
  * AdSense → Privacidad y mensajes.
  */
-const CookieBanner = () => {
+const CookieBanner = ({ lang = 'es' }) => {
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
@@ -59,24 +60,22 @@ const CookieBanner = () => {
   if (!visible) return null;
 
   return (
-    <div className="cookie-banner" role="dialog" aria-modal="false" aria-label="Preferencias de cookies">
+    <div className="cookie-banner" role="dialog" aria-modal="false" aria-label={ct(lang, 'cookieTitle')}>
       <div className="cookie-banner-content">
         <div className="cookie-text">
-          <strong>Cookies y privacidad</strong>
+          <strong>{ct(lang, 'cookieTitle')}</strong>
           <span>
-            Usamos cookies propias para recordar tu progreso, tu idioma y tu tema, y cookies de
-            terceros (Google AdSense) para mostrar publicidad que mantiene el sitio gratuito.
-            Puedes aceptarlas todas o quedarte solo con las necesarias. Más detalle en la{' '}
-            <Link to="/cookies" className="cookie-link">política de cookies</Link> y en la{' '}
-            <Link to="/privacidad" className="cookie-link">política de privacidad</Link>.
+            {ct(lang, 'cookieText')}{' '}
+            <Link to="/cookies" className="cookie-link">{ct(lang, 'cookiePolicy')}</Link> {ct(lang, 'cookieAnd')}{' '}
+            <Link to="/privacidad" className="cookie-link">{ct(lang, 'privacyPolicy')}</Link>.
           </span>
         </div>
         <div className="cookie-actions">
           <button className="cookie-btn-reject" onClick={() => decide('essential')}>
-            Solo necesarias
+            {ct(lang, 'cookieEssential')}
           </button>
           <button className="cookie-btn-accept" onClick={() => decide('all')}>
-            Aceptar todas
+            {ct(lang, 'cookieAll')}
           </button>
         </div>
       </div>

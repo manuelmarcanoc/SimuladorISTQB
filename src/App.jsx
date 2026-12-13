@@ -6,6 +6,7 @@ import { setLanguage, t } from './i18n';
 import AdComponent from './components/AdComponent';
 import CookieBanner from './components/CookieBanner';
 import Seo from './components/Seo';
+import { ct, LANGS } from './i18n_chrome';
 
 /* ── Contexto del sitio ──────────────────────────────────── */
 
@@ -37,16 +38,24 @@ export const showsAds = (pathname = '/') => {
 /* ── Enlaces de navegación ───────────────────────────────── */
 
 const NAV = [
-  { to: '/simulador', label: 'Simulador' },
-  { to: '/apuntes', label: 'Apuntes' },
-  { to: '/guias', label: 'Guías' },
-  { to: '/minijuego', label: 'Minijuego' },
-  { to: '/estadisticas', label: 'Estadísticas' },
+  { to: '/simulador', key: 'navSimulator' },
+  { to: '/apuntes', key: 'navNotes' },
+  { to: '/guias', key: 'navGuides' },
+  { to: '/minijuego', key: 'navMinigame' },
+  { to: '/estadisticas', key: 'navStats' },
 ];
+
+// Páginas que funcionan en los cuatro idiomas; el resto del contenido está en español
+const MULTILINGUAL_PATHS = ['/simulador', '/minijuego', '/estadisticas'];
 
 function App() {
   const location = useLocation();
-  const [lang, setLang] = useState('es');
+  const [lang, setLang] = useState(() => {
+    const stored = readStored('istqb-lang', 'es');
+    const initial = LANGS.includes(stored) ? stored : 'es';
+    setLanguage(initial);
+    return initial;
+  });
   const [cert, setCert] = useState(() => readStored('istqb-cert', DEFAULT_CERT));
   const [darkMode, setDarkMode] = useState(() => readStored('istqb-dark', 'false') === 'true');
   const [menuOpen, setMenuOpen] = useState(false);
@@ -74,8 +83,11 @@ function App() {
   }, []);
 
   const handleLanguageChange = useCallback((newLang) => {
-    setLang(newLang);
     setLanguage(newLang);
+    setLang(newLang);
+    try {
+      localStorage.setItem('istqb-lang', newLang);
+    } catch {}
   }, []);
 
   const handleCertChange = useCallback((newCert) => {
@@ -92,7 +104,7 @@ function App() {
     <SiteContext.Provider value={ctx}>
       <Seo />
       <div className={`app-container${darkMode ? ' dark-mode' : ''}`}>
-        <a className="skip-link" href="#contenido">Saltar al contenido</a>
+        <a className="skip-link" href="#contenido">{ct(lang, 'skip')}</a>
 
         <header className="app-header">
           <Link to="/" className="app-title" title={SITE.name}>
@@ -110,7 +122,7 @@ function App() {
             aria-controls="nav-principal"
             onClick={() => setMenuOpen((o) => !o)}
           >
-            <span className="sr-only">Menú</span>
+            <span className="sr-only">{ct(lang, 'menu')}</span>
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
               {menuOpen ? <path d="M18 6 6 18M6 6l12 12" /> : <path d="M3 6h18M3 12h18M3 18h18" />}
             </svg>
@@ -123,14 +135,14 @@ function App() {
                 to={item.to}
                 className={({ isActive }) => `nav-btn${isActive ? ' active' : ''}`}
               >
-                {item.label}
+                {ct(lang, item.key)}
               </NavLink>
             ))}
           </nav>
 
           <div className="header-actions">
-            <div className="lang-selector" role="group" aria-label="Idioma">
-              {['es', 'en', 'fr', 'pt'].map((l) => (
+            <div className="lang-selector" role="group" aria-label={ct(lang, 'langLabel')}>
+              {LANGS.map((l) => (
                 <button
                   key={l}
                   className={`lang-btn ${lang === l ? 'active' : ''}`}
@@ -177,6 +189,15 @@ function App() {
           </div>
         )}
 
+        {lang !== 'es' && !MULTILINGUAL_PATHS.some((p) => location.pathname.startsWith(p)) && (
+          <div className="lang-notice" role="note" lang={lang}>
+            <p>
+              {ct(lang, 'spanishOnly')}{' '}
+              <Link to="/simulador">{ct(lang, 'spanishOnlyLink')}</Link>
+            </p>
+          </div>
+        )}
+
         <main className="main-content" id="contenido">
           <Outlet />
         </main>
@@ -190,58 +211,55 @@ function App() {
         <footer className="site-footer">
           <div className="footer-grid">
             <div className="footer-col">
-              <h2 className="footer-title">Estudiar</h2>
-              <Link to="/simulador">Simulador de examen</Link>
-              <Link to="/apuntes">Apuntes por capítulo</Link>
-              <Link to="/guias">Guías y artículos</Link>
-              <Link to="/minijuego">Minijuego de terminología</Link>
-              <Link to="/estadisticas">Mis estadísticas</Link>
+              <h2 className="footer-title">{ct(lang, 'fStudy')}</h2>
+              <Link to="/simulador">{ct(lang, 'fSimulator')}</Link>
+              <Link to="/apuntes">{ct(lang, 'fNotes')}</Link>
+              <Link to="/guias">{ct(lang, 'fGuides')}</Link>
+              <Link to="/minijuego">{ct(lang, 'fMinigame')}</Link>
+              <Link to="/estadisticas">{ct(lang, 'fStats')}</Link>
             </div>
             <div className="footer-col">
-              <h2 className="footer-title">Certificaciones</h2>
+              <h2 className="footer-title">{ct(lang, 'fCerts')}</h2>
               {CERT_LIST.map((c) => (
                 <Link key={c.key} to={`/certificaciones/${c.slug}`}>{c.label}</Link>
               ))}
               <a href={SITE.official.istqb} target="_blank" rel="noopener noreferrer nofollow">
-                Sitio oficial del ISTQB ↗
+                {ct(lang, 'fOfficial')} ↗
               </a>
               <a href={SITE.official.glossary} target="_blank" rel="noopener noreferrer nofollow">
-                Glosario oficial ISTQB ↗
+                {ct(lang, 'fGlossary')} ↗
               </a>
             </div>
             <div className="footer-col">
-              <h2 className="footer-title">Proyecto</h2>
-              <Link to="/sobre">Sobre ISTQBeasy</Link>
-              <Link to="/contacto">Contacto</Link>
-              <a href={SITE.bmcUrl} target="_blank" rel="noopener noreferrer">Invítame a un café ☕</a>
+              <h2 className="footer-title">{ct(lang, 'fProject')}</h2>
+              <Link to="/sobre">{ct(lang, 'fAbout')}</Link>
+              <Link to="/contacto">{ct(lang, 'fContact')}</Link>
+              <a href={SITE.bmcUrl} target="_blank" rel="noopener noreferrer">{ct(lang, 'fCoffee')} ☕</a>
             </div>
             <div className="footer-col">
-              <h2 className="footer-title">Legal</h2>
-              <Link to="/aviso-legal">Aviso legal</Link>
-              <Link to="/privacidad">Política de privacidad</Link>
-              <Link to="/cookies">Política de cookies</Link>
+              <h2 className="footer-title">{ct(lang, 'fLegal')}</h2>
+              <Link to="/aviso-legal">{ct(lang, 'fNotice')}</Link>
+              <Link to="/privacidad">{ct(lang, 'fPrivacy')}</Link>
+              <Link to="/cookies">{ct(lang, 'fCookies')}</Link>
               <button
                 type="button"
                 className="footer-linklike"
                 onClick={() => document.dispatchEvent(new CustomEvent('open-consent'))}
               >
-                Cambiar preferencias de cookies
+                {ct(lang, 'fCookieChange')}
               </button>
             </div>
           </div>
 
           <p className="footer-disclaimer">
-            ISTQBeasy es un proyecto independiente y no está afiliado ni respaldado por el ISTQB®
-            (International Software Testing Qualifications Board). ISTQB® es una marca registrada de
-            su titular. El contenido se elabora a partir de los syllabus públicos con fines
-            educativos. Última revisión: {SITE.legal.lastUpdatedLabel}.
+            {ct(lang, 'fDisclaimer', { date: new Intl.DateTimeFormat(lang, { month: 'long', year: 'numeric' }).format(new Date(SITE.legal.lastUpdated)) })}
           </p>
           <p className="footer-copy">
             © {SITE.founded}{new Date().getFullYear() > Number(SITE.founded) ? `–${new Date().getFullYear()}` : ''} {SITE.name} · Creado por vibbelabs
           </p>
         </footer>
 
-        <CookieBanner />
+        <CookieBanner lang={lang} />
       </div>
     </SiteContext.Provider>
   );

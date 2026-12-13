@@ -5726,11 +5726,11 @@
   {
     "chapter": 1,
     "topic": "Fundamentos del Testing",
-    "question": "Num projeto de software, a equipa decide aplicar exatamente a mesma abordagem e o mesmo nível de rigor nos testes de um sistema de controlo de tráfego aéreo e de uma aplicação móvel de entretenimento. Que princípio do teste está a ser ignorado?",
+    "question": "Em um projeto de software, a equipe decide aplicar exatamente a mesma abordagem e o mesmo nível de rigor nos testes de um sistema de controle de tráfego aéreo e de uma aplicação móvel de entretenimento. Qual princípio do teste está sendo ignorado?",
     "options": [
-      "A) Testar cedo poupa tempo e dinheiro",
+      "A) Testar cedo economiza tempo e dinheiro",
       "B) O teste depende do contexto",
-      "C) O teste mostra a presença de defeitos, não a sua ausência",
+      "C) O teste mostra a presença de defeitos, não sua ausência",
       "D) Falácia da ausência de defeitos"
     ],
     "correctAnswer": 1,
@@ -5749,37 +5749,37 @@
       "D) Uma falha é o estado interno do software que gera um defeito."
     ],
     "correctAnswer": 2,
-    "explanation": "Uma pessoa comete um erro, que introduz um defeito no código ou num documento. Se o código com esse defeito for executado, pode produzir uma falha.",
+    "explanation": "Uma pessoa comete um erro, que introduz um defeito no código ou em um documento. Se o código com esse defeito for executado, pode produzir uma falha.",
     "source": "Nuevas Preguntas - ISTQBeasy",
     "id": 1089
   },
   {
     "chapter": 1,
     "topic": "Fundamentos del Testing",
-    "question": "Durante a revisão dos requisitos, o testador repara que a especificação de um campo de palavra-passe é contraditória. A que contributo do teste corresponde este cenário?",
+    "question": "Durante a revisão dos requisitos, o testador repara que a especificação de um campo de senha é contraditória. A qual contribuição do teste corresponde este cenário?",
     "options": [
-      "A) Evitar que os defeitos passem para as fases de desenho e codificação.",
+      "A) Evitar que os defeitos passem para as fases de projeto e codificação.",
       "B) Garantir que não haverá falhas em produção.",
-      "C) Aumentar a confiança dos programadores no código.",
+      "C) Aumentar a confiança dos desenvolvedores no código.",
       "D) Executar testes estáticos para reduzir o tempo de execução."
     ],
     "correctAnswer": 0,
-    "explanation": "Detetar defeitos nos requisitos evita que se propaguem para fases posteriores, como o desenho ou a codificação (deteção precoce).",
+    "explanation": "Detectar defeitos nos requisitos evita que se propaguem para fases posteriores, como o projeto ou a codificação (detecção precoce).",
     "source": "Nuevas Preguntas - ISTQBeasy",
     "id": 1090
   },
   {
     "chapter": 2,
     "topic": "Testing a lo largo del SDLC",
-    "question": "Uma equipa trabalha num projeto ágil e faz pequenas entregas funcionais a cada duas semanas. Que afirmação descreve melhor o teste neste contexto?",
+    "question": "Uma equipe trabalha em um projeto ágil e faz pequenas entregas funcionais a cada duas semanas. Qual afirmação descreve melhor o teste neste contexto?",
     "options": [
       "A) Os testes de aceitação só se realizam no fim do projeto.",
       "B) As atividades de teste integram-se de forma contínua ao longo de cada iteração.",
-      "C) Os programadores não participam nos testes para manter a independência.",
+      "C) Os desenvolvedores não participam nos testes para manter a independência.",
       "D) Os testes de regressão evitam-se porque o código é novo em cada iteração."
     ],
     "correctAnswer": 1,
-    "explanation": "Nos ciclos de vida ágeis, o teste é uma atividade contínua que ocorre ao longo de toda a iteração, e não apenas numa fase final.",
+    "explanation": "Nos ciclos de vida ágeis, o teste é uma atividade contínua que ocorre ao longo de toda a iteração, e não apenas em uma fase final.",
     "source": "Nuevas Preguntas - ISTQBeasy",
     "id": 1091
   },
@@ -5790,7 +5790,7 @@
     "options": [
       "A) Confirmar que um defeito reportado anteriormente foi corrigido.",
       "B) Garantir que as alterações não introduziram falhas em áreas do código que antes funcionavam.",
-      "C) Validar que o sistema cumpre as expectativas do utilizador final.",
+      "C) Validar que o sistema cumpre as expectativas do usuário final.",
       "D) Medir o desempenho do sistema sob cargas extremas."
     ],
     "correctAnswer": 1,
@@ -5801,7 +5801,7 @@
   {
     "chapter": 2,
     "topic": "Testing a lo largo del SDLC",
-    "question": "Que nível de teste está mais relacionado com garantir que o sistema satisfaz as necessidades do utilizador e os processos de negócio?",
+    "question": "Qual nível de teste está mais relacionado com garantir que o sistema satisfaz as necessidades do usuário e os processos de negócio?",
     "options": [
       "A) Testes de componente",
       "B) Testes de integração de componentes",
@@ -5809,7 +5809,7 @@
       "D) Testes de aceitação"
     ],
     "correctAnswer": 3,
-    "explanation": "Os testes de aceitação (em particular os UAT) centram-se em validar se o sistema suporta os processos de negócio e é adequado para os utilizadores.",
+    "explanation": "Os testes de aceitação (em particular os UAT) centram-se em validar se o sistema suporta os processos de negócio e é adequado para os usuários.",
     "source": "Nuevas Preguntas - ISTQBeasy",
     "id": 1093
   },
@@ -5819,9 +5819,9 @@
     "question": "Qual das seguintes opções é um benefício principal da análise estática de código face aos testes dinâmicos?",
     "options": [
       "A) Permite avaliar o comportamento do sistema sob esforço de memória.",
-      "B) Pode detetar vulnerabilidades de segurança e problemas de manutenibilidade antes de executar o código.",
-      "C) Garante que o software cumpre os requisitos do utilizador.",
-      "D) Avalia a interface de utilizador em diferentes navegadores."
+      "B) Pode detectar vulnerabilidades de segurança e problemas de manutenibilidade antes de executar o código.",
+      "C) Garante que o software cumpre os requisitos do usuário.",
+      "D) Avalia a interface de usuário em diferentes navegadores."
     ],
     "correctAnswer": 1,
     "explanation": "A análise estática examina o código-fonte sem o executar, o que a torna ideal para encontrar cedo problemas de estilo, manutenibilidade ou segurança.",
@@ -5831,7 +5831,7 @@
   {
     "chapter": 3,
     "topic": "Pruebas Estáticas",
-    "question": "Num processo de revisão formal (como uma inspeção), qual é o papel típico do escriba (registador)?",
+    "question": "Em um processo de revisão formal (como uma inspeção), qual é o papel típico do escriba (registador)?",
     "options": [
       "A) Conduzir a reunião e garantir que o processo é seguido.",
       "B) Explicar o documento passo a passo aos restantes participantes.",
@@ -5839,14 +5839,14 @@
       "D) Corrigir de imediato os defeitos reportados."
     ],
     "correctAnswer": 2,
-    "explanation": "O escriba tem a função de registar com precisão os problemas, defeitos e pontos em aberto levantados na reunião de revisão.",
+    "explanation": "O escriba tem a função de registrar com precisão os problemas, defeitos e pontos em aberto levantados na reunião de revisão.",
     "source": "Nuevas Preguntas - ISTQBeasy",
     "id": 1095
   },
   {
     "chapter": 4,
     "topic": "Técnicas de Análisis y Diseño de Pruebas",
-    "question": "Num sistema de reservas, a regra é: dos 0 aos 2 anos o bilhete é grátis, dos 3 aos 12 paga metade e a partir dos 13 paga o preço completo. Aplicando a análise de valores limite (BVA) de 2 valores, quais são os valores limite para a partição dos 3 aos 12 anos?",
+    "question": "Em um sistema de reservas, a regra é: dos 0 aos 2 anos o bilhete é grátis, dos 3 aos 12 paga metade e a partir dos 13 paga o preço completo. Aplicando a análise de valores limite (BVA) de 2 valores, quais são os valores limite para a partição dos 3 aos 12 anos?",
     "options": [
       "A) 2, 3, 12, 13",
       "B) 3, 12",
@@ -5876,7 +5876,7 @@
   {
     "chapter": 4,
     "topic": "Técnicas de Análisis y Diseño de Pruebas",
-    "question": "Está a testar sem uma especificação escrita formal, com base na sua experiência anterior com sistemas bancários semelhantes, para encontrar defeitos. Que técnica está a utilizar principalmente?",
+    "question": "Você está testando sem uma especificação escrita formal, com base na sua experiência anterior com sistemas bancários semelhantes, para encontrar defeitos. Qual técnica está utilizando principalmente?",
     "options": [
       "A) Partição de equivalência",
       "B) Testes exploratórios",
@@ -5884,14 +5884,14 @@
       "D) Tabela de decisão"
     ],
     "correctAnswer": 1,
-    "explanation": "Os testes exploratórios baseiam-se fortemente no conhecimento, intuição e experiência do testador, que desenha e executa os testes em simultâneo.",
+    "explanation": "Os testes exploratórios baseiam-se fortemente no conhecimento, intuição e experiência do testador, que projeta e executa os testes em simultâneo.",
     "source": "Nuevas Preguntas - ISTQBeasy",
     "id": 1098
   },
   {
     "chapter": 4,
     "topic": "Técnicas de Análisis y Diseño de Pruebas",
-    "question": "Uma caixa multibanco permite 3 tentativas falhadas de PIN antes de bloquear o cartão. Que técnica de caixa preta é a mais adequada para modelar e testar este comportamento?",
+    "question": "Um caixa eletrônico permite 3 tentativas malsucedidas de PIN antes de bloquear o cartão. Qual técnica de caixa preta é a mais adequada para modelar e testar este comportamento?",
     "options": [
       "A) Teste de transição de estados",
       "B) Cobertura de instruções",
@@ -5909,9 +5909,9 @@
     "question": "Segundo o syllabus, qual das seguintes é um exemplo de risco de produto (risco de qualidade)?",
     "options": [
       "A) O ambiente de testes não estará pronto na data de início planeada.",
-      "B) Um novo equipamento não funciona com o sistema operativo atual, provocando falhas nos cálculos.",
-      "C) O orçamento da equipa de QA é cortado para metade.",
-      "D) Um testador-chave da equipa fica doente durante duas semanas."
+      "B) Um novo equipemento não funciona com o sistema operativo atual, provocando falhas nos cálculos.",
+      "C) O orçamento da equipe de QA é cortado pela metade.",
+      "D) Um testador-chave da equipe fica doente durante duas semanas."
     ],
     "correctAnswer": 1,
     "explanation": "Os riscos de produto estão relacionados com falhas na qualidade do próprio software. As restantes opções são riscos de projeto.",
@@ -5921,22 +5921,22 @@
   {
     "chapter": 5,
     "topic": "Gestión de las Actividades de Prueba",
-    "question": "Num relatório de defeito eficaz, porque é crítico incluir os passos para reproduzir o problema?",
+    "question": "Em um relatório de defeito eficaz, porque é crítico incluir os passos para reproduzir o problema?",
     "options": [
       "A) Para justificar o salário do testador e documentar o seu tempo de trabalho.",
-      "B) Para que os programadores possam observar a falha nos seus próprios ambientes e confirmar a correção.",
+      "B) Para que os desenvolvedores possam observar a falha nos seus próprios ambientes e confirmar a correção.",
       "C) Para que a ferramenta de gestão de defeitos possa classificar automaticamente a prioridade.",
       "D) Para que o cliente possa executar o mesmo teste."
     ],
     "correctAnswer": 1,
-    "explanation": "Os passos para reproduzir permitem ao programador recriar a falha no seu ambiente para isolar o defeito, depurá-lo e confirmar que a correção funciona.",
+    "explanation": "Os passos para reproduzir permitem ao programador recriar a falha em seu ambiente para isolar o defeito, depurá-lo e confirmar que a correção funciona.",
     "source": "Nuevas Preguntas - ISTQBeasy",
     "id": 1101
   },
   {
     "chapter": 5,
     "topic": "Gestión de las Actividades de Prueba",
-    "question": "Que fator se utiliza normalmente nas técnicas de estimativa baseadas em métricas?",
+    "question": "Qual fator é normalmente utilizado nas técnicas de estimativa baseadas em métricas?",
     "options": [
       "A) A intuição dos especialistas seniores (Planning Poker).",
       "B) Dados históricos de projetos anteriores com tamanho e complexidade semelhantes.",
@@ -5951,11 +5951,11 @@
   {
     "chapter": 6,
     "topic": "Herramientas de Prueba",
-    "question": "Qual é um risco típico associado à introdução de uma nova ferramenta de automação numa equipa?",
+    "question": "Qual é um risco típico associado à introdução de uma nova ferramenta de automação em uma equipe?",
     "options": [
       "A) A ferramenta executará os testes muito mais depressa do que um humano.",
       "B) Subestimar o esforço necessário para manter os scripts de teste quando a aplicação muda.",
-      "C) Os programadores escreverem código de maior qualidade.",
+      "C) Os desenvolvedores escreverem código de maior qualidade.",
       "D) Redução da carga de trabalho com testes repetitivos."
     ],
     "correctAnswer": 1,
@@ -5981,7 +5981,7 @@
   {
     "chapter": 4,
     "topic": "Técnicas de Análisis y Diseño de Pruebas",
-    "question": "No desenho de testes, que técnica garante que combinações específicas de condições de entrada geram as regras de negócio corretas?",
+    "question": "Na modelagem de testes, que técnica garante que combinações específicas de condições de entrada geram as regras de negócio corretas?",
     "options": [
       "A) Análise estática",
       "B) Tabela de decisão",
@@ -5998,9 +5998,9 @@
     "topic": "Gestión de las Actividades de Prueba",
     "question": "A que conceito se refere o Quadrante de Testes Ágeis?",
     "options": [
-      "A) Um modelo para categorizar tipos de teste segundo o seu propósito: apoiar a equipa ou criticar o produto.",
+      "A) Um modelo para categorizar tipos de teste segundo o seu propósito: apoiar a equipe ou criticar o produto.",
       "B) Um documento formal que substitui o plano de testes mestre em ambientes ágeis.",
-      "C) Os 4 papéis principais numa equipa Scrum.",
+      "C) Os 4 papéis principais em uma equipe Scrum.",
       "D) As quatro etapas de vida de um defeito."
     ],
     "correctAnswer": 0,
@@ -6011,15 +6011,15 @@
   {
     "chapter": 1,
     "topic": "Fundamentos del Testing",
-    "question": "Porque é importante que um testador mantenha um grau de independência nos testes?",
+    "question": "Por que é importante que um testador mantenha um grau de independência nos testes?",
     "options": [
-      "A) Porque os testadores nunca devem falar com os programadores para não serem influenciados.",
-      "B) Para evitar que o enviesamento de confirmação o impeça de ver os defeitos num produto que ele próprio construiu.",
+      "A) Porque os testadores nunca devem falar com os desenvolvedores para não serem influenciados.",
+      "B) Para evitar que o viés de confirmação o impeça de ver os defeitos em um produto que ele próprio construiu.",
       "C) Porque o teste independente é sempre mais barato do que o teste feito pelos autores.",
       "D) Porque o teste independente garante que se encontram 100% dos defeitos."
     ],
     "correctAnswer": 1,
-    "explanation": "A independência traz uma perspetiva objetiva e evita o enviesamento cognitivo de confirmação do autor do software.",
+    "explanation": "A independência traz uma perspectiva objetiva e evita o viés cognitivo de confirmação do autor do software.",
     "source": "Nuevas Preguntas - ISTQBeasy",
     "id": 1107
   }

@@ -4,6 +4,7 @@ import ConceptMatch from '../components/ConceptMatch';
 import Breadcrumbs from '../components/Breadcrumbs';
 import { useSite } from '../App';
 import { getCert } from '../certs';
+import { ct } from '../i18n_chrome';
 
 const MinijuegoPage = () => {
   const { lang, cert } = useSite();
@@ -11,17 +12,18 @@ const MinijuegoPage = () => {
 
   return (
     <div className="page">
-      <Breadcrumbs items={[{ name: 'Inicio', path: '/' }, { name: 'Minijuego' }]} />
+      <Breadcrumbs items={[{ name: 'Inicio', path: '/' }, { name: ct(lang, 'navMinigame') }]} />
       <header className="page-header">
-        <h1>Minijuego de terminología {info.code}</h1>
-        <p className="page-lede">
-          El examen ISTQB se juega en el vocabulario: buena parte de las preguntas se resuelven
-          sabiendo exactamente qué significa cada término. Empareja cada concepto con su definición
-          en rondas de cinco y verás cuáles se te resisten.
-        </p>
+        <h1>{ct(lang, 'gameTitle', { cert: info.code })}</h1>
+        <p className="page-lede">{ct(lang, 'gameLede')}</p>
       </header>
+
+      {lang !== 'es' && !info.hasTranslations && (
+        <p className="lang-notice-inline" role="note">{ct(lang, 'onlySpanishBank', { cert: info.code })}</p>
+      )}
       <ConceptMatch language={lang} cert={cert} />
 
+      {lang === 'es' && (
       <section className="section section-quiet">
         <h2>Por qué el vocabulario decide el examen</h2>
         <p>
@@ -48,6 +50,7 @@ const MinijuegoPage = () => {
           dentro de su contexto.
         </p>
       </section>
+      )}
     </div>
   );
 };

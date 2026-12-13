@@ -144,12 +144,12 @@ const QuizSetup = ({ onStartQuiz, language = 'es', cert = 'ctfl' }) => {
         </p>
 
         <div className="setup-info notes-exam-tip" style={{ marginTop: '0.8rem', textAlign: 'left' }}>
-          <strong>{t('examTipsTitle')}</strong>
+          <strong>{t('examTipsTitle').replace(/:$/, '')}</strong>
           <ul style={{ margin: '6px 0 0', paddingLeft: '1.2rem', fontSize: '0.9rem', lineHeight: '1.5' }}>
-            <li>{t('tip1')}</li>
-            <li>{t('tip2')}</li>
+            <li>{t('tip1', { pct: certInfo.exam.passPct, pass: certInfo.exam.passPoints, points: certInfo.exam.points })}</li>
+            <li>{t('tip2', { q: certInfo.exam.questions, min: certInfo.exam.minutes, sec: certInfo.exam.timePerQuestion })}</li>
             <li>{t('tip3')}</li>
-            <li>{t('tip4')}</li>
+            <li>{certInfo.key === 'tae' ? t('tip4Tae') : t('tip4')}</li>
           </ul>
         </div>
       </div>
