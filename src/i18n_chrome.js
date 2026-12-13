@@ -7,6 +7,7 @@
 
 const CHROME = {
   es: {
+    statusBank: 'Banco v3.0', statusUpdated: 'Actualizado 13 dic 2026', fRememberLabel: 'Recordatorio', fRemember: 'Un fallo explicado vale más que <em>diez</em> aciertos.', fBlock: 'Cuaderno público para preparar el ISTQB. Proyecto independiente, en beta permanente y mantenido por un tester.', fReport: 'Avisar de un error',
     navSimulator: 'Simulador', navNotes: 'Apuntes', navGuides: 'Guías', navMinigame: 'Minijuego', navStats: 'Estadísticas',
     home: 'Inicio', langLabel: 'Idioma', menu: 'Menú', skip: 'Saltar al contenido',
     fStudy: 'Estudiar', fCerts: 'Certificaciones', fProject: 'Proyecto', fLegal: 'Legal',
@@ -31,6 +32,7 @@ const CHROME = {
     onlySpanishBank: '',
   },
   en: {
+    statusBank: 'Bank v3.0', statusUpdated: 'Updated 13 Dec 2026', fRememberLabel: 'Reminder', fRemember: 'One explained mistake is worth more than <em>ten</em> right answers.', fBlock: 'A public notebook to prepare the ISTQB. An independent project, always in beta and maintained by a tester.', fReport: 'Report a mistake',
     navSimulator: 'Simulator', navNotes: 'Notes', navGuides: 'Guides', navMinigame: 'Minigame', navStats: 'Stats',
     home: 'Home', langLabel: 'Language', menu: 'Menu', skip: 'Skip to content',
     fStudy: 'Study', fCerts: 'Certifications', fProject: 'Project', fLegal: 'Legal',
@@ -55,6 +57,7 @@ const CHROME = {
     onlySpanishBank: 'The {cert} question bank is only available in Spanish for now.',
   },
   fr: {
+    statusBank: 'Banque v3.0', statusUpdated: 'Mis à jour le 13 déc. 2026', fRememberLabel: 'Pense-bête', fRemember: 'Une erreur expliquée vaut plus que <em>dix</em> bonnes réponses.', fBlock: 'Un cahier public pour préparer l’ISTQB. Projet indépendant, toujours en bêta et tenu par un testeur.', fReport: 'Signaler une erreur',
     navSimulator: 'Simulateur', navNotes: 'Notes', navGuides: 'Guides', navMinigame: 'Mini-jeu', navStats: 'Statistiques',
     home: 'Accueil', langLabel: 'Langue', menu: 'Menu', skip: 'Aller au contenu',
     fStudy: 'Étudier', fCerts: 'Certifications', fProject: 'Projet', fLegal: 'Mentions',
@@ -79,6 +82,7 @@ const CHROME = {
     onlySpanishBank: "Les questions {cert} ne sont disponibles qu'en espagnol pour le moment.",
   },
   pt: {
+    statusBank: 'Banco v3.0', statusUpdated: 'Atualizado em 13 dez 2026', fRememberLabel: 'Lembrete', fRemember: 'Um erro explicado vale mais do que <em>dez</em> acertos.', fBlock: 'Caderno público para se preparar para o ISTQB. Projeto independente, sempre em beta e mantido por um testador.', fReport: 'Avisar de um erro',
     navSimulator: 'Simulador', navNotes: 'Anotações', navGuides: 'Guias', navMinigame: 'Minijogo', navStats: 'Estatísticas',
     home: 'Início', langLabel: 'Idioma', menu: 'Menu', skip: 'Pular para o conteúdo',
     fStudy: 'Estudar', fCerts: 'Certificações', fProject: 'Projeto', fLegal: 'Legal',

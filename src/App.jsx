@@ -7,6 +7,7 @@ import AdComponent from './components/AdComponent';
 import CookieBanner from './components/CookieBanner';
 import Seo from './components/Seo';
 import { ct, LANGS } from './i18n_chrome';
+import { IllustrationSprite, Illus } from './components/Illustrations';
 
 /* ── Contexto del sitio ──────────────────────────────────── */
 
@@ -104,6 +105,7 @@ function App() {
     <SiteContext.Provider value={ctx}>
       <Seo />
       <div className={`app-container${darkMode ? ' dark-mode' : ''}`}>
+        <IllustrationSprite />
         <a className="skip-link" href="#contenido">{ct(lang, 'skip')}</a>
 
         <header className="app-header">
@@ -139,6 +141,11 @@ function App() {
               </NavLink>
             ))}
           </nav>
+
+          <div className="header-status">
+            <span><span className="status-dot" aria-hidden="true" />{ct(lang, 'statusBank')}</span>
+            <span>{ct(lang, 'statusUpdated')}</span>
+          </div>
 
           <div className="header-actions">
             <div className="lang-selector" role="group" aria-label={ct(lang, 'langLabel')}>
@@ -198,7 +205,7 @@ function App() {
           </div>
         )}
 
-        <main className="main-content" id="contenido">
+        <main className={`main-content${location.pathname === '/' ? ' main-wide' : ''}`} id="contenido">
           <Outlet />
         </main>
 
@@ -209,6 +216,23 @@ function App() {
         )}
 
         <footer className="site-footer">
+          <div className="footer-top">
+            <div className="footer-remember">
+              <div>
+                <p className="mini-label">{ct(lang, 'fRememberLabel')}</p>
+                <p className="footer-remember-text" dangerouslySetInnerHTML={{ __html: ct(lang, 'fRemember') }} />
+              </div>
+              <Illus name="sheet" className="footer-remember-ill" />
+            </div>
+            <div className="footer-block">
+              <div>
+                <p className="footer-block-title">ISTQBeasy.com</p>
+                <p>{ct(lang, 'fBlock')}</p>
+                <Link className="btn btn-secondary" to="/contacto">{ct(lang, 'fReport')} <span className="arrow" aria-hidden="true">→</span></Link>
+              </div>
+              <Illus name="diploma" className="footer-block-ill" />
+            </div>
+          </div>
           <div className="footer-grid">
             <div className="footer-col">
               <h2 className="footer-title">{ct(lang, 'fStudy')}</h2>

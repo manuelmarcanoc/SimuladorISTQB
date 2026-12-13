@@ -35,6 +35,7 @@ const LETTER_REF = new RegExp(
     '(?<![A-Za-z0-9])([A-E])\\)', // C)
     '\\b((?:opci[oó]n(?:es)?|options?|opção|opções|respuesta|answer|réponse|resposta|alternativa)\\s+)([A-E])\\b', // opción C
     '(?<![A-Za-z0-9])([A-E])\\.(?=\\s+(?:[A-ZÁÉÍÓÚÀÈÊÔ¿¡"«]|i{1,3}v?\\.))', // C. Incorrecto
+    '\\(([a-e])\\)', // (a) en minúscula dentro de la explicación
   ].join('|'),
   'g',
 );
@@ -59,10 +60,11 @@ export function remapLetters(text, oldToNew) {
     const newIdx = oldToNew[oldIdx];
     return newIdx === undefined ? letter : LETTERS[newIdx];
   };
-  const remapped = shielded.replace(LETTER_REF, (match, l1, word, l2, l3) => {
+  const remapped = shielded.replace(LETTER_REF, (match, l1, word, l2, l3, l4) => {
     if (l1) return `${swap(l1)})`;
     if (l2) return `${word}${swap(l2)}`;
     if (l3) return `${swap(l3)}.`;
+    if (l4) return `(${swap(l4.toUpperCase()).toLowerCase()})`;
     return match;
   });
   return remapped.replace(/\u0000(\d+)\u0000/g, (_, i) => protectedNames[Number(i)]);
