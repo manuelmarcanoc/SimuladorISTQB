@@ -169,6 +169,24 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://istqbeasy.com/guias/ejercicios-valores-limite-particiones</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://istqbeasy.com/guias/niveles-y-tipos-de-prueba</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://istqbeasy.com/guias/riesgo-producto-vs-riesgo-proyecto</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://istqbeasy.com/guias/que-es-ctal-tae</loc>
     <lastmod>2026-09-10</lastmod>
     <changefreq>monthly</changefreq>
