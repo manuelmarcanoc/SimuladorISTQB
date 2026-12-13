@@ -295,7 +295,7 @@ const articleRoutes = ARTICLES.map((article) => ({
         datePublished: article.date,
         dateModified: article.updated || article.date,
         inLanguage: 'es',
-        author: { '@type': 'Person', name: SITE.author.name },
+        author: { '@type': 'Organization', name: SITE.publisher },
         publisher: org,
         mainEntityOfPage: `${SITE.url}/guias/${article.id}`,
       },

@@ -23,6 +23,9 @@ export const SITE = {
   // una autoría identificable es uno de los factores que más
   // peso tiene en la revisión de AdSense y en la confianza del
   // visitante.
+  // Quién firma el proyecto de cara al público.
+  publisher: 'Vibbelabs',
+
   author: {
     name: 'Manuel Marcano',
     role: 'QA y automatización de pruebas',

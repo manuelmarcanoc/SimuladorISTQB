@@ -34,7 +34,7 @@ function headFor(routePath, meta) {
     `<meta name="description" content="${esc(meta.description)}" />`,
     `<link rel="canonical" href="${canonical}" />`,
     `<meta name="robots" content="${meta.noindex ? 'noindex, follow' : 'index, follow'}" />`,
-    `<meta name="author" content="${esc(SITE.author.name)}" />`,
+    `<meta name="author" content="${esc(SITE.publisher)}" />`,
     `<meta property="og:type" content="${routePath.startsWith('/guias/') || routePath.startsWith('/apuntes/') ? 'article' : 'website'}" />`,
     `<meta property="og:site_name" content="${esc(SITE.name)}" />`,
     `<meta property="og:locale" content="${SITE.locale}" />`,

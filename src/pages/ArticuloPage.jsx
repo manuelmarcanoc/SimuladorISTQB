@@ -40,7 +40,7 @@ const ArticuloPage = ({ slug }) => {
           <h1>{article.title}</h1>
           <p className="page-lede">{article.description}</p>
           <p className="article-meta">
-            Por {SITE.author.name} · {formatDate(article.date)} · {article.readTime} de lectura
+            Por {SITE.publisher} · {formatDate(article.date)} · {article.readTime} de lectura
             {article.updated && ` · actualizado en ${formatDate(article.updated)}`}
           </p>
         </header>

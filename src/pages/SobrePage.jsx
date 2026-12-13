@@ -39,22 +39,16 @@ const SobrePage = () => (
     </section>
 
     <section className="section">
-      <h2>Quién lo mantiene</h2>
+      <h2>Quién hay detrás</h2>
       <p>
-        Lo escribe y lo mantiene {SITE.author.name}, {SITE.author.role}. {SITE.author.bio}
+        ISTQBeasy es un proyecto de {SITE.publisher}, hecho por gente que trabaja en pruebas de
+        software y automatización. Nació preparando la certificación, al no encontrar material de
+        práctica gratuito y en español que estuviera a la altura del examen.
       </p>
-      {SITE.author.linkedIn && (
-        <p>
-          <a href={SITE.author.linkedIn} target="_blank" rel="noopener noreferrer">
-            Perfil profesional en LinkedIn ↗
-          </a>
-        </p>
-      )}
       <p>
-        No hay redacción ni equipo detrás: es un proyecto personal, y eso tiene una consecuencia
-        práctica para ti. Si encuentras una pregunta mal planteada o una explicación que no
-        convence, <Link to="/contacto">escríbeme</Link> y lo corrijo. Las correcciones que llegan
-        por ahí son la principal fuente de mejora del banco.
+        Si encuentras una pregunta mal planteada o una explicación que no convence,{' '}
+        <Link to="/contacto">escríbenos</Link> y lo corregimos. Las correcciones que llegan por ahí
+        son la principal fuente de mejora del banco.
       </p>
     </section>
 

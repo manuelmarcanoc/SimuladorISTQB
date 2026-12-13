@@ -305,11 +305,10 @@ const HomePage = () => (
     <section className="nb-sec nb-pad nb-about">
       <h2>Sobre este proyecto</h2>
       <p>
-        ISTQBeasy lo mantiene {SITE.author.name}, {SITE.author.role}. Nació de una preparación
-        propia: había material de pago y bancos de preguntas dudosos, pero poca práctica gratuita,
+        ISTQBeasy es un proyecto de {SITE.publisher}. Nació preparando la certificación: había material de pago y bancos de preguntas dudosos, pero poca práctica gratuita,
         en español y con explicaciones que enseñaran algo. Puedes leer{' '}
         <Link to="/sobre">cómo se elabora el contenido</Link> o{' '}
-        <Link to="/contacto">escribirme</Link> si encuentras un error.
+        <Link to="/contacto">escribirnos</Link> si encuentras un error.
       </p>
       <p className="disclaimer-inline">
         ISTQBeasy es independiente y no está afiliado al ISTQB®. Los syllabus oficiales y los
