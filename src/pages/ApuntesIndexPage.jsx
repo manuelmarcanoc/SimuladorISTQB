@@ -11,7 +11,9 @@ const HOT = /\s*[—-]\s*(LO MÁS PREGUNTADO|MOST TESTED|LES PLUS TESTÉS|O MAIS
 const ACCENTS = ['mustard', 'pink', 'blue', 'green', 'tomato', 'stone'];
 
 const ApuntesIndexPage = () => {
-  const { lang } = useSite();
+  const { lang, cert: currentCert } = useSite();
+  const certs = CERT_LIST.filter((c) => c.key === currentCert);
+  const visible = certs.length ? certs : CERT_LIST.slice(0, 1);
   return (
     <div className="page notes-index">
       <Breadcrumbs items={[{ name: 'Inicio', path: '/' }, { name: ct(lang, 'notesNav') }]} />
@@ -21,7 +23,7 @@ const ApuntesIndexPage = () => {
         <p className="page-lede">{ct(lang, 'notesLede')}</p>
       </header>
 
-      {CERT_LIST.map((cert) => {
+      {visible.map((cert) => {
         const notes = notesFor(cert.key, lang);
         const chapters = chaptersOf(cert.key, lang);
         return (

@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useMemo, useCallback, createContext, useContext } from 'react';
-import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
+import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom';
 import { SITE } from './site.config';
 import { CERT_LIST, DEFAULT_CERT } from './certs';
 import { setLanguage, t } from './i18n';
@@ -51,6 +51,7 @@ const MULTILINGUAL_PATHS = ['/simulador', '/minijuego', '/estadisticas', '/apunt
 
 function App() {
   const location = useLocation();
+  const navigate = useNavigate();
   const [lang, setLang] = useState(() => {
     const stored = readStored('istqb-lang', 'es');
     const initial = LANGS.includes(stored) ? stored : 'es';
@@ -96,7 +97,23 @@ function App() {
     try {
       localStorage.setItem('istqb-cert', newCert);
     } catch {}
-  }, []);
+    // En un capítulo de apuntes, cambiar de certificación lleva al índice
+    // de apuntes de la nueva (los capítulos no se corresponden entre sí).
+    const m = location.pathname.match(/^\/apuntes\/([^/]+)/);
+    const target = CERT_LIST.find((c) => c.key === newCert);
+    if (m && target && m[1] !== target.slug) navigate('/apuntes');
+  }, [location.pathname, navigate]);
+
+  // Si se entra directamente a un capítulo, la pestaña de certificación
+  // tiene que coincidir con la del enlace.
+  useEffect(() => {
+    const m = location.pathname.match(/^\/apuntes\/([^/]+)/);
+    const fromUrl = m && CERT_LIST.find((c) => c.slug === m[1]);
+    if (fromUrl) {
+      setCert(fromUrl.key);
+      try { localStorage.setItem('istqb-cert', fromUrl.key); } catch {}
+    }
+  }, [location.pathname]);
 
   const showCertBar = APP_PATHS.some((p) => location.pathname.startsWith(p));
   const ctx = useMemo(() => ({ lang, cert, darkMode, setCert: handleCertChange }), [lang, cert, darkMode, handleCertChange]);
